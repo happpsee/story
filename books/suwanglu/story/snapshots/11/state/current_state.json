@@ -1,0 +1,53 @@
+{
+  "chapter": 11,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "城外三里·乱葬岗（东头第七排第三座焦三坟）→回城途中",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境，魂力约九缕；情绪从第10章“想不通的发寒”升级为“猜到了有人在制造/借用死人身份”的更深沉的寒意与警觉；身体状态正常；怀里多了一截断指骨（焦三的断指）",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "从“弄清楚死了的人如何杀人”位移为“查清楚那个借焦三的脸、用他的身份活动的人是谁，以及焦三死前说的那个‘年轻人’是谁”",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（凝魂初境、无功法）、溯亡每用必折心血、已被码头帮派记住脸、被温蘅盯上、被码头暗处不知名者盯上",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "温蘅（仍未推进关系）；码头暗处不知名者仍在盯梢（身份未明）；新增：焦三坟被翻过——至少有两拨人在查焦三的死因",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：坟是空的，焦三的尸骨被人搬走只剩一截断指——线索从“焦三已死”又变成了“焦三可能没死透，或他的身份被人冒用”；内部：沈砚意识到有人故意制造了“焦三”这个死人的身份来杀人，而他查案的动作可能正好撞进了别人的局里——寒意加倍",
+      "validFromChapter": 11,
+      "validUntilChapter": null,
+      "sourceChapter": 11
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、右手断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "本章温蘅提到的陈老三案里没有与此人直接关联的物证，但沈砚在心里将这条线索与温蘅的信息并线——H001维持progressing，未被使用但被重新归档为心理资产（memo要求从progressing推进至advanced·未解决但被归档成心理资产）"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "slow-burn",
+      "notes": "本章不推进（按memo defer）"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "本章大推进：温蘅将青冥宗灭门案卷宗摊给沈砚看，确认其“死者指认已死之人”的结案模式与当前连环命案一致——H004从progressing推进至advanced（背景关联完成，真相仍悬空）；按memo要求“只亮苗头、不给答案，绝对不挂钩沈砚身世”"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未提及"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "是谁先于沈砚去查焦三、搬走焦三尸骨只留一截断指、为何如此",
+      "payoffTiming": "mid-arc",
+      "notes": "本章温蘅提到她去过第三码头问焦三的事，沈砚告诉她自己去挖过焦三的坟——两股信息并线，确认“不止一拨人在查焦三”；H011从open推进至progressing（memo要求：温蘅卷宗里提到“焦三坟被翻过是有人报过官”，两件事并线）"
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "焦三死前说被人盯上（一个年轻人）",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进（正文中温蘅提到陈老三死前也说有人盯着他——H012保持未被激活的关联状态）"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "沈砚开始怀疑她喊“沈砚”是假的 / 意识到自己可能是被查的",
+      "payoffTiming": "slow-burn",
+      "notes": "本章不推进（按memo defer）；正文中沈砚未提及对该怀疑的进一步思考，全部精力在应对温蘅和青冥宗线索上"
+    },
+    {
+      "hookId": "H014",
+      "startChapter": 14,
+      "type": "规则",
+      "status": "open",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "同质衰减——沈砚通过炼化坐实：同样死法/执念类型的残念炼一次比一次少，得找“不一样”的尸骸",
+      "payoffTiming": "near-term",
+      "notes": "本章未推进"
+    },
+    {
+      "hookId": "H015",
+      "startChapter": 14,
+      "type": "代价",
+      "status": "open",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "沾煞风险",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 15,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "温蘅在查一个名字“林远”——青冥宗灭门案中被指认的“主凶”，官面记录死于灭门前三年，但尸体/收殓/葬地全无记录，“像一张纸，只活在档案里”",
+      "payoffTiming": "mid-arc",
+      "notes": "本章新开（memo要求）：温蘅随口带出“林远”这个名字，只作为线索苗头不展开；与H004关联——林远是灭门案中被指认的“主凶”，但其身份模式和焦三、陈老三一样是“一层壳”"
+    },
+    {
+      "hookId": "H017",
+      "startChapter": 15,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "沈砚发现温蘅提到“林远”时手指压着卷宗的边缘有一道轻微焦痕——不是她烧的，也不是沈砚烧的，暗示有第三个人在他们之前翻过这页卷宗",
+      "payoffTiming": "mid-arc",
+      "notes": "本章新开（memo要求）：章尾沈砚叫住温蘅确认焦痕，两人都以为对方烧的→确认不是→意识到有第三个人；焦痕来历不明，留待后续章节"
+    }
+  ]
+}

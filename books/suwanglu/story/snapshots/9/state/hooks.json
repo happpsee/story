@@ -1,0 +1,49 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "弄清讨债帮对码头纤夫的控制程度以及进出纤棚的门路",
+      "notes": ""
+    },
+    {
+      "hookId": "mystery-揭示温蘅私下-寻找的年轻女-子身份及其与",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "揭示温蘅私下寻找的年轻女子身份及其与案件的关联",
+      "notes": ""
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "notes": ""
+    },
+    {
+      "hookId": "H004（新编号）",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "青冥宗一夜灭门三百口旧案——通过药铺旧告示与码头闲人闲聊被轻点，仅作为背景传闻出现，未挂钩沈砚",
+      "notes": ""
+    },
+    {
+      "hookId": "H009（新编号）",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "码头暗处有人盯梢沈砚——章尾沈砚回头看到黑影子闪了一下，确认自己被人盯上。身份/目的未明",
+      "notes": ""
+    }
+  ]
+}

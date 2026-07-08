@@ -1,0 +1,53 @@
+{
+  "chapter": 24,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突：沈砚两条线（灰长衫线索 + 闹鬼案）在清河镇交汇。初步确认闹鬼案是人为的，且可能与追踪的势力（瘦高外乡人）有关。",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "与温蘅形成低度协同（暗语确认彼此在场），但尚未正式结盟",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "在清河镇找到灰长衫的上线（木牌地址）；兼查闹鬼案与瘦高外乡人的关联",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇，远来客栈房间",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沈砚：沾煞冷意持续（本章未恶化）；温蘅：个人旧案不能公开",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沈砚：已完成一天实地调查。确认清河镇闹鬼案有破绽（可能是人为），获知死者们共同梦见同一扇门和红裳女人，与温蘅在镇上相遇并确认彼此都在查此案。计划明天去镇北老槐树查看木牌地址。心口冷意习惯性顶了一下，不影响行动。",
+      "validFromChapter": 24,
+      "validUntilChapter": null,
+      "sourceChapter": 24
+    }
+  ]
+}

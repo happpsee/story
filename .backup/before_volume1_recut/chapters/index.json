@@ -1,0 +1,50 @@
+[
+  {
+    "number": 1,
+    "title": "枯骸之始",
+    "status": "ready-for-review",
+    "wordCount": 2333,
+    "createdAt": "2026-06-15T14:30:00.000Z",
+    "updatedAt": "2026-06-16T03:20:48.383Z",
+    "auditIssues": [
+      "[info] AI标记词'猛地'出现1次（'猛地抽回手'），密度尚在合理范围（约1次/3000字），但建议后续章节控制使用频率，避免累积疲劳。",
+      "[info] 第5段末尾'他越想越乱，一个更冷的念头钻进来'——'钻进来'是常见心理描写模板，缺乏新鲜感。",
+      "[info] 检测到6句连续以相同开头的句子，呈现列表式AI生成结构"
+    ],
+    "lengthWarnings": [],
+    "note": "单场景线性;两情绪点(残念后惊恐不解/认出画中是自己)展开为大段直白内心独白;读者当初中生向。"
+  },
+  {
+    "number": 2,
+    "title": "掌间之砂",
+    "status": "ready-for-review",
+    "wordCount": 3381,
+    "createdAt": "2026-06-17T03:13:17.081Z",
+    "updatedAt": "2026-06-17T03:47:19.444Z",
+    "auditIssues": [
+      "[info] H002 画背字发现推进，但仅确认'子'字上半，未解锁受阻状态（受阻于 H005）。当前状态如实，无需修复。",
+      "[info] 第 2 章为纯粹调查章，无爆发/回报/翻转，连续 2 章蓄压属于合理节奏分配（第 1 章刚完成悬念爆发），无需调整。",
+      "[info] 最近章节序列：第 1 章悬念章 → 第 2 章调查章，类型交替正常，未长期停留单一模式。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3381,
+      "postWriterNormalizeCount": 3381,
+      "postReviseCount": 0,
+      "finalCount": 3381,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 46413,
+      "completionTokens": 12381,
+      "totalTokens": 58794
+    }
+  }
+]

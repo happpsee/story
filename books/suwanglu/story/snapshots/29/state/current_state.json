@@ -1,0 +1,53 @@
+{
+  "chapter": 29,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "镇外老宅院内 → 西厢甬道尽头，正推开后进木门",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞保持稳定（后心冷意仍在但未加重），体力尚可（昨晚休息过），心态沉着冷静。已确认老宅就是案件关键节点。",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "进入老宅后进查看，确认里面有什么——已发现灯火，说明有人近期在此活动。",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞冷意是常驻状态，但不影响行动；老宅内有灯火说明有人（可能还在），需保持高度警惕；温蘅在侧，继续维持搭档关系。",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅（搭档信任递进，默契配合）vs 保长赵德厚（从劝退升级为动手，但已被沈砚反将一军，暂时退让）、红衣女人（借刀杀人，身份不明，老宅有近期活动痕迹暗示她还活跃）、更深势力（老宅做旧暗示有人长期经营此地）",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突：清河镇闹鬼案真相逼近——老宅确认是核心节点，三年前外乡人租用+五名死者关联+保长牵线，线索汇聚。章尾灯火和影子暗示后进有人，沈砚和温蘅正直面未知威胁。",
+      "validFromChapter": 29,
+      "validUntilChapter": null,
+      "sourceChapter": 29
+    }
+  ]
+}

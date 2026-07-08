@@ -1,0 +1,61 @@
+{
+  "chapter": 54,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇·住处→准备出发前往宁河渡口",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "右手血痂卷起大半，新皮肉长出但一碰仍疼；从一夜凉意中恢复平静，内心对刘采菱和温蘅的遭遇有所触动但保持克制；心里记着官面结案的账，接受但未放下",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明天天蒙蒙亮动身去宁河渡口，继续追查养人链暗线",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞症状仍在（右手血痂未全愈）；内心对棋局认知加深但本章未推进",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅：信任稳中有深，默契更进一步——沈砚看见了温蘅的痛没问，温蘅看见了沈砚的血丝不追问；二人目标完全一致，行动绑定",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "认知层面：本章未推进，沈砚接受官面结案（表面认了，内里记着账）；温蘅确认妹妹方向但人未找到，活不见人死不见尸的悬痛持续",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    },
+    {
+      "subject": "current_state",
+      "predicate": "外部冲突",
+      "object": "官面保护伞自断线，案只能结到余茂财；新线索——刘采菱旧衣内衬缝有“张四海”名字及陌生镇子地名，指向一条未被触及的暗线",
+      "validFromChapter": 54,
+      "validUntilChapter": null,
+      "sourceChapter": 54
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "主钩",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch60-65",
+      "notes": "第一章无名女尸临死呼唤"
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 7,
+      "type": "主钩",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-90",
+      "notes": "旧画里幼年沈砚的身世之谜"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 11,
+      "type": "支线",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-65",
+      "notes": "张四海/布条线→货仓确认后暂停"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 59,
+      "type": "主钩新",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-90",
+      "notes": "青灰长袍人是谁？为何说沈砚“不该活着”？"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 29,
+      "type": "浅钩",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "payoffTiming": "slow-burn",
+      "notes": "山脚灯火异常"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 47,
+      "type": "暗线",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-90",
+      "notes": "同心圆眼睛记号延伸线"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 48,
+      "type": "暗线",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "payoffTiming": "slow-burn",
+      "notes": "官面保护伞"
+    },
+    {
+      "hookId": "H034",
+      "startChapter": 58,
+      "type": "暗线新",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-70",
+      "notes": "不卖的货→龙泉庄定向输送"
+    },
+    {
+      "hookId": "H036",
+      "startChapter": 60,
+      "type": "强钩新",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch61-90",
+      "notes": "对方留下随身物件+标记，让沈砚知道自己被盯上、被标记"
+    }
+  ]
+}

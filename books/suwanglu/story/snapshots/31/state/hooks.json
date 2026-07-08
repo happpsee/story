@@ -1,0 +1,92 @@
+{
+  "hooks": [
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 31,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "本章续写余震：沈砚手抖、不敢再打开画、反复思考「画里那个孩子为什么是我」——身世冲击加重但谜底不掀。"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 31,
+      "expectedPayoff": "清河镇「闹鬼」连环案真相——五名死者其实是人为所害、真凶是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章重大推进：耳房抓痕+药碗确认红衣女人被关押喂药，账本第二张药方「人已不似人」暗示药使她性情大变。从「鬼杀人」戳穿为「人操纵的棋子杀人」，但操纵者身份未明。状态从 progressing→near_payoff（一层）。"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 30,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸），与这串案子的关联",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未直接推进（沈砚身世冲击持续但未与灭门真相新连接）。"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 30,
+      "expectedPayoff": "死者身下/老宅刻「同心圆眼睛」纹的黑灰石片/记号是什么——疑为织网者/敛魂势力的标记",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未直接推进（短杵同心圆被反复提及但无新信息）。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "progressing",
+      "lastAdvancedChapter": 28,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬",
+      "payoffTiming": "slow-burn",
+      "notes": "本章无推进。"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H031",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 31,
+      "expectedPayoff": "街对面黑暗窗子里监视沈砚的那双眼睛是谁",
+      "notes": "新开：章尾沈砚从老宅返回时，有人全程在暗处观察他——可能是放画者/织网者/保长势力。"
+    },
+    {
+      "hookId": "H032",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 31,
+      "expectedPayoff": "账本中第二张药方纸背书的「人已不似人」是什么意思——服药后人的性情变了，还是外乡人本非人类",
+      "notes": "新开：与药方链（H029衍生）并轨，暗示炼丹/下药者身份。"
+    }
+  ]
+}

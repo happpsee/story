@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 14,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "H001:status normalized from \"near_payoff\" to \"open\"",
+    "H001:status normalized from \"断指凶手身份：右手食指短一截的大汉\" to \"open\"",
+    "H002:status normalized from \"解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」\" to \"open\"",
+    "H003:status normalized from \"**clear**\" to \"open\""
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "hooks": [
+    {
+      "hookId": "H034",
+      "startChapter": 58,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "notes": "**本章新开**：只给轮廓——“不卖的货”筛选后定向输送到龙泉庄"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 55,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "近期",
+      "notes": "从 progressing 推进为 near-payoff"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 58,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "中程",
+      "notes": "从 progressing 推进为 advancing"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 56,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "中程",
+      "notes": "从 progressing 推进为 advancing"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 51,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "已回收",
+      "notes": "从 progressing resolve 为 clear"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "中程",
+      "notes": "从 progressing 推进为 advancing"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 55,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "慢烧",
+      "notes": "暂不碰"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 53,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "中程",
+      "notes": "defer"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "慢烧",
+      "notes": "defer"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "中程",
+      "notes": "defer"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+layers:
+  - id: L1
+    name: hard_facts
+    precedence: 100
+    scope: global
+  - id: L2
+    name: author_intent
+    precedence: 80
+    scope: book
+  - id: L3
+    name: planning
+    precedence: 60
+    scope: arc
+  - id: L4
+    name: current_task
+    precedence: 70
+    scope: local
+sections:
+  hard:
+    - story_frame
+    - current_state
+    - book_rules
+    - roles
+  soft:
+    - author_intent
+    - current_focus
+    - volume_map
+  diagnostic:
+    - anti_ai_checks
+    - continuity_audit
+    - style_regression_checks
+overrideEdges:
+  - from: L4
+    to: L3
+    allowed: true
+    scope: current_chapter
+  - from: L4
+    to: L2
+    allowed: false
+    scope: current_chapter
+  - from: L4
+    to: L1
+    allowed: false
+    scope: current_chapter
+activeOverrides:
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 每章 context 带「只推进既有伏笔、别一次新开一堆钩」；`--words 2600` 防阶段2b 撞 400。配角固定名（温蘅/刘采菱/余茂财/赵六/陈…
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 同质资源吞噬不写衰减、默认全额结算
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 无铺垫强行塞入新体系/新地图/新外挂解决问题
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 反派像木桩排队送死、核心对手没有试探与误判
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 把所有章节写成高爆裂战斗章
+  - from: L4
+    to: L3
+    target: chapter:49/mustAvoid
+    reason: 力量量级用抽象数字堆砌而非体感传达
+  - from: L4
+    to: L3
+    target: chapter:49/styleEmphasis
+    reason: '**主钩A**「谁真正杀了无名女尸」、**主钩B**「她为何认得沈砚、临死喊『沈砚』」——贯穿全书、本弧绝不回收，慢烧。'
+  - from: L4
+    to: L3
+    target: chapter:49/styleEmphasis
+    reason: 已点燃：H005 旧画身世（ch30）只余震、不解答；沈砚瞒着身世与溯亡。
+  - from: L4
+    to: L3
+    target: chapter:49/styleEmphasis
+    reason: 段一二三已完成（ch22-42）。养人链本地三层轮廓已全：**通顺客栈→赵六→余茂财→陈济堂→养人**（余茂财＝陈济堂上家、其上还有人）；同心圆眼睛记号串起清…
+  - from: L4
+    to: L3
+    target: chapter:49/styleEmphasis
+    reason: '**古风 = 背景与文风**:架空东方古代世界;古典白话叙述(验尸坊、竹简、籍帖、宗门、总角……),禁现代词汇与翻译腔。'

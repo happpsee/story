@@ -1,0 +1,92 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "原状态近距回收，现已锁定具体帮派与头目，距对质仅一步之遥",
+      "dependsOn": [],
+      "paysOffInArc": "第1卷中段",
+      "coreHook": true,
+      "halfLifeChapters": 10
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "解释苏蘅为何认识沈砚并临死喊出他的名字",
+      "payoffTiming": "mid-arc",
+      "notes": "从「两个人不认识」进入「两人同属一个宗门」的阶段，但失忆阻断了沈砚的记忆链条",
+      "dependsOn": [
+        "H005"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "缓释有效：只给关联不给解释",
+      "dependsOn": [],
+      "paysOffInArc": "终卷",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "从「有一幅画」升级为「画背面明确有字迹被抹平，残留'子'字」——存在有意隐藏的信息，进一步坐实身份谜团",
+      "dependsOn": [
+        "H002"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 85
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 2,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "坊正籍册被抢在沈砚之前抽走关键一页（编号“丙辰·渡口·第三组”），凶手有后手灭迹",
+      "payoffTiming": "near-term",
+      "notes": "印证「有人在查沈砚/清痕迹」的推测，将对手从单一打手升级为有组织/有后台的势力",
+      "dependsOn": [],
+      "paysOffInArc": "第1卷中段",
+      "coreHook": true
+    },
+    {
+      "hookId": "H010",
+      "startChapter": 2,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "苏蘅旧香囊内侧小字“青冥 丁卯年五月”与旧画上青冥宗山门关联但关联不明",
+      "payoffTiming": "mid-arc",
+      "notes": "与H002/004形成子母钩",
+      "dependsOn": [
+        "H005"
+      ],
+      "paysOffInArc": "第2卷中段",
+      "coreHook": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": 50,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：沾煞症状持续恶化，右手血痂已爬至小臂中段（仍属未愈的身体威胁）。内在：沈砚尚有更深秘密未坦白（温蘅点破但未追问），信任已建立但仍有未越过的边界",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚×温蘅——从合作搭档质变为生死与共的信任关系（沈砚交出核心秘密，温蘅接住并表达‘这本事救过不少人命’）",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "已实现——向温蘅坦白溯亡能力与沾煞代价（完成第49章承诺）",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇·沈砚住处（房间→院子→厨房）",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞持续恶化中（右手血痂蔓延加快，因近期频繁使用未休养），但知情者问题已解决（温蘅已知并接受）；去宁河渡口的计划仍因身体状况暂停",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞症状未变——右手暗紫色血痂蔓延至小臂中段，冰凉如死人手，攥拳钝疼，但情绪从恐慌转为放松松动（坦白后温蘅接受，关系质变，胸口位置‘拉开了一条缝’）",
+      "validFromChapter": 50,
+      "validUntilChapter": null,
+      "sourceChapter": 50
+    }
+  ]
+}

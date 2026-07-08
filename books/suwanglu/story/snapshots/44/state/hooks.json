@@ -1,0 +1,40 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 0,
+      "type": "悬疑弧（养人链底层·余茂财）",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch45-46 抓人 + 撬口（ch45抓或截，ch46兑）",
+      "notes": "仍在逃，留ch45抓，不提前落网"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 0,
+      "type": "悬疑弧（灰衣瘦高个·灭口者）",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "段四后段/段五揭上家",
+      "notes": "不揭上家是谁，只为“不是最深的”做铺垫"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 0,
+      "type": "主线层（同心圆眼睛记号）",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "段五揭上层",
+      "notes": "暗示不点破"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 0,
+      "type": "悬疑弧（守拙诀来历）",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "notes": "本弧不动"
+    }
+  ]
+}

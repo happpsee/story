@@ -1,0 +1,53 @@
+{
+  "chapter": 32,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "客栈房间（晨起）→ 街口茶摊 → 刘家铁匠铺（镇东头）→ 清河镇医馆 → 镇中街茶馆 → 河堤（独自走了一下午）→ 客栈房间（章尾独坐）",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "旧画余震持续但转为「压在胸口的负重」而非手抖；确认红衣女身份为三年前失踪的刘采菱（19岁），确认药方药理作用（过量灌药致神志亢奋失控）；与温蘅就「她是凶手还是受害者」产生公开分歧——沈砚倾向她是被操纵的棋子、耳房血抓痕触动了护弱底色；分歧未解、两人各有坚持；独自沿河堤走了一下午消化情绪；章尾回房将所有物证摊开整理，确认「人已不似人」笔迹与账本条目同一人，但幕后操盘者身份仍缺中间一块。沾煞冷意无加重。",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "继续追查幕后操盘者（谁开的药方/谁租的老宅/谁关的刘采菱/谁放她出去杀人）；沈砚心中同时压着旧画身世和温蘅的分歧两个负担",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "身世秘密对温蘅隐瞒持续（分歧中更不敢露）；与温蘅之间新增立场裂缝（她知道他不认同她）；有人在暗处全程监视（ch31钩持续）；分歧可能影响后续查案配合",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚（隐瞒身世，与温蘅立场分歧）+ 温蘅（坚持物证立场，察觉沈砚偏袒“凶手”但不知原由）vs 保长赵德厚（潜在阻力）、幕后操盘者（开药方/租老宅/养棋子的未知势力）、红衣女刘采菱（棋子/受害者兼凶手，下落不明）、监视者（身份未明）",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突双重升级：1）「查案」层面——坐实红衣女是被喂药驯化的杀人棋子，但幕后操盘者身份悬而未决，刘采菱本人下落也未知；2）「搭档关系」层面——沈砚与温蘅第一次公开立场裂缝，他是「情」的一端（惨不洗罪？冤有头债有主），她是「法」的一端（杀了人就是杀了人），两人处事逻辑根本不同第一次暴露。",
+      "validFromChapter": 32,
+      "validUntilChapter": null,
+      "sourceChapter": 32
+    }
+  ]
+}

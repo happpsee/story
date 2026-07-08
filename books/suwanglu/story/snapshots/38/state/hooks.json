@@ -1,0 +1,85 @@
+{
+  "hooks": [
+    {
+      "hookId": "H003",
+      "startChapter": 0,
+      "type": "主线诡计",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "全书·卷三",
+      "notes": "“残念会说谎”核心诡计"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 0,
+      "type": "主线背景",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三总回收",
+      "notes": "灭门现场无残念"
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 0,
+      "type": "主线身世",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三总回收",
+      "notes": "旧画身份钩；暂不点破"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 0,
+      "type": "温蘅私线",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "notes": "温蘅妹妹失踪方式与本案一致"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 0,
+      "type": "单元案主线",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch43-55",
+      "notes": "清河镇案主钩——已确认并非个案"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 0,
+      "type": "规模化确认",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch43-55",
+      "notes": "证实养人业务有组织、多地点、规模化"
+    },
+    {
+      "hookId": "H034",
+      "startChapter": 0,
+      "type": "同心圆记号",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "notes": "同心圆符号与“养人”业务深度挂钩"
+    },
+    {
+      "hookId": "H035",
+      "startChapter": 0,
+      "type": "组织标识",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "后继章节",
+      "notes": "留一个“有组织的标志物”"
+    },
+    {
+      "hookId": "H036",
+      "startChapter": 0,
+      "type": "有组织撤点",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "后继章节",
+      "notes": "证实不是临时逃，是系统性地清除痕迹"
+    }
+  ]
+}

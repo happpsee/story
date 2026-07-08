@@ -1,0 +1,53 @@
+{
+  "chapter": 40,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：明早探宅可能撞见接货人或打草惊蛇；内在：沾煞仍可能在关键时刻发作",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚 + 温蘅（合作升级：已把核心线索全部摊给对方，约定一起行动）",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明早天不亮去老宅片区西头大槐树后宅子探查（一人望风，一人翻入）",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "吴山县城·平安客栈后院偏房",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞仍存在但暂时压住；温蘅开始怀疑沈砚异常能力但未追问；行动计划已定，明早执行",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞仍存在但被暂时压回；右手掌心四道月牙形血印；拼图推理展现异常速度引起温蘅怀疑；计划明早天不亮去老宅片区探宅",
+      "validFromChapter": 40,
+      "validUntilChapter": null,
+      "sourceChapter": 40
+    }
+  ]
+}

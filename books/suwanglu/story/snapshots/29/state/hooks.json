@@ -1,0 +1,120 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 22,
+      "type": "主线·单元",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch43-55",
+      "payoffTiming": "mid-arc",
+      "notes": "单元案主钩"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 22,
+      "type": "主角·代价",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "持续",
+      "notes": "保持观察，不推进也不倒退"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 26,
+      "type": "主线·细节",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三揭穿",
+      "payoffTiming": "mid-arc",
+      "notes": "标记一致性已确认"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "物证·子线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "下一章与其他物证并轨比对",
+      "payoffTiming": "immediate",
+      "notes": "与正文对照：\\\"颜色一模一样，黑里泛紫\\\""
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 25,
+      "type": "物证·子线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "留到更深时刻",
+      "payoffTiming": "mid-arc",
+      "notes": "物理关联确认+大小差异暗示层级"
+    },
+    {
+      "hookId": "H029",
+      "startChapter": 26,
+      "type": "主线·子线",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "本段不破",
+      "payoffTiming": "mid-arc",
+      "notes": "信息从推理升级为确认"
+    },
+    {
+      "hookId": "H030",
+      "startChapter": 26,
+      "type": "支线·待开启",
+      "status": "resolved",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "下文",
+      "payoffTiming": "mid-arc",
+      "notes": "按memo要求补偿，不深入"
+    },
+    {
+      "hookId": "H031",
+      "startChapter": 28,
+      "type": "主线·新开",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "清河镇案破时一同回收",
+      "payoffTiming": "mid-arc",
+      "notes": "保持状态"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 29,
+      "type": "物证·新线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "notes": "与温蘅共同发现，需后续交叉验证"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 29,
+      "type": "物证·新线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "notes": "时间对得上三年前，落款画圈暗示与同心圆记号关联"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 29,
+      "type": "物证·新线索",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "待定",
+      "notes": "给第30章旧画出现提供物理支撑——曾藏过笨重东西"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 29,
+      "type": "情景·异常",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第30章",
+      "payoffTiming": "immediate",
+      "notes": "暗示有人在此活动+与老宅核心秘密关联"
+    }
+  ]
+}

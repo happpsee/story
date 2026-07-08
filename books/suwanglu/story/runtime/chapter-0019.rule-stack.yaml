@@ -1,0 +1,85 @@
+layers:
+  - id: L1
+    name: hard_facts
+    precedence: 100
+    scope: global
+  - id: L2
+    name: author_intent
+    precedence: 80
+    scope: book
+  - id: L3
+    name: planning
+    precedence: 60
+    scope: arc
+  - id: L4
+    name: current_task
+    precedence: 70
+    scope: local
+sections:
+  hard:
+    - story_frame
+    - current_state
+    - book_rules
+    - roles
+  soft:
+    - author_intent
+    - current_focus
+    - volume_map
+  diagnostic:
+    - anti_ai_checks
+    - continuity_audit
+    - style_regression_checks
+overrideEdges:
+  - from: L4
+    to: L3
+    allowed: true
+    scope: current_chapter
+  - from: L4
+    to: L2
+    allowed: false
+    scope: current_chapter
+  - from: L4
+    to: L1
+    allowed: false
+    scope: current_chapter
+activeOverrides:
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: '**慢**：把第 0 章初始状态（坊里近来几具死法蹊跷的无名尸、仵作敷衍、沈砚在犹豫要不要多管）当土壤，一铲一铲挖，别快进。'
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: 验尸坊管事＝**老王头**；坊里仵作＝**刘仵作**（姓刘、在边城干了二十来年、闭眼签字那种）。**禁止**再写成"赵四"或别的名字。女尸**本批保持无名**…
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: '**段落别切太碎**：「多用短句」是指句子短，不是每句一段。叙述/心理段落应 **3-6 句连写成段**，别一句一回车；只在关键一击处偶尔用独立短段（≤1-2…'
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: 情绪炸点（惊恐/不解…）必须大段直白内心独白写透，别一句带过。
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: 同质资源吞噬不写衰减、默认全额结算
+  - from: L4
+    to: L3
+    target: chapter:19/mustAvoid
+    reason: 无铺垫强行塞入新体系/新地图/新外挂解决问题
+  - from: L4
+    to: L3
+    target: chapter:19/styleEmphasis
+    reason: '**每章单中心、平铺直叙**：一章只说一两件事，把它讲清讲透就是合格的一章；不必每章抛钩子，大部分章 0 条新钩（见 `book_rules.md` ★叙事节…'
+  - from: L4
+    to: L3
+    target: chapter:19/styleEmphasis
+    reason: '**三章必反馈**：每三章内兑现一项明确反馈——信息反转 / 收益兑现（魂力结算）/ 物证推理小爽点，不靠杀人。'
+  - from: L4
+    to: L3
+    target: chapter:19/styleEmphasis
+    reason: '**慢**：把第 0 章初始状态（坊里近来几具死法蹊跷的无名尸、仵作敷衍、沈砚在犹豫要不要多管）当土壤，一铲一铲挖，别快进。'
+  - from: L4
+    to: L3
+    target: chapter:19/styleEmphasis
+    reason: '**古风 = 背景与文风**:架空东方古代世界;古典白话叙述(验尸坊、竹简、籍帖、宗门、总角……),禁现代词汇与翻译腔。'

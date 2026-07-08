@@ -1,0 +1,14 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 53,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "沈砚何时开始成为棋局中的子——是从出生就被选为鼎，还是后来被选中养起来的？",
+      "payoffTiming": "mid-arc",
+      "notes": "本章推进：沈砚在比对时看着旧画里孩子的脸，猛然意识到画中人就是自己——画画人知道他长什么样、知道他有一天会走到这一步比对。恐惧从'可能被算计'升级为'我本身就是局中棋子'。"
+    }
+  ]
+}

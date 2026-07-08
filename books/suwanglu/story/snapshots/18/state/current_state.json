@@ -1,0 +1,53 @@
+{
+  "chapter": 18,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城第三码头一带（回客栈街途中）",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沈砚确认无名女尸是专程来边城找自己的——她知道他左边眉骨有疤、知道他三十出头、知道他常年穿深色衣裳在码头谋生、还知道他小时候在青冥宗的绰号“小石头”；但沈砚完全不记得她，对十七八岁前的记忆一片空白（只有旧画里残念的画面）。心理从第17章的“决意换方式”升级为更沉重的困惑与不安——“她认识我，而我完全不知道她是谁”，确认她是在找自己的过程中被杀。境界仍为凝魂初境，魂力约十二缕。",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "查清无名女尸的来历——她是谁、为什么认识他、谁告诉她他在边城。",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "已被第三方势力全程监视，行迹不再隐秘；境界低微，自保能力有限；记忆空白导致无法关联任何旧识；手中只有木牌碎片与一句警告。",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "与温蘅为临时合作但互相提防的关系（本章未直接涉及温蘅）；确认存在未知势力（盯梢者及断指凶手）；女尸认识沈砚而沈砚不认识她，暗示沈砚的过去有他不知道的关联。",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "沈砚调查女尸来历与自身记忆空白之间的信息断层冲突——她认识他、他知道她找的是自己，但记忆空白使他无法前推；同时监视-反监视冲突持续存在。",
+      "validFromChapter": 18,
+      "validUntilChapter": null,
+      "sourceChapter": 18
+    }
+  ]
+}

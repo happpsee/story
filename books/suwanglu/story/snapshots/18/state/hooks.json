@@ -1,0 +1,53 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "无名女尸真名与身世",
+      "notes": "从第17章的progressing推进为near_payoff——本章彻底坐实“女尸是专程来边城找沈砚的”：①知道左边眉骨有疤；②知道沈砚的旧名“小石头”（来自青冥宗）；③知道他在码头谋生。但身份本身未揭。"
+    },
+    {
+      "hookId": "H010",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "揭示‘往深里挖死的不光是死人’的直接含义",
+      "payoffTiming": "near-term",
+      "notes": "本章不推进。沈砚精力在女尸查访上，盯梢者作为背景存在。"
+    },
+    {
+      "hookId": "H018",
+      "startChapter": 18,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "后续调查揭示“谁告诉女尸沈砚在边城”",
+      "payoffTiming": "mid-arc",
+      "notes": "新开。沈砚章尾自问“她怎么知道我在边城的？谁告诉她的？”——为后续查访留引线。"
+    },
+    {
+      "hookId": "H019",
+      "startChapter": 18,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "确认女尸与断指男人（凶手）是否在本章所述的打听活动期间有交集",
+      "payoffTiming": "mid-arc",
+      "notes": "新开。沈砚在板棚处试图打听女尸是否与断指男人在一起过——侧面呼应焦三/盯梢势力线，但未确认。"
+    },
+    {
+      "hookId": "mystery-木牌碎片-半个-指向的药铺",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "木牌碎片（半个‘十’字）指向的药铺/药材相关势力或人物",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进。"
+    }
+  ]
+}

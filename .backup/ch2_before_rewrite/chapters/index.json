@@ -1,0 +1,48 @@
+[
+  {
+    "number": 1,
+    "title": "枯骸之始",
+    "status": "ready-for-review",
+    "wordCount": 2333,
+    "createdAt": "2026-06-15T14:30:00.000Z",
+    "updatedAt": "2026-06-16T03:20:48.383Z",
+    "auditIssues": [
+      "[info] AI标记词'猛地'出现1次（'猛地抽回手'），密度尚在合理范围（约1次/3000字），但建议后续章节控制使用频率，避免累积疲劳。",
+      "[info] 第5段末尾'他越想越乱，一个更冷的念头钻进来'——'钻进来'是常见心理描写模板，缺乏新鲜感。",
+      "[info] 检测到6句连续以相同开头的句子，呈现列表式AI生成结构"
+    ],
+    "lengthWarnings": [],
+    "note": "单场景线性;两情绪点(残念后惊恐不解/认出画中是自己)展开为大段直白内心独白;读者当初中生向。"
+  },
+  {
+    "number": 2,
+    "title": "溯亡结算",
+    "status": "ready-for-review",
+    "wordCount": 2439,
+    "createdAt": "2026-06-16T07:10:44.765Z",
+    "updatedAt": "2026-06-16T07:13:03.492Z",
+    "auditIssues": [
+      "[warning] AI标记词“猛地”在约2500字的本章中出现3次（“猛地翻了个面”、“心跳猛地漏了一拍”、“猛地抽回手”），超过每3000字1次的密度标准，显露出写作惯性，轻微削弱文本张力。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4473,
+      "postWriterNormalizeCount": 2439,
+      "postReviseCount": 0,
+      "finalCount": 2439,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 60484,
+      "completionTokens": 12775,
+      "totalTokens": 73259
+    }
+  }
+]

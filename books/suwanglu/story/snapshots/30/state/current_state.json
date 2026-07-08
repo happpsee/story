@@ -1,0 +1,53 @@
+{
+  "chapter": 30,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "镇外老宅后进屋内 → 沿甬道返回 → 走出老宅，正在夜风中回客栈",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "发现旧画后遭受巨大心理冲击（认出幼年自己与青冥宗灭门有关），表面镇定但内心翻涌——后背冷汗、手指发凉（非沾煞）、胸腔闷堵。沾煞冷意仍在但未加重。体力尚可。已确认自己不再是局外人。",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "返回客栈，独自重新审视旧画，试图想起童年记忆；继续追查老宅线索（短杵、药方纸、账本）与清河镇案的关系",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞冷意是常驻状态，不影响行动；怀揣身世秘密（旧画）对温蘅隐瞒；温蘅已察觉异样但未追问；有人正暗处盯着他（放画者）",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚（隐瞒身世秘密）+ 温蘅（搭档但有新一层隐瞒、她注意到异样但按下不表）vs 保长赵德厚（冲突已升级）、红衣女人（借刀杀人、身份不明）、更深势力（放画者已知沈砚与青冥宗的关系，并布局让他发现）",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突升级：沈砚从查案者翻转为「当事人」——他发现自己就是灭门案的一部分，有人知道他的过去并故意让他在此发现画。清河镇案（闹鬼/老宅）与青冥宗灭门案的关联开始显形。章尾为下一章蓄力（回去重新读画）。",
+      "validFromChapter": 30,
+      "validUntilChapter": null,
+      "sourceChapter": 30
+    }
+  ]
+}

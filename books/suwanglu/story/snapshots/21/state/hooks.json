@@ -1,0 +1,152 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "断指凶手真身",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进，但药材纸+灰长衫线间接强化“织网者为同一势力”的判断"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "女尸为何认得沈砚",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "残念会说谎机制",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未直接推进，但沈砚对药材纸“是揣在身上用的”的判断从实务角度暗示织网者对死者记忆有控制力"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 15,
+      "expectedPayoff": "青冥宗灭门真相",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未推进"
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "旧画（沈砚幼年）",
+      "notes": "本章未推进"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅在找的神秘女子",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进（deferred by memo）"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "训练有素的暗处势力",
+      "payoffTiming": "near-term",
+      "notes": "本章通过药材纸铺开和跟踪灰长衫间接强化“势力有组织性”的认知"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 16,
+      "expectedPayoff": "瘦高外乡人（搬焦三尸骨）",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进（memo 指定 defer）"
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "焦三死前说“有个年轻人盯着他”",
+      "payoffTiming": "mid-arc",
+      "notes": "**推进**：本章灰长衫“四十来岁瘦高个、手脚粗大但穿长衫、每月初一十五固定来抓药”，与焦三死前“有个年轻人盯着他”形成呼应——虽非同一人，但织网势力在码头/南街均有线人，焦三案与南街线开始并轨"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "有人知道沈砚会溯亡并设局围猎",
+      "payoffTiming": "mid-arc",
+      "notes": "**推进**：沈砚通过跟踪灰长衫和确认木门地址，从“猜测有人围猎”升级为“握有具体跟踪对象”，围猎网轮廓更清晰"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "有人用沈砚的脸杀人嫁祸",
+      "payoffTiming": "near-term",
+      "notes": "本章未直接推进，但药材纸来源锁定+灰长衫行动让“嫁祸工具链”更具体；沈砚心态也从被动受访转为主动敲门，间接推进此钩"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "progressing",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "沾煞代价（心口发冷/戾气）",
+      "notes": "本章心口冷意“像一小块冰贴在肋骨上”持续，“沉而未消”，心理不失控"
+    },
+    {
+      "hookId": "H023",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "验尸坊可能被渗透（老王头不可全信）",
+      "payoffTiming": "near-term",
+      "notes": "本章未推进（沈砚未联络老王头，独自行动，但未接触新证据）"
+    },
+    {
+      "hookId": "H024",
+      "startChapter": 21,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "和顺堂老头认识抓药人但不敢说",
+      "payoffTiming": "near-term",
+      "notes": "**新开**：第21章和顺堂掌柜见“沈”字后眼神躲闪、答“不常用”、低头卷烟不续聊——明显认识抓药人但不想沾事。"
+    },
+    {
+      "hookId": "H025",
+      "startChapter": 21,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "瘦高个抓的药方治“心口寒症”与沈砚沾煞症状对得上",
+      "payoffTiming": "near-term",
+      "notes": "**新开**：第21章尾声沈砚回忆问老头“药里能加守心草么”，老头顿了一下说“压心口发寒的”——暗示织网者可能对沈砚沾煞后的状态有预判。"
+    }
+  ]
+}

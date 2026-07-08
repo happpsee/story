@@ -1,0 +1,53 @@
+{
+  "chapter": 15,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "验尸坊案牍房 → 院子（章尾）——单场景，傍晚/入夜时分，温蘅来访后沈砚独自在院子里站了一会儿",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境，魂力约十二缕（本章无炼化，无增量消耗）；情绪从第14章章尾的“务实焦虑/行动转向”变为“警觉的沉静”——温蘅带来的信息让他确认了“连环命案背后有十六年的局”，同时发现卷宗上有第三人的焦痕，意识到自己、温蘅、还有另一个人都在查同一条线；章尾决定先睡，明天再说——不是放弃，是需要消化信息并调整策略",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "核心目标更新：1) 与温蘅形成“互相提防但信息交叉验证”的临时合作关系（沈砚意识到靠他一个人啃不下这条线）；2) 继续寻找“不一样”的尸骸突破同质衰减瓶颈（未取消，但优先级在本章被温蘅的信息冲击暂时压下）；3) 留意卷宗上焦痕的来历——第三个人是谁，查到哪一步了",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（凝魂初境约十二缕、无功法）、溯亡每用必折心血、已被码头帮派记住脸、被温蘅盯上、被码头暗处不知名者盯上、残念是主观认定、同质衰减；新增：沈砚确认“凶手全已死”模式与十六年前灭门案一致——更清晰了但更毛骨悚然；卷宗焦痕暗示存在第三个调查者",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "温蘅（从“互相提防的对手”推进为“互相提防但信息交叉验证的临时合作者”——都不信任对方但都需要对方的信息）；码头暗处不知名者（未推进）；新增：卷宗焦痕的制造者（第三个人，身份未知，查到哪一步未知）；沈砚意识到局面比他想的大得多，但决定先稳住自己、不贸然行动",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：沈砚确认“连环命案与十六年前灭门案的作案手法一致”——有人借死人身份杀活人，做了十六年的局；温蘅给了他一个名字“林远”但只有一层壳；第三个人的焦痕暗示信息已被泄露或共享；内部：沈砚在“要不要信任温蘅”上产生新的张力——他知道她有底牌（查旧档的卷宗），但她不知道他的溯亡能力，如果她知道了，合作关系会变成猎物关系",
+      "validFromChapter": 15,
+      "validUntilChapter": null,
+      "sourceChapter": 15
+    }
+  ]
+}

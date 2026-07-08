@@ -1,0 +1,53 @@
+{
+  "chapter": 22,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突“猎物 vs 织网者”的阵地从边城转移到清河镇。沈砚通过“反查”主动推进了战局，但他从相对熟悉的边城进入完全陌生的清河镇，风险与未知同时升级。冲突从“拆线”正式进入“入局”阶段。",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "依旧独行。未与温蘅联络，对方未知其去向。",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "短期：在清河镇找到灰长衫的上线，继续拆解织网者的链条。中期：从清河镇这一区域关联更多信息，揭露织网者势力构成。长期：查出所有关联真相。",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇（桥头/镇内）",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞代价持续（心口冷意顶了两次）。魂力约24缕。孤身一人，无根基。仅有物证三件（断指骨、木牌碎片、药材纸）及新得的木牌碎片。边城线索已断（和顺堂不能去、灰长衫跑了、弃用铁匠铺）。",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "已完成对木门的实地探查。确认灰长衫跑路，发现其上线在清河镇。对比药材纸，坐实了嫁祸链（和顺堂→灰长衫→木门→清河镇）。心态从“边城管道的猎手”彻底转换为“跳出棋盘去清河镇继续追击的猎人”，决意明确，行动果断。沾煞冷意持续但未失控。",
+      "validFromChapter": 22,
+      "validUntilChapter": null,
+      "sourceChapter": 22
+    }
+  ]
+}

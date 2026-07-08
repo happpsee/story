@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "chapter": 25,
+      "title": "夜访",
+      "characters": "沈砚夜里溯亡榨油坊一具死者，坐实「闹鬼」是人为（死者被下安神药）；与同来查案的温蘅撞上、被迫合作；在死者身下捡到一块刻「同心圆眼睛」纹的黑灰石片。",
+      "events": "H026开；H027开（眼睛记号）",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 26,
+      "title": "走线",
+      "characters": "查出五名死者共性＝三年前都替同一个外乡人在镇外老宅干活、钱没结清；保长赵德厚与镇上铺子合伙捂案。",
+      "events": "H026进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 27,
+      "title": "北村",
+      "characters": "疑点累积、查那红衣女凶手线索；镇上有人阻挠不让查；两人提防中初生互信。",
+      "events": "H026进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 28,
+      "title": "夜袭",
+      "characters": "压案势力反扑、又出一条命案；沾煞的沈砚下手比从前狠，温蘅觉出他不对劲。",
+      "events": "H020进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 29,
+      "title": "踏线",
+      "characters": "线索把两人引向镇外那处带「同心圆眼睛」记号的老宅（外乡人三年前租的院子、暗线节点）。",
+      "events": "H027进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 30,
+      "title": "旧印★",
+      "characters": "沈砚在老宅柜子夹层翻出一幅青冥宗门人旧画、认出画里七八岁的小孩是幼年的自己（**卷一钩尾·身世点燃**）；画像是有人故意放着等他来取（养鼎暗线）；他强压震动、瞒着温蘅。",
+      "events": "H005点燃；H004进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 31,
+      "title": "余震",
+      "characters": "旧画余震（手抖、不敢再看画、强装没事的孤独）；案子小反转——那红衣女是被关在老宅耳房、喂「人已不似人」的药驯成的杀人棋子。",
+      "events": "H028开",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 32,
+      "title": "白纸黑字",
+      "characters": "红衣女身份落地＝刘采菱（19岁、三年前失踪）；医馆证实那药（过量黄芪党参当归）致人亢奋失控；沈砚（觉她是受害者）与温蘅（认定杀人即凶手）起分歧。",
+      "events": "H026进；H028进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 33,
+      "title": "坐堂",
+      "characters": "顺药方笔迹/账本查到坐堂郎中**陈济堂**浮为嫌疑（三年前租老宅雇人、开那药方、面善底下藏东西）；用改剂量的药方试探他。",
+      "events": "H026进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 34,
+      "title": "机关拆解",
+      "characters": "当场拆穿「闹鬼」全是人为机关（致幻药+扮鬼+声光烟让死者临死「看见」鬼）；陈济堂承认被逼制毒、关人、配药——但他只是中间人，幕后更深者未露。",
+      "events": "H026近兑；H003本案小应用",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    },
+    {
+      "chapter": 35,
+      "title": "野渡",
+      "characters": "反扑落地——陈济堂、保长赵德厚一夜被灭口，刘采菱被转移；灰衣瘦高个追击，二人从河堤芦苇丛脱身；从保长家搜得账页残片「吴山客商·四份·八月交货」（暗示被养的不止刘采菱一人、指向吴山）；温蘅亲口「我找的人是我妹妹」（只一句）；温蘅察觉沈砚逃追经验异常。",
+      "events": "H026/H028近兑；H008进；H034进",
+      "stateChanges": "",
+      "hookActivity": "",
+      "mood": "",
+      "chapterType": ""
+    }
+  ]
+}

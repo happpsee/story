@@ -1,0 +1,53 @@
+{
+  "chapter": 53,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "认知层面：从'有人在设局围猎我'升级为'我从一开始就是局里的一颗子'；外在冲突：确认对手是十六年前即存在的同一人、层次高于余茂财，赴宁河之路危险性升级",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅：信任已稳，温蘅察觉沈砚有未翻开的角落但选择不追问（答应不逼他），沈砚保留了旧画最深含义未说",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明天动身去宁河渡口，继续追查养人链暗线——路径不变，但对对手层次认知已升级（高于余茂财），需要重新计算对方会如何接招",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "临时住处·屋内桌前",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞症状持续（右臂暗紫色血痂至小臂中段），内心恐惧加重（发现自己可能从出生起就是棋局中的子），但未对温蘅全盘交代",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "正文：外表平静，内心从专注比对转为恐惧（画中自己）→用疼痛压下战栗→表面说'心里踏实'→深夜未眠，凉意一整晚不散；右手血痂卷起后新皮肉未长实、一碰渗血",
+      "validFromChapter": 53,
+      "validUntilChapter": null,
+      "sourceChapter": 53
+    }
+  ]
+}

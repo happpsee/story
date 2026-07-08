@@ -1,0 +1,43 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷二者·段五收尾",
+      "payoffTiming": "near-term",
+      "notes": "真相已揭——失踪女子＝养人链原料，非“闹鬼”；但最深操盘者仍无名字"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "payoffTiming": "mid-arc",
+      "notes": "仍不给名。余茂财的恐惧已坐实“上头那人的手段”，影子形状更具体但没剥到那张脸"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 0,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷二末·温蘅入队后",
+      "payoffTiming": "near-term",
+      "notes": "由 open → advanced（来路确认，方向坐实，但具体下落/是否活着仍未知）"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 22,
+      "type": "mystery",
+      "status": "resolved",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "章末已闭环",
+      "notes": "open→partial_payoff→resolved（养人链闭环完全兑现）"
+    }
+  ]
+}

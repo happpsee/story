@@ -1,0 +1,80 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "无名女尸真名与身世",
+      "notes": "本章不动。章尾仅留一句心理过渡（“等我再强一点，就去查你的事”），不正式推进。"
+    },
+    {
+      "hookId": "H018",
+      "startChapter": 18,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "后续调查揭示“谁告诉女尸沈砚在边城”",
+      "notes": "本章不动。同上。"
+    },
+    {
+      "hookId": "H019",
+      "startChapter": 18,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "确认女尸与断指男人（凶手）是否在本章所述的打听活动期间有交集",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进。"
+    },
+    {
+      "hookId": "H010",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "揭示‘往深里挖死的不光是死人’的直接含义",
+      "payoffTiming": "near-term",
+      "notes": "本章不推进。盯梢者作为背景存在。"
+    },
+    {
+      "hookId": "mystery-木牌碎片-半个-指向的药铺",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "木牌碎片（半个‘十’字）指向的药铺/药材相关势力或人物",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进。"
+    },
+    {
+      "hookId": "H014",
+      "startChapter": 14,
+      "type": "mechanics",
+      "status": "resolved",
+      "lastAdvancedChapter": 19,
+      "expectedPayoff": "同质衰减规则 → 实证验证",
+      "notes": "**本章解决**。通过异念实证验证：同质残念确实衰减，异念不受衰减，每缕出量约为同质的数倍。沈砚亲手确认“规则”和“例外”。"
+    },
+    {
+      "hookId": "H015",
+      "startChapter": 14,
+      "type": "character",
+      "status": "resolved",
+      "lastAdvancedChapter": 19,
+      "expectedPayoff": "沾煞风险 → 实际发生的代价",
+      "notes": "**本章解决**。沾煞代价显形：心口发冷、看人带戾气、对死亡恻隐被磨钝。从理论兑现为实际体验。新问题（如何扛煞）以H020新开。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "character",
+      "status": "open",
+      "lastAdvancedChapter": 19,
+      "expectedPayoff": "**新开**：煞气能炼化但会留疤，下次炼更重的念前得先扛住",
+      "payoffTiming": "mid-arc",
+      "notes": "本章沾煞代价显形后自然带出的新问题——既然煞气会侵蚀心性，那“怎么扛”就是后续持续的张力。不在此章点破解法，只铺问题。"
+    }
+  ]
+}

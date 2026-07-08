@@ -1,0 +1,53 @@
+{
+  "chapter": 42,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "吴山县城，死胡同矮墙后（刚离开仓库）",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞仍在但轻于前日（因未动用渊藏术）；右手掌心四道月牙形血印；心口冷意有时翻上来但能压住；对温蘅半坦白“查案有一半是为了自己，跟十六年前那摊事是同一个根”",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明早以问罪司执律身份去会余茂财（余茂财是供给链上比陈济堂高一层的管事者）",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞仍存在但暂时可控；不知余茂财是否配合或有无准备；最深的总操盘者仍完全未知",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "敌：余茂财（清河镇药商，链上高于陈济堂的中间人）、那未露面的总操盘者（给赵六下“等人来取”条子的人）；我：沈砚、温蘅",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：明日会余茂财后可能打草惊蛇或遭遇反扑；内在：沈砚的沾煞仍在，更深的身世秘密未被温蘅知晓",
+      "validFromChapter": 42,
+      "validUntilChapter": null,
+      "sourceChapter": 42
+    }
+  ]
+}

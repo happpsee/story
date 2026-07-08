@@ -1,0 +1,61 @@
+{
+  "chapter": 55,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "宁河渡口—对岸，正往北走向李河镇",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "右手血痂卷起大半，新皮肉长出但用力攥拳仍扯着疼；内心对无名女尸喊自己名字的事持续硌应（主钩轻勾未释疑）；对赶驴老汉有过一瞬说不上的警觉但未深究；行进中瞥见远处山脚一盏灯被压灭般的熄灭，多看了两眼但未声张",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "已过宁河渡口，正往北向李河镇进发——找张四海问清布条上的事",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞症状：右手血痂未全愈（外观好转，但用力仍痛）；无名女尸之谜（她认得我，我不认得她）——温蘅的推论“她喊的就是你”加深了沈砚的困惑但未推进侦查",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅：信任进一步固化——温蘅包袱系法改为双扣，打定主意随行；两人在路线选择上一致（李河镇优先于宁河渡口）；温蘅接受沈砚对女尸的沉默，沈砚主动问及温蘅妹妹（信任深的标志）",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "认知层面：主钩A/B轻勾——沈砚反复被“那女的”喊自己名字这件事硌着，温蘅给出“未必认错人”的猜测，但两人都清楚眼下不是追这条线的时候，只能先压着继续走",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "current_state",
+      "predicate": "外部冲突",
+      "object": "已离开吴山镇，脱离上一段案场；新方向锁定——李河镇·张四海；路上出现一瞬异常（赶驴老汉的说不上的不对劲、远处压灭的灯火），尚未发酵",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    }
+  ]
+}

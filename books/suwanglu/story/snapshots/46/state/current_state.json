@@ -1,0 +1,53 @@
+{
+  "chapter": 46,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇·问罪司审讯室→走廊→院子",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞未消——右手掌心血痂仍在（暗紫色），攥拳时发僵（未恶化亦未消退）；情绪章初冷峻审问（一句句念账册压着人）→章尾走廊里对温蘅说“先让线绷着”（冷静的决策者）；已经想通了：活着的余茂财比死的更有价值，不逼死他是对的——心态从“得把嘴撬开”转为“活口就是最长线”",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "立住清河镇案子（物证链已全、人证已开口）；让余茂财的线绷着，等上头的人急→动；查余茂财在别处干过的旧账（他说过换过地方）",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞未消退且随时可能恶化；余茂财的恐惧锁死——他怕上头胜过怕问罪司，那个灭口能力让他开口＝找死；上头的传话体系极度谨慎（留纸条、换笔迹、从不见面），追查难；温蘅已知沈砚早知道水深但未追问来源",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "敌－灰衣瘦高个（灭口者，已脱身，但还在外面）；余茂财的“上头那人”（不留名、不留笔迹、多层传话隔开、灭口不留痕——规矩森严的暗组织）；未知－孙寡妇（主动来问罪司打听，说“有个姐妹也被这么弄走”——可能是新线索源）；友－温蘅（在场并肩审完、正式立案）、问罪司周差头（配合羁押）",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：养人链已坐实、案子已立，但余茂财死保上头不开口，证据链在上头处是断的，线绷着但没绷到人；内在：沈砚沾煞未消是倒计时，只要这条暗线没断透、上头的人还没动，他就得继续追——但沾煞越来越压不住",
+      "validFromChapter": 46,
+      "validUntilChapter": null,
+      "sourceChapter": 46
+    }
+  ]
+}

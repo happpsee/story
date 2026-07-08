@@ -1,0 +1,53 @@
+{
+  "chapter": 7,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：从「有物证但走不了官面翻案」升级为「暗访行动已被码头帮派盯上，下次行动更难」；内部：从「必须亲自查的决意」转为「实地踏勘后用物证确认关联后的沉着——跑不了和尚跑不了庙」",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（老王头为工作关系，本章对其说谎；茶棚老板/帮派汉子为调查对象非盟友）",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "计划傍晚时辰再次混入码头堵人（换身衣裳、换个时辰、换个由头）",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·第三码头 → 验尸坊（章末返回）",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（凝魂初境、无功法）、溯亡每用必折心血、已被码头讨债帮记住脸（下次大白天去更难）",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（魂力约九缕，章内未使用溯亡），情绪从追查决心切换为实地踏勘后的冷静盘算——见到了码头环境但没见到目标人，计划下次傍晚混入。身体状态正常。",
+      "validFromChapter": 7,
+      "validUntilChapter": null,
+      "sourceChapter": 7
+    }
+  ]
+}

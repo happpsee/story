@@ -1,0 +1,84 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 53,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "沈砚何时开始成为棋局中的子——是从出生就被选为鼎，还是后来被选中养起来的？",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进，保留从53章推进的认知（沈砚在比对中意识到自己就是画中孩子——从出生起就在棋局里）"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 51,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "接头人借死人壳走路的手法（焦三手法）背后是谁在操盘",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进，保留锁定宁河渡口方向"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "'无挣扎'手法+同心圆记号——三案手法比对一致，坐实同一只手从十六年前延伸至今",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进，保留near-payoff状态"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "温蘅妹妹的下落",
+      "payoffTiming": "mid-arc",
+      "notes": "**本章推进**：温蘅从善堂名单确认妹妹当年走的是同一条路（药材养人方向坐实），但人未找到——活不见人死不见尸"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "青冥宗灭门现场为何无残念",
+      "payoffTiming": "slow-burn",
+      "notes": "本章不推进"
+    },
+    {
+      "hookId": "H999",
+      "startChapter": 54,
+      "type": "resolved",
+      "status": "resolved",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "清河镇被救女子去向",
+      "payoffTiming": "immediate",
+      "notes": "**本章解决**：明确的交代——有人被家人认领但认不得家、有人送回乡半路投河、有人无人认领留善堂"
+    },
+    {
+      "hookId": "H998",
+      "startChapter": 54,
+      "type": "resolved",
+      "status": "resolved",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "刘采菱身后事",
+      "payoffTiming": "immediate",
+      "notes": "**本章解决**：沈砚收尸、立碑、埋在后坡，并在旧衣内衬发现新线索（布条：张四海+陌生镇子）"
+    },
+    {
+      "hookId": "H997",
+      "startChapter": 54,
+      "type": "resolved",
+      "status": "resolved",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "官面结案",
+      "payoffTiming": "immediate",
+      "notes": "**本章解决**：余茂财判流三千里，保护伞断了线——沈砚表面接受但心里记着账"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": 20,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "城南旧铁匠铺（已关闭，屋顶塌陷）→ 正前往南街",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沈砚从乱葬岗回城后，在城西老货棚发现一具新尸（余大，粮栈短工），溯亡读到死者临死前认出的凶手脸——与沈砚一模一样。确认对方能用他的脸杀人、往死者口袋放了印“沈”字药材包装纸嫁祸。认知发生根本转变：他不是查案者，而是被围猎的猎物，验尸坊可能已被盯死，老王头不可全信。转移到城南废弃铁匠铺过夜并整理线索。心口沾煞之冷仍在，但心态从之前的“异样平静”转为“带刺的清醒”——不再被动跟着线索走，决定主动跳出棋盘、从外围查找织网者。",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "短期：不去验尸坊，从外围审视——去南街（余大买药处）实地踏查，用自己眼睛从头看一遍棋盘上有多少颗子；中期：找出那张网是从哪儿开始织的，不再走别人铺好的路。",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞代价持续（心口发冷、视角带戾气）；魂力约24缕，离凝魂中境30缕差6缕；验尸坊可能已被渗透（老王头是否可信存疑）；无安全据点，只能暂栖废弃铁匠铺；手中只有焦三断指骨和半个“十”字木牌碎片两样物证。",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "确认存在一个能用人脸杀人、操纵死者残念记忆、在验尸坊内部有眼线的势力（敌），对方正以嫁祸方式收紧对沈砚的围猎网；沈砚与温蘅的临时合作关系未在本章推进（但沈砚怀疑验尸坊被渗透后，暂时不会主动联系她）；余大是被无辜卷入的牺牲品。",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突从“调查女尸 vs 记忆空白”正式转换为“猎物 vs 织网者”——沈砚认清自己不是查案者而是被围猎对象，并决定反向追猎；同时监视-反监视冲突从背景升格为核心冲突。",
+      "validFromChapter": 20,
+      "validUntilChapter": null,
+      "sourceChapter": 20
+    }
+  ]
+}

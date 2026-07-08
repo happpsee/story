@@ -1,0 +1,53 @@
+{
+  "chapter": 2,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·验尸坊",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（魂力约九缕），溯亡代价已付（鼻血、眩晕已缓），对吊死汉子完成首次主动溯亡并炼化两缕魂力。情绪从“不关我的事”转向“这事儿没完”——虽暂不行动，但已确认女尸掐痕与旧尸勒痕的相似性，并意识到死者断指特征，内心埋下追查的种子。",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "维持日常杂役，暗中观察更多线索，等待合适时机进一步调查（无明确时间表）。",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微、溯亡每用必折心血、已确认三具旧尸中有他杀可能，且凶手特征与女尸案重叠。",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（老王头工作关系；刘仵作已结案不指望）。",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：从女尸案扩展至连环勒杀的可能——三具旧尸死法递进，且女尸掐痕与吊死汉勒痕手法相似，指向同一个人。内部：从“自知无力掺和”到“已上心查证”的轻微位移——他尚未下定决心主动出击，但脑子里已经开始串联线索。",
+      "validFromChapter": 2,
+      "validUntilChapter": null,
+      "sourceChapter": 2
+    }
+  ]
+}

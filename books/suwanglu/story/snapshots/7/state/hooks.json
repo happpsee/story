@@ -1,0 +1,106 @@
+{
+  "hooks": [
+    {
+      "hookId": "H000a",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚为青冥宗灭门唯一遗孤，自幼被城中尊长沈崇岳收养，现为边城验尸坊杂役",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": false,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H000b",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚天生「溯亡之体」，能读死者残念，触发条件与代价见 book_rules",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 7,
+      "expectedPayoff": "弄清讨债帮对码头纤夫的控制程度以及进出纤棚的门路",
+      "payoffTiming": "near-term",
+      "notes": "沈砚实地确认码头铁砂泥与女尸物证一致、铁砂摊与纤棚位置关系锁死——但目标人今天没出工（茶棚老板说‘上午出了趟货，下午歇了’或连这句话都是帮里支吾），进度从near_payoff回退为仍需堵人。",
+      "dependsOn": [],
+      "paysOffInArc": "第1卷中段",
+      "coreHook": true,
+      "halfLifeChapters": 10
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 5,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "slow-burn",
+      "notes": "第5章读出女尸喊「沈砚」点燃；身世引信，受阻于 H005，批一只留悬不解释；第6章未推进",
+      "dependsOn": [
+        "H005"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "约第9章借温蘅旧档把青冥宗一夜灭门旧案作为背景端出；仅作旧案传闻、不挂钩沈砚身世；每卷至少推进一格",
+      "dependsOn": [],
+      "paysOffInArc": "终卷",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "残念里那张凶手脸其实是三年前已死之人——残念会说谎",
+      "payoffTiming": "slow-burn",
+      "notes": "批一末（约第10章）埋：顺断指线追到尽头，那张脸查无活人、像早死之人；批二（约11-13章）首揭「残念会说谎」立威；慢烧，勿过早揭穿",
+      "dependsOn": [],
+      "paysOffInArc": "终卷揭穿（卷一末立、批二首揭）",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "卷一钩尾（约第30章）苏蘅遗物旧画——认出青冥宗山门+幼年的自己——点燃；批一（1-10章）严禁出现，严禁提前泄底",
+      "dependsOn": [
+        "H002"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 85
+    }
+  ]
+}

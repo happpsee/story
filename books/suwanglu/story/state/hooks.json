@@ -1,0 +1,300 @@
+{
+  "hooks": [
+    {
+      "hookId": "H000a",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "沈砚为青冥宗灭门唯一遗孤、自幼被城中尊长沈崇岳「恰好路过」收养、现为边城验尸坊杂役（**他本人不知自己出自青冥宗、只当是普通遗孤**）",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": false,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H000b",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "沈砚天生「溯亡之体」；记忆始于九岁、九岁前空白。**※连续性：第50章已对温蘅半坦白「溯亡能力+沾煞代价」——温蘅此后知道他会溯亡；但身世/青冥宗/旧画/养鼎仍瞒着她**",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "第13章想通那张脸是借死人焦三的；主线之一，慢烧",
+      "dependsOn": [],
+      "paysOffInArc": "第1卷中段",
+      "coreHook": true,
+      "halfLifeChapters": 20
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 60,
+      "expectedPayoff": "那具无名女尸为何认得沈砚、临死喊他本名「沈砚」、专程来找他",
+      "payoffTiming": "slow-burn",
+      "notes": "第5章喊名点燃；**全书主钩A、慢烧不收。女尸至今无名、无遗物——旧画绝非出自她遗物**。ch55/60轻勾（与「有人惦记沈砚、说他不该活着」隐隐共振、不揭）",
+      "dependsOn": [
+        "H005"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "残念会说谎——读的是死者临死「认定」的认知、被真凶利用摆死人脸误导沈砚；幕后是谁",
+      "payoffTiming": "slow-burn",
+      "notes": "第13章首揭机理；第34章清河镇案局部应用；第53章并入「同一只手」比对；不揭全局机理",
+      "dependsOn": [],
+      "paysOffInArc": "终卷揭穿",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸），与这串案子的关联",
+      "payoffTiming": "endgame",
+      "notes": "第30章旧画把沈砚与青冥宗挂钩；第53章把灭门手法、清河镇养人手法、操纵沈砚的旧画线比对为「同一只手」（只到怀疑、不揭幕后）",
+      "dependsOn": [],
+      "paysOffInArc": "终卷",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 59,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "**第30章「旧画一击」已点燃**（旧画来路＝清河镇老宅夹层、非女尸遗物；有人故意放给他找＝养鼎暗线）；ch53自比「大棋里早摆好的子」、ch59青灰长袍人认得他幼时、撂「你不该活着」——身世恐惧顶到新高。**严防引擎提前揭：不揭沈崇岳/养鼎/他是被养的鼎，只疑不结论、瞒温蘅**",
+      "dependsOn": [
+        "H002"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 85
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "温蘅妹妹的下落",
+      "payoffTiming": "mid-arc",
+      "notes": "ch35-36温蘅找妹妹；ch47确认妹妹当年走过同一条「掳走→养成工具」的路；ch54妹妹线这一程了结（方向有、人没找到、痛收进骨头）；ch51起温蘅入队、与暗线并轨",
+      "dependsOn": [],
+      "paysOffInArc": "第2卷",
+      "coreHook": false,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 58,
+      "expectedPayoff": "养人链「上头那人」+官面保护伞这条往上的线通向谁",
+      "payoffTiming": "mid-arc",
+      "notes": "ch45-48余茂财之上「上头」被官面切断；**ch52顺线往上→ch55-56李河镇张四海（替东街周家办事）→其上有戴青玉扳指/衙门保护伞→ch58周家货仓（按条件筛人、选中送龙泉庄）**——这条线一格格往上、对方层级越来越高",
+      "dependsOn": [],
+      "paysOffInArc": "第2-3卷",
+      "coreHook": true,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 16,
+      "expectedPayoff": "那个瘦高外乡人是谁——先于沈砚查焦三、搬走焦三尸骨",
+      "payoffTiming": "mid-arc",
+      "notes": "第11/16章；清河镇案外乡人疑与其有关",
+      "dependsOn": [],
+      "paysOffInArc": "第2卷",
+      "coreHook": false,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "焦三的死不是意外——他死前说有人要弄死他",
+      "payoffTiming": "mid-arc",
+      "notes": "第11/21章",
+      "dependsOn": [],
+      "paysOffInArc": "第2卷",
+      "coreHook": false,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 59,
+      "expectedPayoff": "是谁知道沈砚会溯亡、专门设局把他当猎物围捕、操纵他",
+      "payoffTiming": "mid-arc",
+      "notes": "第13/20/21章；第30章旧画「等他来取」；**ch59青灰长袍那人早知他们会来、专门冲沈砚而来、认得他幼时——「有人在更高处一直盯着、养着、等着沈砚」坐实，但那只手是谁仍藏**",
+      "dependsOn": [
+        "H003"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 60
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 55,
+      "expectedPayoff": "有人用「沈砚」的脸杀人嫁祸（旧案）；ch55山脚那盏被压灭的灯（新浅钩）",
+      "payoffTiming": "near-term",
+      "notes": "第20章借脸嫁祸；ch55沈砚远远瞥见山脚一盏灯像被东西压灭——浅钩，疑后续反扑伏笔",
+      "dependsOn": [
+        "H013"
+      ],
+      "paysOffInArc": "第2卷",
+      "coreHook": true,
+      "halfLifeChapters": 30
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "progressing",
+      "lastAdvancedChapter": 50,
+      "expectedPayoff": "沾煞代价——会不会越走越偏（入魔倾向）；沈砚压不压得住",
+      "payoffTiming": "slow-burn",
+      "notes": "ch19沾煞→39临界→44/49恶化；**ch50沈砚把沾煞作为代价对温蘅半坦白、「藏不住」张力解除，但「会不会入魔」仍慢烧未决**",
+      "dependsOn": [],
+      "paysOffInArc": "第2-3卷",
+      "coreHook": true,
+      "halfLifeChapters": 60
+    },
+    {
+      "hookId": "H023",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "验尸坊是否已被那股势力渗透、老王头是否还可信",
+      "payoffTiming": "mid-arc",
+      "notes": "第20章怀疑验尸坊被盯；ch42/48「县衙到验尸坊一路通畅」加重此疑",
+      "dependsOn": [],
+      "paysOffInArc": "第2卷",
+      "coreHook": false,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "resolved",
+      "lastAdvancedChapter": 48,
+      "expectedPayoff": "清河镇「闹鬼」连环案真相",
+      "payoffTiming": "near-term",
+      "notes": "ch43-48破案兑现完成（救人、拿住余茂财、养人链全摊开、伏法立威）。单元案已破；最深操盘者无名——连大暗线",
+      "dependsOn": [],
+      "paysOffInArc": "卷二（已破案）",
+      "coreHook": true,
+      "halfLifeChapters": 20
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 58,
+      "expectedPayoff": "「同心圆眼睛」记号是什么——疑为织网者/敛魂势力的标记",
+      "payoffTiming": "mid-arc",
+      "notes": "清河镇案多处；与旧画/吴山账页符号同一人手笔；ch42赵六腰牌、ch58周家货仓墙根也有——这记号一路跟着这条往上的暗线",
+      "dependsOn": [
+        "H013"
+      ],
+      "paysOffInArc": "第2-3卷",
+      "coreHook": true,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 58,
+      "expectedPayoff": "这套「养人」最深的目的是什么、谁在做",
+      "payoffTiming": "mid-arc",
+      "notes": "ch46养人手法闭环；**ch58坐实「养人卖钱只是皮」——货仓按条件筛人、选中的不卖、定向送往「龙泉庄」、不合式的「已处理」（血衣/酸臭陶罐）；底下是图谋更大的网（轮廓已立、目的未揭）**",
+      "dependsOn": [
+        "H027"
+      ],
+      "paysOffInArc": "卷二-卷三",
+      "coreHook": true,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H034",
+      "startChapter": 34,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 58,
+      "expectedPayoff": "「龙泉庄」是什么地方——选中的人被定向送去那里做什么",
+      "payoffTiming": "mid-arc",
+      "notes": "ch34起沈砚「养人」闪念；ch58账簿「未选散者注地名龙泉庄」「三选一不合式退」——选中的人往龙泉庄定向输送，那里是这条暗线更上一层的去处（ch60主角团决定不硬闯、先摸清）",
+      "dependsOn": [
+        "H028"
+      ],
+      "paysOffInArc": "卷二-卷三",
+      "coreHook": true,
+      "halfLifeChapters": 40
+    },
+    {
+      "hookId": "H035",
+      "startChapter": 59,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 60,
+      "expectedPayoff": "那个青灰长袍、捻檀木珠、认得沈砚幼时、说他「不该活着」的从容高层人物是谁——他和沈砚的来历、和这条养人/灭门暗线什么关系",
+      "payoffTiming": "near-term",
+      "notes": "**ch59新出场**：层级明显在张四海/周家之上、早知主角团会来、专冲沈砚而来、看沈砚的脸像「认得」、撂「你不该活着」；不给名不给身份。ch60确认对方在更高处一直盯着沈砚。是把读者拽向「沈砚身世/最深幕后」的强钩",
+      "dependsOn": [
+        "H005][H013"
+      ],
+      "paysOffInArc": "第2-3卷",
+      "coreHook": true,
+      "halfLifeChapters": 30
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "chapter": 17,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "沈砚的暗查与盯梢者（及其背后势力）之间的监视-反监视冲突升级；对方警告阻止深挖，沈砚决定不放弃但须换方式。",
+      "validFromChapter": 17,
+      "validUntilChapter": null,
+      "sourceChapter": 17
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "与温蘅为临时合作但互相提防的关系（本章未直接涉及温蘅）；无人知晓盯梢者背后势力。",
+      "validFromChapter": 17,
+      "validUntilChapter": null,
+      "sourceChapter": 17
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "在被全盘监视的情况下继续调查连环命案，同时规避盯梢者及其背后势力。",
+      "validFromChapter": 17,
+      "validUntilChapter": null,
+      "sourceChapter": 17
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "已被第三方势力全程监视，行迹不再隐秘；境界低微，自保能力有限；手中只有木牌碎片与一句警告，尚无法解出指向性信息。",
+      "validFromChapter": 17,
+      "validUntilChapter": null,
+      "sourceChapter": 17
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沈砚确认被长期监视，发现自己行迹早已被他人看透，决定更换查案方式。境界仍为凝魂初境，魂力约十二缕，自评‘三招撑不了’。",
+      "validFromChapter": 17,
+      "validUntilChapter": null,
+      "sourceChapter": 17
+    }
+  ]
+}

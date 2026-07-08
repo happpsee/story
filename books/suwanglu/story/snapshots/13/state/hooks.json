@@ -1,0 +1,93 @@
+{
+  "hooks": [
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "open",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "残念会说谎——机理想通",
+      "notes": "第10章埋；第11章沈砚拆开“脸和人是两回事”；第12章撞见实证（陈老三已死却在残念里杀人）；第13章沈砚独自想通机理：残念是死者自己“认定”的东西，不是客观真相——该伏笔已兑现规则认知。注意：案子未破，只是金手指规则被主角摸清"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、右手断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "第4章溯亡点燃→第6章物证锁定→第7章码头暗访→第10章查实焦三已死→第11章挖坟棺空→第13章未推进（沈砚刚动摇，还不敢确信该不该信残念里那张脸）"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "slow-burn",
+      "notes": "第5章喊名点燃；第11章暗示性关联；第13章沈砚在章尾主动怀疑“她喊我名字这件事会不会也是假的？是不是有人让她‘以为’面前那个人是沈砚？”——从“可能是关键线索”推进为“可能只是她的主观认定”，状态升级"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "是谁先于沈砚去查焦三、搬走焦三尸骨只留一截断指、为何如此",
+      "payoffTiming": "mid-arc",
+      "notes": "第11章新开；第13章未推进（沈砚在专注解决“残念规则”，来不及追查外乡人）"
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "焦三的死不是意外——他死前说有人要弄死他、有个年轻人盯着他",
+      "payoffTiming": "mid-arc",
+      "notes": "第11章新开；第13章未推进"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "第9章背景轻点；第13章未提及"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "第8章温蘅拿画像问沈砚；第13章未提及"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "码头暗处一直盯着沈砚的人是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "第7章码头暗访被讨债帮盯；第9章夜里被暗处不知名者盯梢；第13章未推进"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "沈砚开始怀疑：她喊“沈砚”这件事本身会不会也是假的？有人让她“以为”面前那个人是沈砚？",
+      "payoffTiming": "slow-burn",
+      "notes": "第13章新开——沈砚在章尾将“残念会说谎”的认知回推到苏蘅身上，引发了对自身处境的深层恐惧：他“可能是被查的那个”——这是第12章结尾“如果残念信不过那他还有什么”的延续和深化"
+    }
+  ]
+}

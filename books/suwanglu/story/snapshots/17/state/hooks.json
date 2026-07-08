@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "hookId": "H010",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "揭示‘往深里挖死的不光是死人’的真实含义（案件波及范围）",
+      "payoffTiming": "near-term",
+      "notes": "本章从‘暗处影子’推进为‘活人’——沈砚亲眼见到其身形/站姿/翻墙动作，确认非码头帮派水平；对方撂下警告‘往深里挖死的不光是死人’；沈砚确认自己被从查案第一天起全程监视。"
+    },
+    {
+      "hookId": "mystery-木牌碎片-半个-指向的药铺",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 17,
+      "expectedPayoff": "木牌碎片（半个‘十’字）指向的药铺/药材相关势力或人物",
+      "payoffTiming": "mid-arc",
+      "notes": "沈砚追逐中捡到的物证——巴掌大四分之一老榆木牌，断口一两年，刻有半个‘十’字加一竖，背面光滑，有油墨与发霉的药材味，暗示与药铺/药材有关。"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "hooks": [
+    {
+      "hookId": "H000a",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚为青冥宗灭门唯一遗孤，自幼被城中尊长沈崇岳收养，现为边城验尸坊杂役",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": false,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H000b",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚天生「溯亡之体」，能读死者残念，触发条件与代价见 book_rules",
+      "dependsOn": [],
+      "paysOffInArc": "全程",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 1,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "本章点燃：旧画上出现青冥宗山门，沈砚幼年穿杂役灰袍在其中",
+      "dependsOn": [],
+      "paysOffInArc": "终卷",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 1,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "旧画中孩子与幼年沈砚一模一样——主角真实身份,待第1章点燃",
+      "dependsOn": [
+        "H002"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 85
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "本章通过铁砂+掐痕+碎布三重叠合，将凶手从'一张脸'缩至'第三码头一个天天搓缆绳、穿灰蓝旧衣、右手缺食指的讨债纤夫'，距亲手抓捕还有距离",
+      "dependsOn": [],
+      "paysOffInArc": "第1卷中段",
+      "coreHook": true,
+      "halfLifeChapters": 10
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 2,
+      "expectedPayoff": "旧画背面被炭条写过又擦去的字迹——完整内容是什么，'子'字指向什么",
+      "payoffTiming": "mid-arc",
+      "notes": "本章通过香囊内药方残片和画背炭字'子'字上半提供新线索——苏蘅身上藏有药方和与沈砚身世相关的字迹，但尚未解释她为何认识沈砚",
+      "dependsOn": [
+        "H005"
+      ],
+      "paysOffInArc": "终卷换鼎前",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 3,
+      "type": "诡计",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "80",
+      "payoffTiming": "slow-burn",
+      "notes": "残念里的「凶手脸」是三年前已死之人——「残念会说谎」,慢烧,勿过早揭示",
+      "dependsOn": [],
+      "paysOffInArc": "终卷揭穿",
+      "coreHook": true,
+      "halfLifeChapters": 80
+    }
+  ]
+}

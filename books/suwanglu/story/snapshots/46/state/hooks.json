@@ -1,0 +1,83 @@
+{
+  "hooks": [
+    {
+      "hookId": "H028",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "resolved",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "已回收",
+      "notes": "最深操盘者（疑养鼎一脉）仍藏，余茂财死保不开口。养人手法已闭环"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷二者·段五收尾",
+      "payoffTiming": "near-term",
+      "notes": "真相已揭——失踪女子＝养人链原料，非“闹鬼”；但最深操盘者仍无名字"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "payoffTiming": "mid-arc",
+      "notes": "仍不给名。余茂财的恐惧已坐实“上头那人的手段”，影子形状更具体但没剥到那张脸"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第2-3卷",
+      "payoffTiming": "slow-burn",
+      "notes": "ch44恶化后稳定在此状态"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第2卷",
+      "payoffTiming": "mid-arc",
+      "notes": "待ch47，被救女子处置时温蘅找妹妹线索"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第2卷",
+      "payoffTiming": "mid-arc",
+      "notes": "余茂财的证词和账册中未出现此记号"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第1卷中段",
+      "payoffTiming": "mid-arc",
+      "notes": "主线之一，慢烧"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "第2卷",
+      "payoffTiming": "mid-arc",
+      "notes": "不在这案目前可触范围"
+    }
+  ]
+}

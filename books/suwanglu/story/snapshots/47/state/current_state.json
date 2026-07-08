@@ -1,0 +1,53 @@
+{
+  "chapter": 47,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇·问罪司后院偏房 → 廊下",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞未消——右手掌心血痂仍在（暗紫色），攥拳时发僵（未恶化亦未消退）；全程旁观温蘅查看被养女子，内心受到触动（“那种被掰碎的感觉，他认得”），心里发凉但未点破身世；情绪基调为克制下的钝痛和共鸣，章末独自站在院中，看着枯叶卷进阴影，心里有一种“痒”——想抠开血痂看底下长成什么样了（对自身处境的暗喻，但不下结论）",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "温蘅确认妹妹当年也走了同一条养人链的路——方向坐实，但具体下落／是否活着仍未知；沈砚维持对沾煞的克制，继续追查余茂财的旧账线索",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞未消退且随时可能恶化；温蘅确认妹妹的下落后内心受创但克制不表露——她不能在人前尤其是沈砚面前失控；温蘅已试探性问及“有没有年纪更小的”／“相貌有点像”，“养人”的路数与妹妹的底子吻合但无直接证据；沈砚心知温蘅在找妹妹，但不点破——两人心里都有事，默契进一步加深",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "敌－灰衣瘦高个（灭口者，已脱身，但还在外面）；余茂财的“上头那人”（不留名、不留笔迹、多层传话隔开、灭口不留痕——规矩森严的暗组织）；未知－孙寡妇（主动来问罪司打听，说“有个姐妹也被这么弄走”——可能是新线索源）；友－温蘅（在场并肩查完被养女子状态，心防裂开更深一层）、问罪司周差头（配合安置）",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：养人链已坐实、余茂财已入官牢，但上头的人仍藏得极深、灭口能力强；温蘅私线确认方向，与官差办案的界限开始模糊；内在：沈砚沾煞未消且在倒计时中；温蘅亲眼看见被养女子的结局后，对妹妹的生死预期降到最低——两人的个体负担都在加重，但互为彼此的克制力",
+      "validFromChapter": 47,
+      "validUntilChapter": null,
+      "sourceChapter": 47
+    }
+  ]
+}

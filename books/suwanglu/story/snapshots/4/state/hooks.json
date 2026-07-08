@@ -1,0 +1,64 @@
+{
+  "hooks": [
+    {
+      "hookId": "H000a",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚为青冥宗灭门唯一遗孤，自幼被城中尊长沈崇岳收养，现为边城验尸坊杂役"
+    },
+    {
+      "hookId": "H000b",
+      "startChapter": 0,
+      "type": "世界设定",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "0",
+      "payoffTiming": "slow-burn",
+      "notes": "初始状态：沈砚天生「溯亡之体」，能读死者残念，触发条件与代价见 book_rules"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "断指凶手身份（锁定第三码头讨债帮的某个断指纤夫）",
+      "payoffTiming": "near-term",
+      "notes": "约第6章锁定具体人物"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "deferred",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "mid-arc",
+      "notes": "留到第5章揭示"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 3,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "女尸身份揭晓（苏蘅）",
+      "payoffTiming": "mid-arc",
+      "notes": "待后续章节揭示"
+    },
+    {
+      "hookId": "H006",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "凶手身份锁定",
+      "payoffTiming": "near-term",
+      "notes": "新埋钩，约第6章锁定"
+    }
+  ]
+}

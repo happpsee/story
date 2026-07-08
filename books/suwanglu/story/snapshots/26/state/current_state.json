@@ -1,0 +1,53 @@
+{
+  "chapter": 26,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇，远来客栈房间（沈砚房间）",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沈砚：完成上午走访，确认五名死者生前共性（三年前替同一外乡人干活，钱未结清）。获得新线索：镇外老宅有同类圆石记号、教书先生学堂被翻、后窗有女人手印、保长与两家大铺子合捂此案。与温蘅碰头交换信息，两人互有保留。计划今夜趁天黑前往木牌地址（镇北）。消耗三枚铜钱买消息。沾煞冷意维持。",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "找到灰长衫的上线（木牌地址，镇北）；兼查闹鬼案真相：共性已铺——“三年前同一人”这层浮出水面，真凶身份/幕后待揭。",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沈砚：沾煞冷意持续；温蘅：个人旧案不能公开；两人刚搭伙，各有保留；保长势力盯防，白天行动受限。",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "与温蘅维持临时搭档（信息交换但互留后手，双方都意识到对方有所隐瞒）。保长赵德厚明确表现出“让沈砚走”的意图，成为明面阻力。药铺掌柜（暂缺）、两家大铺子合捂案子，属阻力方。",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突：沈砚确认死者共性（三年前同个外乡人），将此案从“随机闹鬼”钉为“挑着杀”；但保长和镇势力合捂，第四家被翻、第五家被拦，信息受阻。需要情报继续深入，决定趁夜行动。",
+      "validFromChapter": 26,
+      "validUntilChapter": null,
+      "sourceChapter": 26
+    }
+  ]
+}

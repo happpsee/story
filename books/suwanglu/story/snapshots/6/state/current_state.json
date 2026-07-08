@@ -1,0 +1,53 @@
+{
+  "chapter": 6,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·验尸坊",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（魂力约七缕），溯亡后遗症渐退（脑袋仍沉，但眩晕已缓），一夜未睡但精神清醒。情绪从震惊/寒意升级为有物证支撑的追查决心——从「被死人的秘密缠住的不安」变为「有明确方向可追的冷静」",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "今天之内去第三码头调查断指凶手（计划找由头出去：替老王头收浮尸或送信）",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微、溯亡每用必折心血、一具无名女尸的案子和「被死者认识」的秘密缠住了他",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（老王头工作关系；刘仵作已结案不指望）",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：女尸案从「确认谋杀」推进至「凶手画像锁定——第三码头讨债帮断指纤夫」；但刘仵作已结案，无法走官面翻案。内部：从「被死人的名字缠住的不安」转为「必须亲自去查、替她找出那只手」的决意——他已从被动卷入者变为主动追查者",
+      "validFromChapter": 6,
+      "validUntilChapter": null,
+      "sourceChapter": 6
+    }
+  ]
+}

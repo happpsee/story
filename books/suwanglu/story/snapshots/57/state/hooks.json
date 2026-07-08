@@ -1,0 +1,74 @@
+{
+  "hooks": [
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 54,
+      "expectedPayoff": "温蘅妹妹的下落",
+      "payoffTiming": "mid-arc",
+      "notes": "**本章不推进**：温蘅路上确认妹妹“要么还在那条线上，要么已经挣脱”，但“不是现在顺着路去追就能找到的”——方向不丢但暂不追，符合Chapter Memo的defer安排"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 57,
+      "expectedPayoff": "'无挣扎'手法+同心圆记号——三案手法比对一致，坐实同一只手从十六年前延伸至今",
+      "payoffTiming": "mid-arc",
+      "notes": "同心圆记号首次出现在衙门保护伞层级（戴青玉扳指者手腕），将清河镇养人链与李河镇衙门连接起来——同一只手的触角比预想深"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "青冥宗灭门现场为何无残念",
+      "payoffTiming": "slow-burn",
+      "notes": "本章不推进"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 51,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 57,
+      "expectedPayoff": "死者因为‘货对上了’被灭口——这批非法货物源头/种类/流向是什么？与清河镇养人链、同心圆记号是否有关联？",
+      "payoffTiming": "near-term",
+      "notes": "本章形成：死者数铜钱时说‘货对上了’，随后被勒死——说明账目核对完成即被灭口，这是常见于内幕性生意的‘对账即封嘴’模式。结合清河镇养人链（也是‘货’的同一套话术），引出李河镇这条线是否与本线嵌套的疑问，但本章正文仅暗示未直接确认耦合"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 53,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 53,
+      "expectedPayoff": "沈砚何时开始成为棋局中的子——是从出生就被选为鼎，还是后来被选中养起来的？",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不推进，保留从53章推进的认知"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 55,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 55,
+      "expectedPayoff": "山脚下那盏被压灭的灯火",
+      "payoffTiming": "slow-burn",
+      "notes": "**本章新建**：沈砚余光瞥见远处山脚有一点灯火在瞬间熄灭，像被东西压灭而非自然灭。他多看了两眼但未声张——给读者的浅钩，为十几章后宁河渡口方向的反扑埋伏笔"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 55,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 57,
+      "expectedPayoff": "张四海是什么人 / 布条上的线索——张四海替东街周家管外面事，亲手勒死对账伙计，之上有戴扳指的发令者",
+      "payoffTiming": "near-term",
+      "notes": "推进：本章从direction-locked升级为progressing——市井信息（茶棚老汉+掌柜）坐实张四海是周家工具人；溯亡确认张四海亲手杀人，且其上首戴青玉扳指者在旁监看（袖口暗红公服指向衙门层保护伞）"
+    }
+  ]
+}

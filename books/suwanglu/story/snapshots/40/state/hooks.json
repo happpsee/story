@@ -1,0 +1,105 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "理由：场景不允许"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "终局",
+      "notes": ""
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "理由：场景不允许"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "沾煞暂时压下去，但已到危险边缘——收不回来，只压下去留后续处理"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "诡计已解明，幕后真凶待段四破"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": ""
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "终局",
+      "notes": ""
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 40,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "本章沈砚端灯时心口冷意再次上顶，感觉有东西在胸口翻身，但被深吸气压回。自主意识迹象持续，未进一步升级至失控。",
+      "payoffTiming": "mid-arc"
+    },
+    {
+      "hookId": "H034",
+      "startChapter": 34,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "情绪兑现但不坐实结论"
+    },
+    {
+      "hookId": "H037",
+      "startChapter": 39,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "为后续入魔线铺第一个实感台阶；本章只让沈砚“感觉到有什么在替自己使劲”，不下判断"
+    },
+    {
+      "hookId": "H038",
+      "startChapter": 39,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 40,
+      "expectedPayoff": "卷三换鼎",
+      "notes": "温蘅看到沈砚仅靠账页折痕就推出方位，目光多停一息，内心起疑但未开口追问。沈砚故意不抬头避问。关系张力加深，信任暗隙扩大。",
+      "payoffTiming": "near-term"
+    }
+  ]
+}

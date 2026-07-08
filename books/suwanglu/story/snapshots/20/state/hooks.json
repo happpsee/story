@@ -1,0 +1,62 @@
+{
+  "hooks": [
+    {
+      "hookId": "H021",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "对方能用沈砚的“脸”杀人（含假脸能被人为植入残念）",
+      "notes": "本章核心新威胁——不点破谁在操作，只留寒气。沈砚已确认死者死前认出的脸是被编排的，但不知道谁在操作。"
+    },
+    {
+      "hookId": "H022",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "死者死前见到的脸是被人“塞进残念”的不属于本人",
+      "notes": "残念记忆可能是人为植入的假象，不一定是真实凶手。沈砚已推演出这一结论（“残念会说谎”的进阶形态——不仅死者可能认错，记忆本身可能被编排）。"
+    },
+    {
+      "hookId": "H019",
+      "startChapter": 18,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "确认女尸与断指男人（凶手）是否在本章所述的打听活动期间有交集",
+      "payoffTiming": "mid-arc",
+      "notes": "本章通过新尸逆向兑现：沈砚从余大残念推断对方能操纵残念记忆（编排死者临死前看到的脸）→ 女尸苏蘅看见的“断指男人”也可能是被编排的假象，但不等于女尸线结束。从open推进至advancing。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "character",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "煞气能炼化但会留疤，下次炼更重的念前得先扛住",
+      "payoffTiming": "mid-arc",
+      "notes": "本章被正文白字调用：“沾煞之后他本来以为自己能忍，心口那团冷东西让他看什么都带一层戾气，但也让他更不容易慌。” 心口之冷在新尸刺激下被进一步激活，但不失控，底色变深。从open推进至progressing。"
+    },
+    {
+      "hookId": "H010",
+      "startChapter": 17,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "揭示‘往深里挖死的不光是死人’的直接含义",
+      "payoffTiming": "near-term",
+      "notes": "本章正式兑现——沈砚确认自己不是查案者而是被围猎对象，“死的不光是死人”的直接含义是“他也被拖进了死亡陷阱”。从progressing推进至advanced。"
+    },
+    {
+      "hookId": "H023",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "验尸坊内部可能已被渗透（老王头是否可信存疑）",
+      "payoffTiming": "mid-arc",
+      "notes": "沈砚在判断“不能回去”后，首次对老王头产生根本怀疑：“他甚至不知道老王头还是不是他认识的那个老王头。” 这条线往下至少再压3-4章才有推进。"
+    }
+  ]
+}

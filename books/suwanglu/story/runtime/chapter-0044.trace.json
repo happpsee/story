@@ -1,0 +1,79 @@
+{
+  "chapter": 44,
+  "plannerInputs": [
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\author_intent.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\current_focus.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\outline\\story_frame.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\outline\\volume_map.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\chapter_summaries.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\book_rules.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\current_state.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\pending_hooks.md",
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\memory.db"
+  ],
+  "composerInputs": [
+    "D:\\mds\\inkos\\books\\suwanglu\\story\\runtime\\chapter-0044.intent.md"
+  ],
+  "selectedSources": [
+    "runtime/chapter_memo",
+    "story/current_focus.md",
+    "story/author_intent.md",
+    "story/current_state.md",
+    "story/outline/story_frame.md#段-1-主题与基调",
+    "story/outline/story_frame.md#段-2-核心冲突-对手定性-前台-后台双层故事",
+    "story/outline/story_frame.md#段-3-世界观底色-铁律-质感-本书专属规则",
+    "story/outline/story_frame.md#段-4-终局方向-全书-objective",
+    "story/outline/volume_map.md#段-1-各卷主题与情绪曲线",
+    "story/outline/volume_map.md#段-1b-卷一-枯骸-30-章细分-三批-慢节奏开篇-最高优先级",
+    "story/outline/volume_map.md#段-2-卷间钩子与回收承诺-前台-后台双层",
+    "story/outline/volume_map.md#段-3-各卷-okr",
+    "story/outline/volume_map.md#段-4-各卷卷尾必须发生的改变",
+    "story/outline/volume_map.md#段-5-节奏原则",
+    "story/chapter_summaries.md#recent_titles",
+    "story/chapters#recent_endings",
+    "story/current_state.md#当前冲突",
+    "story/current_state.md#当前目标",
+    "story/current_state.md#主角状态",
+    "story/current_state.md#当前限制",
+    "story/chapter_summaries.md#36",
+    "story/chapter_summaries.md#38",
+    "story/chapter_summaries.md#41",
+    "story/chapter_summaries.md#42"
+  ],
+  "contextTiers": {
+    "protectedSources": [
+      "runtime/chapter_memo",
+      "story/current_focus.md",
+      "story/author_intent.md",
+      "story/current_state.md",
+      "story/outline/story_frame.md#段-1-主题与基调",
+      "story/outline/story_frame.md#段-2-核心冲突-对手定性-前台-后台双层故事",
+      "story/outline/story_frame.md#段-3-世界观底色-铁律-质感-本书专属规则",
+      "story/outline/story_frame.md#段-4-终局方向-全书-objective",
+      "story/outline/volume_map.md#段-1-各卷主题与情绪曲线",
+      "story/outline/volume_map.md#段-1b-卷一-枯骸-30-章细分-三批-慢节奏开篇-最高优先级",
+      "story/outline/volume_map.md#段-2-卷间钩子与回收承诺-前台-后台双层",
+      "story/outline/volume_map.md#段-3-各卷-okr",
+      "story/outline/volume_map.md#段-4-各卷卷尾必须发生的改变",
+      "story/outline/volume_map.md#段-5-节奏原则",
+      "story/current_state.md#当前冲突",
+      "story/current_state.md#当前目标",
+      "story/current_state.md#主角状态",
+      "story/current_state.md#当前限制"
+    ],
+    "compressibleSources": [
+      "story/chapter_summaries.md#recent_titles",
+      "story/chapters#recent_endings",
+      "story/chapter_summaries.md#36",
+      "story/chapter_summaries.md#38",
+      "story/chapter_summaries.md#41",
+      "story/chapter_summaries.md#42"
+    ]
+  },
+  "tokenBudget": {
+    "protectedTokens": 6663,
+    "compressibleTokens": 273,
+    "totalSelectedTokens": 6936
+  },
+  "notes": []
+}

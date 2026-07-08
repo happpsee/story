@@ -1,0 +1,53 @@
+{
+  "chapter": 58,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "柳集镇·干涸河沟旁（已查完周家货仓，计划天亮去龙泉庄）",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "右手旧伤未愈（攥拳吃力）；情绪从戒备转为冰冷——确认“卖人只是最外面那层皮”，货仓账本查出筛选机制与龙泉庄去向，嗅到更深目的；未使用溯亡，无额外代价",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "前往龙泉庄，查清“不卖的货”的最终去向与用途",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "对方已知道有人潜入了货仓（守夜人可能天亮前就会查觉）；危险层级从地方保护伞向更高层延伸；右手受限影响搏击",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅：信任固化——温蘅全程协作无间，两人已形成无声配合（眼神即懂）；共同对“龙泉庄”和“处理”二字发凉",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "信息冲突升级——确认养人链表层之下有更大的目的：被掳者按条件筛选，部分“货”不卖，往龙泉庄送，有人被“处理”；对手层级不止于地方衙门，网往上还有更高层",
+      "validFromChapter": 58,
+      "validUntilChapter": null,
+      "sourceChapter": 58
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": 1,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：坊里接连出现死法蹊跷却被草草定案的无名尸；内部：「用回避换安全」的本能 与 隐隐的不安 相争",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟或敌人（老王头为工作关系，不涉核心）",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "安稳苟活、别被人盯上；近来坊里接连几具死法蹊跷的无名尸被仵作敷衍定案，他在犹豫要不要多管",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·验尸坊",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁，无青冥宗相关记忆）、隐姓埋名（从军后改名沈七）、境界低微（凝魂初境、无魂力功法）、溯亡每用必折心血",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（隐匿修行、魂力微薄），边城验尸坊杂役，隐姓埋名作沈七；独居漏风小屋，怕黑、夜里点劣油灯",
+      "validFromChapter": 0,
+      "validUntilChapter": null,
+      "sourceChapter": 0
+    }
+  ]
+}

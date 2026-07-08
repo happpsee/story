@@ -1,0 +1,103 @@
+{
+  "hooks": [
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 30,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "**第30章卷一钩尾「旧画一击」点燃**：沈砚在老宅翻出青冥宗门人旧画，认出山门+幼年的自己；画来自暗线节点（竹筒藏柜夹层、封泥是软的→被人故意放给他找）。点燃「我与青冥宗有关」一层，身世真相未揭（失忆原因/放画者/换鼎暗线全部压住）。"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 30,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸），与这串案子的关联",
+      "payoffTiming": "mid-arc",
+      "notes": "旧画坐实老宅/清河镇势力与青冥宗灭门案有直接关联（画出现在节点老宅中），但灭门真相不给答案。状态升为「关联线确认」。"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 29,
+      "expectedPayoff": "清河镇「闹鬼」连环案真相——五名死者其实是人为所害、真凶是谁",
+      "notes": "第30章获新物证：短杵（刻同心圆+小字）、药方纸（「药似不对，须减量」）。物证链持续并轨。"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 30,
+      "expectedPayoff": "死者身下/老宅刻「同心圆眼睛」纹的黑灰石片/记号是什么——疑为织网者/敛魂势力的标记",
+      "payoffTiming": "mid-arc",
+      "notes": "短杵底部刻同心圆图案，确认与老宅外墙、死者身下石片同源。标记出现频次升级。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "progressing",
+      "lastAdvancedChapter": 28,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬，会不会越走越偏（入魔倾向）",
+      "payoffTiming": "slow-burn",
+      "notes": "本章无直接推进（冷意未加重；沈砚的恐惧来自身份认知而非沾煞）。"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 18,
+      "expectedPayoff": "那具无名女尸为何认得沈砚、临死喊他本名「沈砚」、专程来找他",
+      "payoffTiming": "endgame",
+      "notes": "本章未推进。旧画只点燃「我与青冥宗有关」，女尸与青冥宗关联留后续揭示。"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 25,
+      "expectedPayoff": "残念会说谎——读的是死者临死「认定」的认知、被真凶利用摆死人脸误导沈砚；幕后是谁",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 20,
+      "expectedPayoff": "有人用「沈砚」的脸/身份杀人嫁祸、能把沈砚的脸摆进死者残念——此人是谁、目的为何",
+      "payoffTiming": "near-term",
+      "notes": "本章未推进。"
+    }
+  ]
+}

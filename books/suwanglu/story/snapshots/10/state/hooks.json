@@ -1,0 +1,63 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "resolved",
+      "lastAdvancedChapter": 10,
+      "expectedPayoff": "弄清讨债帮对码头纤夫的控制程度以及进出纤棚的门路；沈砚通过温蘅旧档核实断指疤脸纤夫（焦三）三年前已死亡——调查主要事实已核实",
+      "payoffTiming": "mid-arc",
+      "notes": "从progressing升为near_resolved；档案虽无特征但死者身份已锁定于焦三，焦点从“他是谁”变为“他怎么能在死后杀人”"
+    },
+    {
+      "hookId": "H004（新编号）",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "青冥宗一夜灭门三百口旧案（未挂钩沈砚）",
+      "payoffTiming": "mid-arc",
+      "notes": "仅在旧档中补充了焦三的背景信息，未主动推进青冥宗线"
+    },
+    {
+      "hookId": "H009（新编号）",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "码头暗处有人盯梢沈砚——身份/目的未明",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未涉及码头暗处情节，无推进"
+    },
+    {
+      "hookId": "mystery-揭示温蘅私下寻找的年轻女子身份及其与...",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "揭示温蘅私下寻找的年轻女子身份及其与案件的关联",
+      "payoffTiming": "mid-arc",
+      "notes": "本章确认非苏蘅，但未进一步说明身份"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未动"
+    },
+    {
+      "hookId": "[new] H010",
+      "startChapter": 10,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 10,
+      "expectedPayoff": "一张属于死人的脸，在溯亡里按死了活人——焦三的死亡记录与残念所见正面冲突，“死人杀人”的诡异疑点",
+      "notes": "批一核心新钩，首次于章尾织入"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["D:/mds/inkos/.claude/hooks/stop-summary.mjs"],
+            "timeout": 15,
+            "statusMessage": "沉淀本轮经验…"
+          }
+        ]
+      }
+    ]
+  }
+}

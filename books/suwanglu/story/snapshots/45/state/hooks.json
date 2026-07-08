@@ -1,0 +1,44 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 0,
+      "type": "悬疑弧（养人链底层·余茂财）",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch46 全兑",
+      "payoffTiming": "mid-arc",
+      "notes": "抓捕成功（H026 open→near_payoff），撬口成功一半（near_payoff→partial_payoff）"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 0,
+      "type": "悬疑弧（灰衣瘦高个·灭口者）",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "段四后段/段五（ch46或更晚）",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不动——H020的推进暂缓，ch46全兑时只涉及养人链上层，灰衣人线待后续"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 0,
+      "type": "主线层（同心圆眼睛记号）",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "段五（ch46更稳）",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不动——余茂财层次低，同心圆记号是更上层的印记，待ch46余茂财全开口后再关联"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 0,
+      "type": "悬疑弧（守拙诀来历）",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三",
+      "payoffTiming": "mid-arc",
+      "notes": "本弧不动"
+    }
+  ]
+}

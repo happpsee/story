@@ -1,0 +1,85 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 22,
+      "type": "主线·单元",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "ch43-55",
+      "notes": "单元案主钩，ch28无直接推进，但保长行动间接证实共性重要"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 22,
+      "type": "主角·代价",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "持续",
+      "notes": "本章从advancing推进至near_payoff，温蘅已明确察觉"
+    },
+    {
+      "hookId": "H023",
+      "startChapter": 22,
+      "type": "主线·伏笔",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三揭穿",
+      "notes": "凶手借力打力、不亲自杀沈砚，手法体现仇恨深度"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 26,
+      "type": "主线·细节",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "卷三揭穿",
+      "notes": "标记从“墙上刻痕”升级为“随身信物”，凶手或外乡人身份关联加强"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "物证·子线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "下一章与其他物证并轨比对",
+      "notes": "黑漆木屑"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 25,
+      "type": "物证·子线索",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "留到更深时刻",
+      "notes": "眼睛石片"
+    },
+    {
+      "hookId": "H029",
+      "startChapter": 26,
+      "type": "主线·子线",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "本段不破",
+      "notes": "“三年前外乡人”身份仍是谜，但保长的恐惧证实了它的分量"
+    },
+    {
+      "hookId": "H030",
+      "startChapter": 26,
+      "type": "支线·待开启",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "下文",
+      "notes": "保长儿子失踪线索"
+    },
+    {
+      "hookId": "H031",
+      "startChapter": 28,
+      "type": "主线·新开",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "清河镇案破时一同回收",
+      "notes": "此钩确认凶手是有思考能力的人，借全镇势力围猎沈砚和温蘅"
+    }
+  ]
+}

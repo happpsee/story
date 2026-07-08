@@ -1,0 +1,43 @@
+{
+  "hooks": [
+    {
+      "hookId": "H008",
+      "startChapter": 0,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 48,
+      "expectedPayoff": "卷二末·温蘅入队后",
+      "payoffTiming": "near-term",
+      "notes": "推进：温蘅主动向沈砚摊牌妹妹走了同一条链子，方向与余茂财账册‘往南’货一致——从单人追查转为两人共同目标，且确认了地理方向"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 48,
+      "expectedPayoff": "卷三",
+      "payoffTiming": "mid-arc",
+      "notes": "推进：温蘅查明三个月前告病的主事是被调走的，调令从上头下来——官面切线（调人压案）证据明朗化；郑主事暗示可私下查，坐实对方在官面有人"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 22,
+      "type": "mystery",
+      "status": "resolved",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "章末已闭环",
+      "notes": "open→partial_payoff→resolved（养人链闭环完全兑现）"
+    },
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 48,
+      "expectedPayoff": "揭开宁河渡口接货人的身份",
+      "payoffTiming": "near-term",
+      "notes": "沈砚计划明日去宁河渡口查‘往南’货的接手环节——渡口有人接货这条线索在正文中明确出现，形成一个即将去兑现的调查目标"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "从 open→near_payoff"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "从 open→near_payoff"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "slow-burn",
+      "notes": "未推进"
+    },
+    {
+      "hookId": "H034",
+      "startChapter": 34,
+      "type": "**open**",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "从 open→progressing"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "从 open→advancing"
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "endgame",
+      "notes": "未推进"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "endgame",
+      "notes": "未推进"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "未推进"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 26,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "未推进"
+    }
+  ]
+}

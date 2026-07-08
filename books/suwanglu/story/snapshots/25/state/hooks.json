@@ -1,0 +1,94 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 25,
+      "expectedPayoff": "揭示清河镇闹鬼案真相（五名死者死因、人为作案手法、真凶身份）",
+      "payoffTiming": "mid-arc",
+      "notes": "**重大推进**。沈砚通过溯亡确认闹鬼案为人为作案：凶手是年轻女人（白皮肤、嘴角微翘、深红衣裳、绣暗花纹衣领、三枚银色戒指），死者认识她、见面情绪为愧疚。死者死前被下安神药（舌根泛白、药味苦微腥），说不出话使不上劲。死者指甲缝有黑漆木屑。坐实人为操作手法。凶手体貌特征已获取，真凶身份未揭。"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 25,
+      "expectedPayoff": "残念会说谎——读的是死者临死「认定」的认知、被真凶利用来摆死人脸误导沈砚；幕后是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "**推进（埋影子）**。溯亡片段中死者看到的是年轻女人面孔，但沈砚此前从未接触过此女——与第20章沈砚被用自己脸嫁祸形成对比，“死者认定的脸”这一角度有残念说谎的潜在影子（未见说谎实例，但为残念误导的可能性埋了结构呼应）。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "open",
+      "lastAdvancedChapter": 25,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬，会不会越走越偏（入魔倾向）",
+      "payoffTiming": "slow-burn",
+      "notes": "**推进**。正文明确描写“心口那股冷意涌上来，比白天更重”、“指尖在抖”、“沾煞代价一天比一天重”。溯亡后沾煞加重体现。"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 23,
+      "expectedPayoff": "揭示‘死人作案’案中两具被提前挖走的尸体的去向与意义",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 23,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 23,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸），与这串「死人作案」案的关联",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 22,
+      "expectedPayoff": "是谁知道沈砚会溯亡、专门设局用死人脸误导他、把他当猎物围捕",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张「颧骨高左眉疤右手断食指」的脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 16,
+      "expectedPayoff": "那个瘦高外乡人是谁——先于沈砚查焦三、搬走焦三尸骨只留一截断指",
+      "payoffTiming": "mid-arc",
+      "notes": "本章未推进。"
+    }
+  ]
+}

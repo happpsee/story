@@ -1,0 +1,53 @@
+{
+  "chapter": 10,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·案牍房（查旧档）→案牍房门口街边→茶水摊→验尸坊院子→里屋",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境，魂力约九缕；情绪从警觉与不安彻底转为背脊发凉的寒意——确认焦三八已死，但溯亡所见的杀人之手确属此人；信息缺口从“他消失在码头”变为“他三年前就死了”；身体状态正常",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "弄清楚一个死了的人如何在杀人（从“找到断指纤夫”位移为“查证死人杀人的诡异事实”）",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（凝魂初境、无功法）、溯亡每用必折心血、已被码头帮派记住脸、被温蘅盯上、被码头暗处不知名者盯上",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "温蘅（仍为互相试探的对手，但已通过旧档帮她查案，关系略有松动但未实质改变）；码头暗处不知名者仍在盯梢（身份未明）",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：线索从“找得到的人”变为“已经埋了的人”——追查方向中断；内部：溯亡所见的事实与官方记录正面冲突，出现“死人杀人”的逻辑缺口，沈砚被这个缺口卡住、发冷，不知如何继续",
+      "validFromChapter": 10,
+      "validUntilChapter": null,
+      "sourceChapter": 10
+    }
+  ]
+}

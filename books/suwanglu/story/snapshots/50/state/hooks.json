@@ -1,0 +1,54 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "第13章想通那张脸是借死人焦三的；主线之一，慢烧；ch49未推进"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 50,
+      "expectedPayoff": "暗处盯着沈砚的训练有素势力是谁；养人链「上头那人」+本地官面保护伞是谁",
+      "payoffTiming": "slow-burn",
+      "notes": "第7-21章被盯；ch45-46余茂财供出「上头有人」；ch48保护伞切线坐实；ch49沈砚内心独白提及“有人在很久以前就开始动他，在他的记忆还没成型的时候，就已经被人掰碎了”——暗示身世与养人链同源，但不点名"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 49,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子是谁（她妹妹）、妹妹现在在哪",
+      "payoffTiming": "mid-arc",
+      "notes": "ch35-36温蘅亲口找妹妹；ch47在被养女子身上确认妹妹当年多半也走了这条路（方向坐实）；ch48温蘅向沈砚挑明；ch49温蘅追问沈砚时提及“你见过那些被养的女子吗”，呼应妹妹方向"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 16,
+      "expectedPayoff": "那个瘦高外乡人是谁——先于沈砚查焦三、搬走焦三尸骨",
+      "payoffTiming": "mid-arc",
+      "notes": "第11/16章；清河镇案外乡人疑与其有关；ch49未推进"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "resolved",
+      "lastAdvancedChapter": 50,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬，会不会越走越偏（入魔倾向）",
+      "payoffTiming": "slow-burn",
+      "notes": "第19章沾煞→25/28/39章加重（临界）；ch44硬仗松守拙诀以沾煞提速、右手血印渗血结暗紫痂、温蘅看见；ch46后暂稳→ch49恶化：暗紫蔓延至手腕、皮肤冰凉、心口冷、戾气压不住、眩晕——温蘅目击并点破；ch50将收束（此处代价不再仅是“症状”，而是沈砚被逼到要开口的当口）"
+    }
+  ]
+}

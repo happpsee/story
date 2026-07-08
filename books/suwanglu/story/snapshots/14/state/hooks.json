@@ -1,0 +1,103 @@
+{
+  "hooks": [
+    {
+      "hookId": "H014",
+      "startChapter": 14,
+      "type": "规则",
+      "status": "open",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "同质衰减——沈砚通过炼化坐实：同样死法/执念类型的残念炼一次比一次少，得找“不一样”的尸骸",
+      "payoffTiming": "near-term",
+      "notes": "第14章新开：沈砚炼尽手头残念后发现收益极低，自我推导出“同一种残念越炼越少”的规则，并列出推断（溺死/摔死/掐死这些边城常见死法都类似，收益递减）。不往下推具体规格，仅点出方向。"
+    },
+    {
+      "hookId": "H015",
+      "startChapter": 14,
+      "type": "代价",
+      "status": "open",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "沾煞风险——沈砚琢磨“死得特别惨、怨气重的残念”可能炼得更快但会沾煞（噩梦/胃口变差/变冷变狠变狂）",
+      "payoffTiming": "mid-arc",
+      "notes": "第14章新开：沈砚回想老王头提过的“沾煞”警告，但不深究，仅作为他知道但还没试过的选项悬着。"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 14,
+      "expectedPayoff": "沈砚开始怀疑她喊“沈砚”是假的 / 意识到自己可能是被查的",
+      "payoffTiming": "slow-burn",
+      "notes": "第13章新开；第14章沈砚在章首自我确认“想通了又怎样？自己是不是被盯上也不知道，苏蘅喊名字是真是假也不知道”——H013处于被提及但未推进的状态。memo要求从open推进至pressured，正文中沈砚在章首对该怀疑进行了一次确认性重复（“苏蘅喊他名字是真是假他也不知道”），符合pressured定义——压力持续存在，尚未有新证据。"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、右手断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "第14章章尾沈砚决定去第三码头“不是去查那个断指凶手，那张脸他现在还不敢全信”——H001维持progressing，未被使用但未被放弃。"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "resolved",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "残念会说谎——机理想通",
+      "notes": "第14章章首沈砚在内心确认“把‘残念会说谎’翻烂”——该钩已兑现规则认知，状态更新为resolved。注：案子未破，只是金手指规则已被主角摸清。"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "是谁先于沈砚去查焦三、搬走焦三尸骨只留一截断指、为何如此",
+      "payoffTiming": "mid-arc",
+      "notes": "第14章章尾沈砚决定去找外乡人留下的线索——H011被提及未推进，但成为沈砚下一行动的方向。"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "slow-burn",
+      "notes": "第14章章首沈砚在内心顺带提及怀疑——未推进。"
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 11,
+      "expectedPayoff": "焦三的死不是意外——他死前说有人要弄死他、有个年轻人盯着他",
+      "payoffTiming": "mid-arc",
+      "notes": "第14章未推进。"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "第14章未提及。"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 9,
+      "expectedPayoff": "青冥宗灭门真相（三百口一夜成枯骸）",
+      "payoffTiming": "endgame",
+      "notes": "第14章未提及（按memo defer）。"
+    }
+  ]
+}

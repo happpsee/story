@@ -1,0 +1,76 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "near-term",
+      "notes": "从progressing升级为pressured，真相逼近"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "slow-burn",
+      "notes": "本章不做resolve，但沈砚已主动把二者拆开来看"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "slow-burn",
+      "notes": "本章未直接推进H002，但通过焦三的话做了暗示性关联"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "endgame",
+      "notes": "未推进"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "本章不动"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "本章新开，为下一章“谁的势力”埋信"
+    },
+    {
+      "hookId": "H012",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "本章新开，给焦三的死加“不是意外”的疑点，与第9章“有人封口”呼应"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "mid-arc",
+      "notes": "码头暗处有人盯梢"
+    }
+  ]
+}

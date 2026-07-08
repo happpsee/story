@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "hookId": "H002",
+      "startChapter": 5,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "解释苏蘅为何临死认得沈砚、喊出他的本名「沈砚」",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未推进，保持原状"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "断指凶手身份：颧骨高、左眉疤、右手断食指的大汉",
+      "payoffTiming": "near-term",
+      "notes": "从「溯亡看见」推进至「物证坐实+锁定第三码头讨债帮」；批一末（约第10章）发现这张脸查无活人——为 H003 埋信"
+    }
+  ]
+}

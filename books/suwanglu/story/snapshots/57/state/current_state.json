@@ -1,0 +1,61 @@
+{
+  "chapter": 57,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "从认知冲突升级为实际武力冲突——对方已主动夜袭，沈砚与温蘅的行踪已暴露，李河镇有对方眼线；统一战线的深度比清河镇更危险（衙门保护伞+周家势力）",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅：信任再固化——温蘅亲眼见溯亡全过程，主动配合搜身、推理竹牌，两人形成快速作战协作",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "天亮前离开当前客栈，隐蔽调查戴青玉扳指者（衙门中人）及周家与同心圆的关系",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "李河镇·客栈（已计划天亮前换住处）",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "被对方提前盯上（纸写‘先拿住’），行动必须更隐蔽；溯亡代价（头痛鼻血）可忍但不宜连续使用；右手受限影响搏击",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    },
+    {
+      "subject": "current_state",
+      "predicate": "外部冲突",
+      "object": "已离开吴山镇，脱离上一段案场；新方向锁定——李河镇·张四海；路上出现一瞬异常（赶驴老汉的说不上的不对劲、远处压灭的灯火），尚未发酵",
+      "validFromChapter": 55,
+      "validUntilChapter": null,
+      "sourceChapter": 55
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "右手旧伤未愈（攥拳吃力）；使用溯亡后太阳穴剧痛、鼻血流淌（轻度代价擦了又流）；情绪从平静转为高度戒备，确认被盯上后决定天亮前转移",
+      "validFromChapter": 57,
+      "validUntilChapter": null,
+      "sourceChapter": 57
+    }
+  ]
+}

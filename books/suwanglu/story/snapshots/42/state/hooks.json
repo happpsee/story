@@ -1,0 +1,134 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 42,
+      "expectedPayoff": "清河镇「闹鬼」连环案真相——五名死者其实是人为所害、真凶是谁",
+      "payoffTiming": "near-term",
+      "notes": "ch42截货+拿住赵六+账册确认余茂财=陈济堂的上家（但余茂财之上还有人）"
+    },
+    {
+      "hookId": "H028",
+      "startChapter": 31,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 42,
+      "expectedPayoff": "是谁在「养」像刘采菱这样的杀人/听话棋子、那「人已不似人」的药/手法是什么、规模多大",
+      "payoffTiming": "mid-arc",
+      "notes": "ch42坐实那“四份货”的药粉实物+搬货链条（通顺→赵六→余茂财→陈济堂→养人）；**养人链本地三层轮廓已全**"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 42,
+      "expectedPayoff": "死者身下/老宅刻「同心圆眼睛」纹的记号是什么——疑为织网者/敛魂势力的标记",
+      "payoffTiming": "mid-arc",
+      "notes": "ch42赵六腰牌背面刻同心圆眼睛记号——**坐实此记号与吴山接货点/通顺客栈相关**"
+    },
+    {
+      "hookId": "H005",
+      "startChapter": 30,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "揭示沈砚与青冥宗的真实关系及失忆原因",
+      "payoffTiming": "endgame",
+      "notes": "ch42未碰——严格按意图压住"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬，会不会越走越偏（入魔倾向）",
+      "payoffTiming": "slow-burn",
+      "notes": "ch42冷意仍在但比前几章轻（因未动用渊藏术）"
+    },
+    {
+      "hookId": "H004",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 37,
+      "expectedPayoff": "青冥宗灭门真相与这串案子的关联",
+      "payoffTiming": "endgame",
+      "notes": "ch42未推进"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "ch42未推进（显式defer）"
+    },
+    {
+      "hookId": "H011",
+      "startChapter": 11,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 16,
+      "expectedPayoff": "那个瘦高外乡人是谁——先于沈砚查焦三、搬走焦三尸骨",
+      "payoffTiming": "mid-arc",
+      "notes": "ch42未推进（显式defer）"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "那具无名女尸为何认得沈砚、临死喊他本名「沈砚」、专程来找他",
+      "payoffTiming": "endgame",
+      "notes": "ch42未推进（显式defer）"
+    },
+    {
+      "hookId": "H016",
+      "startChapter": 20,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "有人用「沈砚」的脸/身份杀人嫁祸、能把沈砚的脸摆进死者残念——此人是谁、目的为何",
+      "payoffTiming": "endgame",
+      "notes": "ch42未推进（显式defer）"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 9,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "暗处一直盯着沈砚的那股训练有素的势力是谁",
+      "payoffTiming": "endgame",
+      "notes": "ch42未推进（显式defer）"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 42,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 42,
+      "expectedPayoff": "本地有人一直在压案，把这事的痕迹从县衙到验尸坊遮了两年",
+      "payoffTiming": "near-term",
+      "notes": "赵六供述“每次出货从县衙到验尸坊一路通畅”自然露出的新方向；不点名是谁，只露方向"
+    },
+    {
+      "hookId": "[new]",
+      "startChapter": 42,
+      "type": "关系",
+      "status": "open",
+      "lastAdvancedChapter": 42,
+      "expectedPayoff": "沈砚对温蘅半坦白：查案有一半是为自己，与十六年前那摊事是同一个根",
+      "payoffTiming": "near-term",
+      "notes": "情感缺口——温蘅知道他有更大的秘密但不追问"
+    }
+  ]
+}

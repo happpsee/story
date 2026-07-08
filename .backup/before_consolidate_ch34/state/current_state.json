@@ -1,0 +1,53 @@
+{
+  "chapter": 34,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "客栈房间（晨起）→ 茶馆二楼（与温蘅碰头）→ 清河镇医馆（与陈济堂对质）→ 河堤（与温蘅同行）→ 回镇子（暮色）",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "旧画余震转为「压在胸口的负重」而非手抖；通过物证+推理完整拆穿清河镇「闹鬼」机关（致幻药+竹签刻痕+扮鬼+声光烟），确认手法、锁定陈济堂为中间人；陈济堂承认外孙女被绑、被逼制毒/关人/配药，但称幕后是「瘦高个外乡人」且没见过其脸；沈砚推断幕后操盘者更深、决定暂不抓陈济堂、改为从保长赵德厚处查底；心中一闪「这种手法和‘养人’路数有点像」（指向养鼎暗线但不说破）；确认有眼睛在暗中监视（ch31钩延续）。与温蘅分歧未消但协作恢复——两人默契地将分歧压住、把查案放在第一位。",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明早去找保长赵德厚，从账房底本和五个死者的底细入手，查清三年前外乡人租老宅的完整雇佣名单、找出「瘦高个外乡人」身份。",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "身世秘密对温蘅隐瞒持续；与温蘅之间的立场裂缝未消但被协作性压住；有人在暗处全程监视（ch31钩持续）；不能打草惊蛇抓陈济堂否则断线。",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚（隐瞒身世，与温蘅恢复协作）+ 温蘅（与沈砚恢复协作但不认同他前一章的立场）vs 保长赵德厚（潜在阻力/知情者）、「瘦高个外乡人」（幕后操盘者、未露脸）、刘采菱（棋子兼凶手，下落不明）、监视者（身份未明）",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突从「查案vs搭档分歧」双重并行转为「查案进度推进一步、但由于陈济堂只是中间人、真凶面具依旧——冲突向内折叠、蓄力等待下一层揭穿」。两人分歧未消失但此刻被压住，为后续更深的信任裂缝做铺垫。",
+      "validFromChapter": 34,
+      "validUntilChapter": null,
+      "sourceChapter": 34
+    }
+  ]
+}

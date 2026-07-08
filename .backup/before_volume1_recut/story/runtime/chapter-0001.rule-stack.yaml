@@ -1,0 +1,85 @@
+layers:
+  - id: L1
+    name: hard_facts
+    precedence: 100
+    scope: global
+  - id: L2
+    name: author_intent
+    precedence: 80
+    scope: book
+  - id: L3
+    name: planning
+    precedence: 60
+    scope: arc
+  - id: L4
+    name: current_task
+    precedence: 70
+    scope: local
+sections:
+  hard:
+    - story_frame
+    - current_state
+    - book_rules
+    - roles
+  soft:
+    - author_intent
+    - current_focus
+    - volume_map
+  diagnostic:
+    - anti_ai_checks
+    - continuity_audit
+    - style_regression_checks
+overrideEdges:
+  - from: L4
+    to: L3
+    allowed: true
+    scope: current_chapter
+  - from: L4
+    to: L2
+    allowed: false
+    scope: current_chapter
+  - from: L4
+    to: L1
+    allowed: false
+    scope: current_chapter
+activeOverrides:
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 文风走白描:平铺直叙、句子平实直接、以动作/事件推进;别文绉绉(辞藻堆砌/过度写景/书面腔),古风只在用词与背景。
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 同质资源吞噬不写衰减、默认全额结算
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 无铺垫强行塞入新体系/新地图/新外挂解决问题
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 反派像木桩排队送死、核心对手没有试探与误判
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 把所有章节写成高爆裂战斗章
+  - from: L4
+    to: L3
+    target: chapter:1/mustAvoid
+    reason: 力量量级用抽象数字堆砌而非体感传达
+  - from: L4
+    to: L3
+    target: chapter:1/styleEmphasis
+    reason: 不得让沈砚无铺垫觉醒新能力。
+  - from: L4
+    to: L3
+    target: chapter:1/styleEmphasis
+    reason: 不得用「暴涨/海量」跳过魂力结算。
+  - from: L4
+    to: L3
+    target: chapter:1/styleEmphasis
+    reason: 疲劳词清单(冷笑/瞳孔骤缩/不可置信/竟然/仿佛…)审稿重点扫。
+  - from: L4
+    to: L3
+    target: chapter:1/styleEmphasis
+    reason: '**古风 = 背景与文风**:架空东方古代世界;古典白话叙述(验尸坊、竹简、籍帖、宗门、总角……),禁现代词汇与翻译腔。'

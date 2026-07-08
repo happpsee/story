@@ -1,0 +1,104 @@
+{
+  "hooks": [
+    {
+      "hookId": "H026",
+      "startChapter": 24,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "清河镇「闹鬼」连环案真相——五名死者其实是人为所害、真凶是谁",
+      "payoffTiming": "near-term",
+      "notes": "本章从progressing推进至near_payoff（共性已摸清：五名死者均在三年前替同一外乡人干活，钱未结清；镇保长与大铺子合捂；不再像随机闹鬼）。真凶身份未揭。"
+    },
+    {
+      "hookId": "H027",
+      "startChapter": 25,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "死者身下刻「同心圆眼睛」纹的黑灰石片是什么记号——疑为织网者/敛魂势力的标记，可能把清河镇案连回大暗线",
+      "payoffTiming": "mid-arc",
+      "notes": "本章从open推进至progressing（沈砚在街对面墙根发现同类圆石标记，茶摊老板指镇外老宅也有，支了条暗线索）。"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 10,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "残念会说谎——读的是死者临死「认定」的认知、被真凶利用来摆死人脸误导沈砚；幕后是谁",
+      "payoffTiming": "slow-burn",
+      "notes": "第26章未直接推进，但通过共性提及“外乡人”，与H026关联；仍属慢烧。"
+    },
+    {
+      "hookId": "H020",
+      "startChapter": 19,
+      "type": "代价",
+      "status": "progressing",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "沾煞代价——心口发冷、看人带戾气、性情变硬，会不会越走越偏（入魔倾向）",
+      "payoffTiming": "slow-burn",
+      "notes": "本章未明显加重，维持progressing。"
+    },
+    {
+      "hookId": "H013",
+      "startChapter": 13,
+      "type": "诡计",
+      "status": "progressing",
+      "lastAdvancedChapter": 22,
+      "expectedPayoff": "是谁知道沈砚会溯亡、专门设局用死人脸误导他、把他当猎物围捕",
+      "payoffTiming": "mid-arc",
+      "notes": "未推进（仍在清河镇调查中，须到木牌地址才能推进）。"
+    },
+    {
+      "hookId": "H009",
+      "startChapter": 7,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 21,
+      "expectedPayoff": "暗处一直盯着沈砚的那股训练有素的势力是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "未推进（仍在清河镇，镇上盯防可能与这股势力有关，但未正面撞上）。"
+    },
+    {
+      "hookId": "H008",
+      "startChapter": 8,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 8,
+      "expectedPayoff": "温蘅私下在找的那个年轻女子（鹅蛋脸、嘴角小痣）是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不动（defer到第29章左右）。"
+    },
+    {
+      "hookId": "H001",
+      "startChapter": 4,
+      "type": "mystery",
+      "status": "progressing",
+      "lastAdvancedChapter": 13,
+      "expectedPayoff": "断指凶手真身：那张「颧骨高左眉疤右手断食指」的脸是死人焦三的，真正杀人的是谁",
+      "payoffTiming": "mid-arc",
+      "notes": "本章不动（defer到终卷）。"
+    },
+    {
+      "hookId": "[new] H029",
+      "startChapter": 26,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "三年前替同一外乡人干活的五名死者，钱未结清后接连死亡；那个外乡人是谁？",
+      "payoffTiming": "mid-arc",
+      "notes": "新开：共性核心线索。第26章五名死者均指向三年前同一个来镇上的人。不揭身份。"
+    },
+    {
+      "hookId": "[new] H030",
+      "startChapter": 26,
+      "type": "mystery",
+      "status": "open",
+      "lastAdvancedChapter": 26,
+      "expectedPayoff": "镇保长的儿子去年失踪了，保长对外说儿子去外头学手艺",
+      "payoffTiming": "mid-arc",
+      "notes": "新开：正文未直接提及，但预留了“保长有儿子失踪”的悬念空间（沈砚从走访中隐约感受到保长捂案可能与自家有关）。支线待发掘。"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chapter": 39,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "吴山县城·通顺客栈 → 平安客栈（住下）",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞明显加重（胸口冷意压不住、从手臂向指尖蔓延、有自主意识迹象——不是他的念头在替他使劲、替他说话）；在通顺客栈差点失控伤人，被温蘅拉住后后怕；首次明确害怕“自己变不像人”；右手掌心四道月牙形血印（自己握拳掐的）；嘴角有血痕（咬破内唇）；表面上继续查案，内心已意识到那团冷意有生命、在学怎么用他的力气。",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "短期：压住沾煞，明天再去敲通顺客栈胖掌柜的门——吊他一夜后再问。",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞发作到危险边缘（心口冷意压不住、看人带杀气、下手比“需所需”更狠差点伤人）；那团冷意开始有“自主意识”迹象；沈砚继续对温蘅隐瞒溯亡；温蘅已看见他异常但不追问，关系多了层沉默的理解（她知道他有秘密、选择不戳破）；幕后势力的线索在吴山县城继续（通顺客栈掌柜知情、租契造假）。",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "敌：清河镇“养人”业务的幕后操盘手（未露真身），其在吴山的链条断了货主但收货方仍可追（通顺客栈掌柜是线索点）；我方：沈砚+温蘅，物证已获但沈砚沾煞成新的内部威胁。",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：线索追查与内在沾煞侵蚀的双重压力——沈砚必须在失控前把案子查下去；温蘅已看见他不对劲但不问，两人在沉默中维持着“知道对方有秘密但不戳破”的协作默契。",
+      "validFromChapter": 39,
+      "validUntilChapter": null,
+      "sourceChapter": 39
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 6,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "H001:status normalized from \"near_payoff\" to \"open\""
+  ]
+}

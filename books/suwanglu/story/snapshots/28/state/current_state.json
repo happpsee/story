@@ -1,0 +1,53 @@
+{
+  "chapter": 28,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "镇北街尾客栈门口 → 正前往保长家（连夜找上门）",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞发作（后心冷意上涌、指尖发麻、嘴唇发白），体力消耗大（白天走访+夜间追人），心境不稳（下手比从前狠、被温蘅看出异样）。按计划行事——先发制人，连夜找保长。",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "当面问保长：为何派人设伏；利用“我身上有伤、我的人死了”占理，反客为主。",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞持续加重，身体在透支边缘；温蘅已看见他的异状（榨油坊+今晚两次），虽未追问但已在心里记下；红衣女人借刀杀人成功，保长明天只会记得沈砚动了他的人，挑拨已生效。",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "沈砚+温蘅（临时搭档，信任加深但仍有保留）vs 保长赵德厚（从客气的劝退升级为动手/设伏）、红衣女人（借刀杀人、身份不明，故意引两人与保长冲突）",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "核心冲突：清河镇闹鬼案真相逼近时，压案势力（保长+更深势力）动手阻拦；红衣女人借刀杀人挑拨，沈砚沾煞发作下手变狠被温蘅目击；七号死者出现，同心圆木牌确认与镇外老宅同源，案子危险升级。",
+      "validFromChapter": 28,
+      "validUntilChapter": null,
+      "sourceChapter": 28
+    }
+  ]
+}

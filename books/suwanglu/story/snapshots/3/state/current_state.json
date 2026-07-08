@@ -1,0 +1,53 @@
+{
+  "chapter": 3,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：渡口无名女尸物证矛盾（指甲干净、头发不乱、无挣扎痕迹、下巴有指印）指向非正常溺亡，存疑待查；坊里仍有旧尸两具未处理，吊死汉子案已搁置。内部：回避本能仍在但无法压过『不对劲』的怀疑，内心从『不惹事』松动为『至少确认一下』，押下了一份从『不想管』翻向『不得不管』的账",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（老王头工作关系；不指望仵作赵四）",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "安稳苟活，不再主动触碰蹊跷命案（已松动——内心已决定至少确认女尸异常，只差『不得不做』的推力）",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·验尸坊·殓床边",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（无魂力功法）、溯亡每用必折心血",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（魂力约三缕半），溯亡后轻微代价（耳朵尚有余音，至少还需半天消退）",
+      "validFromChapter": 3,
+      "validUntilChapter": null,
+      "sourceChapter": 3
+    }
+  ]
+}

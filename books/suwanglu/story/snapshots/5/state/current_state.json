@@ -1,0 +1,53 @@
+{
+  "chapter": 5,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：女尸案从'确认谋杀'深化为'死者认识我'；凶手特征（右手断食指）已锁定但未查。内部：从'寒意/震动'升级为'被死人的秘密缠住'的背脊发凉——一个知道他本名的死人，让沈砚从被动追查者变为被卷入者",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（老王头工作关系；不指望仵作赵四）",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明早天亮去第三码头调查断指凶手",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·验尸坊·殓床边草席上",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微、溯亡每用必折心血",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境（魂力约七缕），溯亡后遗症持续（耳朵嗡嗡、太阳穴跳痛、后脑发紧），情绪从眩晕烦躁升级为震惊与寒意，后背出冷汗，无法入睡",
+      "validFromChapter": 5,
+      "validUntilChapter": null,
+      "sourceChapter": 5
+    }
+  ]
+}

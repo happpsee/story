@@ -1,0 +1,2056 @@
+[
+  {
+    "number": 1,
+    "title": "收尸的日常",
+    "status": "ready-for-review",
+    "wordCount": 3341,
+    "createdAt": "2026-06-17T04:43:15.105Z",
+    "updatedAt": "2026-06-17T04:43:15.105Z",
+    "auditIssues": [
+      "[warning] 连续出现3个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3341,
+      "postWriterNormalizeCount": 3341,
+      "postReviseCount": 0,
+      "finalCount": 3341,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 43117,
+      "completionTokens": 16886,
+      "totalTokens": 60003
+    }
+  },
+  {
+    "number": 2,
+    "title": "溯亡之体",
+    "status": "ready-for-review",
+    "wordCount": 3564,
+    "createdAt": "2026-06-17T05:15:04.929Z",
+    "updatedAt": "2026-06-19T13:44:27.988Z",
+    "auditIssues": [
+      "[info] “铁规矩”这个词在网文中较为常见，可能降低新鲜感。全章仅此一处，不影响阅读。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3529,
+      "postWriterNormalizeCount": 0,
+      "postReviseCount": 3564,
+      "finalCount": 3564,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 44197,
+      "completionTokens": 11982,
+      "totalTokens": 56179
+    }
+  },
+  {
+    "number": 3,
+    "title": "不对劲",
+    "status": "ready-for-review",
+    "wordCount": 3100,
+    "createdAt": "2026-06-17T05:26:20.377Z",
+    "updatedAt": "2026-06-19T13:56:35.296Z",
+    "auditIssues": [
+      "[info] 「不由自主」出现1次，但全文约1500字，AI标记词密度未超阈值；属轻微风格提示，非结构性漏洞。",
+      "[warning] 转折词重复使用：\"不过\"×3。同一转折模式≥3次暴露AI生成痕迹",
+      "[warning] 最近3章持续高压（压抑平静 -> 压抑、克制、谨慎满足 -> 压抑、不安、内心挣扎），缺少明显的情绪释放。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3100,
+      "postWriterNormalizeCount": 3100,
+      "postReviseCount": 0,
+      "finalCount": 3100,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 48662,
+      "completionTokens": 10265,
+      "totalTokens": 58927
+    }
+  },
+  {
+    "number": 4,
+    "title": "最后一口气",
+    "status": "ready-for-review",
+    "wordCount": 2666,
+    "createdAt": "2026-06-17T05:37:51.066Z",
+    "updatedAt": "2026-06-19T14:47:07.666Z",
+    "auditIssues": [
+      "[warning] 最近4章持续高压（压抑平静 -> 压抑、克制、谨慎满足 -> 压抑、不安、内心挣扎 -> 压抑→震动→寒意→决心），缺少明显的情绪释放。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4192,
+      "postWriterNormalizeCount": 2666,
+      "postReviseCount": 0,
+      "finalCount": 2666,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 57162,
+      "completionTokens": 14366,
+      "totalTokens": 71528
+    }
+  },
+  {
+    "number": 5,
+    "title": "她喊的名字",
+    "status": "ready-for-review",
+    "wordCount": 3065,
+    "createdAt": "2026-06-17T06:10:49.696Z",
+    "updatedAt": "2026-06-19T14:47:38.259Z",
+    "auditIssues": [
+      "[info] 资源账本中第5章魂力期初为七缕，期末显示为九缕，但本章无任何炼化或魂力增长事件，数值自相矛盾。",
+      "[info] 检测到3句连续以相同开头的句子，呈现列表式AI生成结构",
+      "[warning] 最近4章持续高压（压抑、克制、谨慎满足 -> 压抑、不安、内心挣扎 -> 压抑→震动→寒意→决心 -> 压抑→烦躁不安→震惊→寒意→被缠住的微凉决心），缺少明显的情绪释放。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3065,
+      "postWriterNormalizeCount": 3065,
+      "postReviseCount": 0,
+      "finalCount": 3065,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 49239,
+      "completionTokens": 8699,
+      "totalTokens": 57938
+    }
+  },
+  {
+    "number": 6,
+    "title": "掌间之砂",
+    "status": "ready-for-review",
+    "wordCount": 2225,
+    "createdAt": "2026-06-17T13:38:50.847Z",
+    "updatedAt": "2026-06-19T14:48:16.727Z",
+    "auditIssues": [
+      "[warning] 连续两章（第5章、第6章）均为内心揭示/调查推进章，类型分布开始向'室内推理'倾斜。第5章是高密度的内心高潮（她被死者认识本名），第6章是紧接的调查推进（物证坐实+锁定码头）。两章均无外部事件打断（无新人物登场、无冲突爆发、无场景切换出验尸坊），可能导致读者产生'节奏偏平'的轻微感受。参照chapter_summaries，建议在下一章（第7章）引入码头的外部场景（如与老王头冲突或码头先遇小角色），打破连续室内推理的节奏惯性。",
+      "[warning] 本章使用了两次'当然'（'女尸当然不会应声'、'他心里当然清楚'）和一次'一定'（'一定跟她有关系'），属于AI味虚词，削弱了沈砚冷静务实的内心独白真实感。此外，'他脑子里转着第三码头那片黑乎乎的苦力棚子'中的'转着'稍显流畅语言，建议使用更粗粝的表达。",
+      "[info] 老王头的台词'脸色咋这么差？'和'你小子睡死啦？'虽然口语化，但与前文的粗粝风格（'一大早门都不开，你小子睡死啦？'）略有重复，且'你小子'的称呼略显样板化。建议差异化老王头的口癖，例如多用市井脏字或边城俚语，例如'恁个早门都不开，你小子窝里头干啥？'",
+      "[info] H002（苏蘅为何临死认得沈砚、喊出他的本名）在本章中维持`progressing (受阻于 H005)`状态，未推进。这是符合预期的——因为H002的回收节奏标注为'慢烧'且受阻于H005，在批一仅留悬不解释。因此维持info级别，仅作记录。",
+      "[info] 本章的'他蹲下拧干布巾，给她擦脸……擦完脸，他把她散乱的头发拢整齐'这一段落，在执行过程中略显平铺直叙。虽然承担了'建立沈砚对死人的体面'这一人设任务，但缺乏情绪外化或前因后果的张力提升。参照'强情绪升级法'，建议在这一段插入沈砚的动作细节或内心微反应（例如：擦到下巴青紫时指腹停顿了一下，或者布巾被铁砂硬渣勾住了衣领纤维），让日常动作承载更多信息。",
+      "[warning] 最近4章持续高压（压抑、不安、内心挣扎 -> 压抑→震动→寒意→决心 -> 压抑→烦躁不安→震惊→寒意→被缠住的微凉决心 -> 压抑但冷静——从震动/寒意转为有方向可追的坚实决心），缺少明显的情绪释放。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4336,
+      "postWriterNormalizeCount": 2225,
+      "postReviseCount": 2225,
+      "finalCount": 2225,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 95255,
+      "completionTokens": 21760,
+      "totalTokens": 117015
+    }
+  },
+  {
+    "number": 7,
+    "title": "第三码头",
+    "status": "ready-for-review",
+    "wordCount": 3697,
+    "createdAt": "2026-06-19T14:53:28.249Z",
+    "updatedAt": "2026-06-19T15:25:26.410Z",
+    "auditIssues": [
+      "[warning] 最近4章持续高压（压抑→震动→寒意→决心 -> 压抑→烦躁不安→震惊→寒意→被缠住的微凉决心 -> 压抑但冷静——从震动/寒意转为有方向可追的坚实决心 -> 冷静克制——从暗访前的谨慎逐步过渡到实地确认后的沉着盘算；有一刻（被汉子盘问时）瞬间紧张但不动声色），缺少明显的情绪释放。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3697,
+      "postWriterNormalizeCount": 3697,
+      "postReviseCount": 0,
+      "finalCount": 3697,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 64591,
+      "completionTokens": 9158,
+      "totalTokens": 73749
+    }
+  },
+  {
+    "number": 8,
+    "title": "铁面执律",
+    "status": "ready-for-review",
+    "wordCount": 3480,
+    "createdAt": "2026-06-19T15:02:02.808Z",
+    "updatedAt": "2026-06-19T15:26:00.647Z",
+    "auditIssues": [
+      "[info] 情绪描写略偏AI味，如“心里转了一圈”“心里跳了一下”“不踏实”等直白心理标签出现多次，缺少动作外化。",
+      "[info] AI标记词“像”在本章中使用4次（“像要把你脑子里的东西看透”“像在衡量一只猫的重量”“像在说今天天气不错”“像是有个隐约的影子”），密度略高但未超过每3000字1次阈值。",
+      "[info] 本章使用了“信了还是没信”“不敢说”“信得过”等否定结构多次，略有词汇疲劳倾向，但整体未超标。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3480,
+      "postWriterNormalizeCount": 3480,
+      "postReviseCount": 0,
+      "finalCount": 3480,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 66724,
+      "completionTokens": 8999,
+      "totalTokens": 75723
+    }
+  },
+  {
+    "number": 9,
+    "title": "渡口夜话",
+    "status": "ready-for-review",
+    "wordCount": 3429,
+    "createdAt": "2026-06-19T15:10:54.497Z",
+    "updatedAt": "2026-06-19T15:26:41.284Z",
+    "auditIssues": [
+      "[info] 连续4章（6-9）为调查推进，缺少爆发/高潮释放章，虽未达5章阈值但可关注后续节奏多样性。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3396,
+      "postWriterNormalizeCount": 3429,
+      "postReviseCount": 3429,
+      "finalCount": 3429,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 112358,
+      "completionTokens": 14790,
+      "totalTokens": 127148
+    }
+  },
+  {
+    "number": 10,
+    "title": "死人账",
+    "status": "ready-for-review",
+    "wordCount": 2985,
+    "createdAt": "2026-06-19T15:20:20.238Z",
+    "updatedAt": "2026-06-19T15:27:37.960Z",
+    "auditIssues": [
+      "[info] H001（断指凶手）已推进为 near_resolved 且为第1卷末章，但未显式标记‘延至下一卷’。根据升级规则，卷末核心伏笔（升级=是）若处于 open 或 stale 且无延卷规划则为 critical。但此处 H001 的冲突核心（凶手身份 = 焦三）已在第10章落地为‘死者身份坐实’，只是引出更深诡计（H003）。因核心谜底已在卷末落地，不构成真正的烂尾风险，仅作为信息提示：若后续卷规划中不再涉及 H001，应显式关闭。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3585,
+      "postWriterNormalizeCount": 2985,
+      "postReviseCount": 2985,
+      "finalCount": 2985,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 110630,
+      "completionTokens": 15651,
+      "totalTokens": 126281
+    }
+  },
+  {
+    "number": 11,
+    "title": "荒坟",
+    "status": "ready-for-review",
+    "wordCount": 3287,
+    "createdAt": "2026-06-20T03:19:11.325Z",
+    "updatedAt": "2026-06-20T03:22:48.898Z",
+    "auditIssues": [
+      "[warning] 最近四章（第8章对话高压、第9章调查推进、第10章信息反转、第11章信息反转告）均以调查和信息收集为主，章节类型高度相似，缺乏爆发/动作/冲突升级；尽管每章都有新信息释放，但整体节奏压平，长时间未出现真正的爽点释放或高潮场景。",
+      "[info] 检测到3句连续以相同开头的句子，呈现列表式AI生成结构"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4900,
+      "postWriterNormalizeCount": 3287,
+      "postReviseCount": 3287,
+      "finalCount": 3287,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 126299,
+      "completionTokens": 21782,
+      "totalTokens": 148081
+    }
+  },
+  {
+    "number": 12,
+    "title": "残念",
+    "status": "ready-for-review",
+    "wordCount": 2521,
+    "createdAt": "2026-06-20T04:08:21.550Z",
+    "updatedAt": "2026-06-20T04:08:21.550Z",
+    "auditIssues": [
+      "[warning] 最近连续第5章（第8-12章）均为调查推进/信息反转型章节，缺乏爆发/动作/冲突升级。本章虽然成功兑现了memo goal（沈砚起疑），但整体节奏仍被困在“查案→获知新信息→内心发寒”的循环中，连续压抑无释放，读者容易产生节奏疲劳。",
+      "[warning] memo要求‘章尾·单独沉思’段落成稿存在，但内心独白中的情绪与memo要求的“他查了这么久，底子竟然是错的可能？这比焦三坟空更让他没底”不完全匹配。成稿中沈砚的质疑集中在‘如果残念不可靠，那苏蘅残念里看到的脸还能信吗’，虽然方向正确，但冲击感较memo要求的直白疑问（‘难道残念会骗人？’）弱一些，且没有明确出现memo要求的‘比焦三坟空更让他没底’这一关键心理对标。",
+      "[info] 章节结尾的‘他今天晚上大概又睡不着了’一句略显平淡，作为章尾hook的力度可以加强。memo要求此地应制造‘更强缺口’，但成稿收尾的疑问强度略低于memo预期。",
+      "[info] 成稿中存在少量‘一句一段’的碎片段落（如‘他站起来，走到墙角柜子前……’一段后紧接着‘他蹲回门板边……’一段）。虽然不多，但略微打破了memo要求的‘3-6句连写成段’的段落节奏，使阅读产生顿挫感。",
+      "[info] 文中出现‘心里开始打鼓’（结尾处）和‘从根上想不通’等表达，稍显口语化和现代化，与古风叙述的格调略有出入。这不是严重问题，但建议替换。",
+      "[warning] 连续出现3个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3907,
+      "postWriterNormalizeCount": 2521,
+      "postReviseCount": 2065,
+      "finalCount": 2521,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 123682,
+      "completionTokens": 16505,
+      "totalTokens": 140187
+    }
+  },
+  {
+    "number": 13,
+    "title": "旧账",
+    "status": "audit-failed",
+    "wordCount": 3329,
+    "createdAt": "2026-06-20T04:19:33.148Z",
+    "updatedAt": "2026-06-20T04:19:33.148Z",
+    "auditIssues": [
+      "[warning] 章节备忘要求章尾产生明确的“信息改变”（沈砚认知从‘残念是真相’变为‘残念是死者自己的认定’）和“心理改变”（对金手指信心根本动摇）。成稿虽然实现了认知转变，但章尾沈砚从‘残念会说谎’延伸出‘有人知道我靠读残念查案’和‘女尸喊我名字也可能是被动的’——这两层推测超出了memo要求。memo明确要求‘不要往H004或沈砚身世方向靠’，虽然本处未直接涉及青冥宗，但‘有人知道我靠读残念’的指向已越过当前可推理的边界（目前无证据表明凶手知道沈砚的溯亡能力），属于素材提前透支。",
+      "[warning] 章节开篇‘门关上以后，院子里就剩他一个人’——上一章（第12章）末沈砚已经从屋里出来走到院子中间，本章开篇的‘门关上以后’缺少视角过渡。读者可能困惑‘门’是谁关的、什么时候关的。从上下文看应是沈砚从里屋出来顺手关了门，但行文未明确交代，造成短暂视角模糊。",
+      "[warning] 连续第6章（第8-13章）均为调查推进/信息反转型章节，缺乏行动/冲突/爆发章节。第12章审计已指出此问题，本章依然延续同一模式。memo要求‘三章必反馈’——自第12章的信息反转后，本章虽兑现了H003的机理揭示（信息反馈），但整体节奏仍被困在‘独自沉思→获知新认知→内心发寒’的循环中，第9章后再无动作场景或外部冲突。读者期待的是认知改变后的一个‘那现在怎么办’的行动转向，但本章收尾仍停留在‘发凉’和‘恐惧’，未进入下一周期。",
+      "[info] 本章存在多处不足40字的独立短段（如‘门关上以后…’、‘两桩案子…’、‘只有一种可能…’等），虽未达到每章不超过1-2处的收紧标准，但集中分布在中后段，形成‘短段堆砌’的视觉节奏。memo明确要求‘叙述/心理段落应3-6句连写成段，别一句一回车’。",
+      "[info] ‘发凉’出现3次（手开始发凉了、后背彻底凉透了、浑身发冷），‘按了按头皮’与‘按’重复使用。虽未触发AI标记词阈值，但同一身体感受词连续使用会削弱表达力度。",
+      "[info] 本行‘他想起以前在江边收一具淹死的水匪，那水匪是被人一刀捅死的…’其中的‘后来官府抓到人，发现那人根本不是圆脸…’——这段回忆插入打断当前推理节奏，且所述案例（水匪看错同伙脸）与当前沈砚要推理的机理（死者认定而非眼睛看错）本质上是同一件事，用来说明同一件事显得冗余。",
+      "[critical] 出现了「不是……而是……」句式"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4423,
+      "postWriterNormalizeCount": 3329,
+      "postReviseCount": 6,
+      "finalCount": 3329,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 130753,
+      "completionTokens": 18610,
+      "totalTokens": 149363
+    }
+  },
+  {
+    "number": 14,
+    "title": "瓶颈",
+    "status": "ready-for-review",
+    "wordCount": 3367,
+    "createdAt": "2026-06-20T04:27:32.787Z",
+    "updatedAt": "2026-06-20T04:27:32.787Z",
+    "auditIssues": [
+      "[warning] 连续第8章（第8-14章）均为信息反转/调查推进/内心独白型章节。自第9章后再无外部动作场景或冲突爆发（与温蘅的明面互动、码头暗访等）。第14章虽完成了从恐惧到行动的转向，但全章仍是独白+炼化结算，缺乏外部事件打破节奏。读者已连续多章处于‘沈砚在想什么’的模式中。",
+      "[info] 成稿中部分段落偏短，如「沈砚在院子里站了一会儿。」为独行段，但整体未严重碎片化。检查到一处：『他伸手掏出那截焦三的断指骨。焦三死了一年多…』后紧跟单句段『但也就那么一丝了。』——该句可并入上一段或下一段，不必独立。",
+      "[warning] 93个段落里有56个不足35字，段落被切得过碎。",
+      "[warning] 连续出现5个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4110,
+      "postWriterNormalizeCount": 3367,
+      "postReviseCount": 0,
+      "finalCount": 3367,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 84183,
+      "completionTokens": 11241,
+      "totalTokens": 95424
+    }
+  },
+  {
+    "number": 15,
+    "title": "暗线",
+    "status": "ready-for-review",
+    "wordCount": 2948,
+    "createdAt": "2026-06-20T07:36:51.504Z",
+    "updatedAt": "2026-06-20T07:36:51.504Z",
+    "auditIssues": [
+      "[warning] 连续出现5个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4447,
+      "postWriterNormalizeCount": 2948,
+      "postReviseCount": 0,
+      "finalCount": 2948,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 88815,
+      "completionTokens": 13279,
+      "totalTokens": 102094
+    }
+  },
+  {
+    "number": 16,
+    "title": "踪迹",
+    "status": "ready-for-review",
+    "wordCount": 4894,
+    "createdAt": "2026-06-20T07:47:09.876Z",
+    "updatedAt": "2026-06-20T07:47:09.876Z",
+    "auditIssues": [
+      "[warning] 第16章正文中出现了疑似高频疲劳词，如 '倒吸一口凉气'、'猛地' 等。虽出现次数不多，但为了严谨，请核查全文是否超过3000字/次的密度。",
+      "[warning] 154个段落里有96个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [
+      "第16章经过一次字数归一化后仍超出硬区间（2182-3818，实际 4894）。"
+    ],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4894,
+      "postWriterNormalizeCount": 4894,
+      "postReviseCount": 0,
+      "finalCount": 4894,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 146476,
+      "completionTokens": 16543,
+      "totalTokens": 163019
+    }
+  },
+  {
+    "number": 17,
+    "title": "猎夜",
+    "status": "audit-failed",
+    "wordCount": 3177,
+    "createdAt": "2026-06-20T07:55:32.902Z",
+    "updatedAt": "2026-06-20T07:55:32.902Z",
+    "auditIssues": [
+      "[info] 追逐段落中连续出现多个不足35字的短段（如“他停在了矮墙前”“不对”“巷子空的”等），虽符合动作场景要求，但延续了第16章审计指出的段落过碎倾向，建议在非关键动作处适当合并为3-6句连写段落。",
+      "[info] 正文中出现少量高疲劳词或AI标记词，如“猛地”（出现1次）、“冷冰冰”。虽密度未超过3000字/1次的警戒线，但建议在后续章节中注意替换，保持文风克制。",
+      "[critical] 检测到政治敏感词：\"翻墙\"×4",
+      "[critical] 出现了「不是……而是……」句式",
+      "[warning] 本章新开了 2 个伏笔，但没有回收任何旧债。",
+      "[warning] 连续出现5个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3177,
+      "postWriterNormalizeCount": 3177,
+      "postReviseCount": 0,
+      "finalCount": 3177,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 107630,
+      "completionTokens": 13568,
+      "totalTokens": 121198
+    }
+  },
+  {
+    "number": 18,
+    "title": "打听",
+    "status": "audit-failed",
+    "wordCount": 2944,
+    "createdAt": "2026-06-20T08:03:02.947Z",
+    "updatedAt": "2026-06-20T08:03:02.947Z",
+    "auditIssues": [
+      "[critical] 三章必反馈规则被违反。从第15章（暗线）到第18章（碎片），已连续四章没有给读者提供明确反馈（信息反转/收益兑现/物证推理小爽点）。第15章是信息交叉，第17章是追逐/对峙，无反馈；第18章是拼图调查，女尸身份信息进一步被确认，但缺乏推理闭环或爽点。上一次反馈是第14章的魂力结算。距离第18章结束已经超过三章，未兑现任何一项承诺的反馈。",
+      "[warning] 最近四章（15暗线、16未提供摘要但有猜测是过渡、17猎夜、18碎片）节奏高度相似：蓄压/信息收集/内心戏居多，缺乏爆发或回收环节。第18章本身是合格的调查章，但连续4-5章不兑现爽点将使读者产生疲劳。本应属于批二（11-20章）的H003首反转（残念说谎）仍未落地。",
+      "[info] 第14段出现'活着的时候她说过什么话，做过什么事，他一点印象都没有'，这直接与前面第12段'他连那张脸都记不起来了'重复。情绪梗重复，属于冗余表述。",
+      "[info] 第18章中'仿佛'出现1次，'不禁'出现0次，'竟然'出现0次，'猛地'出现0次。AI标记词密度（仿佛/不禁/宛如/竟然/忽然/猛地）约1次/3000字，低于1次/3000字阈值，无疲劳问题。但'使劲往回倒'、'空空的'等口语化表述出现了两次，有轻微重复感。",
+      "[info] 伏笔池中H010（盯梢者）状态为progressing，距上次推进已过1章，半衰期较短但非critical。H010升级标记为否且core_hook为否，符合降噪规则。同时注意到mystery-木牌碎片-半个-指向的药铺状态为open，距本章结束无任何推进。虽然第18章memo明确要求defer该线，但连续两章对该伏笔零推进将使其趋于stale。建议规划在第19或20章至少提及一次木牌气味/来源暗示。",
+      "[info] 本章温蘅未出场，无关系推动。沈砚从开始到结尾的冷静务实状态保持良好，没有出现过度情绪化或突兀共情。感情线没有违规。",
+      "[info] 检测到3句连续以相同开头的句子，呈现列表式AI生成结构",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H010（近期，可回收）。",
+      "[warning] 103个段落里有66个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 2982,
+      "postWriterNormalizeCount": 2944,
+      "postReviseCount": 2944,
+      "finalCount": 2944,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 106081,
+      "completionTokens": 14015,
+      "totalTokens": 120096
+    }
+  },
+  {
+    "number": 19,
+    "title": "吞念",
+    "status": "audit-failed",
+    "wordCount": 2337,
+    "createdAt": "2026-06-20T08:15:19.720Z",
+    "updatedAt": "2026-06-20T08:15:19.720Z",
+    "auditIssues": [
+      "[info] 第19章出现一次“猛地”（“丹田里那团火苗猛地蹿高了”），虽因本章字数不足3000未触发warning标准，但仍属于高疲劳词，建议替换或调整句式。",
+      "[info] Memo要求open新钩“煞气能炼化但会留疤，下次炼更重的念前得先扛住”，但文中仅以“要学着跟它待在一起”暗示，未明确点出“下次炼更重的念需要扛住”这一层。虽不致命，但hook植入稍弱。",
+      "[critical] 出现了「不是……而是……」句式",
+      "[critical] 本章 resolve 了 2 个钩子，但 open 只有 1 个新钩子。只揭不埋会让读者豁然开朗后索然无味，本书的前进拉力被削弱。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H002（立即，已逾期）、H010（近期，可回收）。",
+      "[warning] 本章新开了 2 个伏笔，但没有回收任何旧债。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4616,
+      "postWriterNormalizeCount": 2337,
+      "postReviseCount": 0,
+      "finalCount": 2337,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 125512,
+      "completionTokens": 22389,
+      "totalTokens": 147901
+    }
+  },
+  {
+    "number": 20,
+    "title": "猎网",
+    "status": "audit-failed",
+    "wordCount": 3518,
+    "createdAt": "2026-06-20T08:25:58.712Z",
+    "updatedAt": "2026-06-20T08:25:58.712Z",
+    "auditIssues": [
+      "[info] H019（mystery，确认女尸与断指男人是否有交集）按memo要求从open推进至clear。但本章仅通过沈砚的推理（'女尸指认的那个断指男人也可能是被编排的'）来兑现，缺少直接的溯亡场面证实——即沈砚在余大残念中'亲自验证'了假脸被植入的过程。目前为间接推理，削弱了读者对'残念能被人为编排'这一重要信息的体感强度。",
+      "[info] 检测到AI标记词使用频率较高：'猛地'（1次，'猛地收紧了一下'）、'仿佛'（1次，'像是被风吹散了大半'）、'像'（多次用于比喻，如'像一根弦被人狠狠弹了一下'、'像冬天浸过的刀'）。但未超过每3000字1次的warning阈值，作为info提示供Polisher参考。",
+      "[info] 本章为信息反转章，兑现了核心认知改变（从查案转为被围猎），符合三章必反馈原则。但新开的钩子H021（对方能用沈砚的'脸'杀人）和H022（残念能被篡改）均为派生钩子，指向同一个核心威胁（一张幕后织网的手），存在轻微的同质化风险——两个新钩子在读者认知中可能被合并为一个概念，削弱了张力蓄积。",
+      "[info] memo要求章尾'收在冷硬决意'，本章末段沈砚的决意（'你布你的网。我拆我的线。看谁先撑不住。'）符合要求。但最后一句'看谁先撑不住'稍带挑衅语气，与沈砚当前心口发冷、理性计算的沾煞状态有一丝微妙的偏差——更符合'带刺的清醒'，但略失冷静的克制感。可视为小瑕疵而非偏离。",
+      "[critical] 出现了「不是……而是……」句式",
+      "[warning] 连续出现3个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4663,
+      "postWriterNormalizeCount": 3518,
+      "postReviseCount": 0,
+      "finalCount": 3518,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 129709,
+      "completionTokens": 21125,
+      "totalTokens": 150834
+    }
+  },
+  {
+    "number": 21,
+    "title": "线头",
+    "status": "ready-for-review",
+    "wordCount": 2905,
+    "createdAt": "2026-06-20T11:38:47.116Z",
+    "updatedAt": "2026-06-20T11:38:47.116Z",
+    "auditIssues": [
+      "[info] 出现高疲劳词「仿佛」1处、「像」4处（其中2处为比喻，可接受），「竟然」1处（掌柜反应处）。AI标记词密度在阈值内，但「仿佛」属于高疲劳词清单，建议替换为「好像」「似」或直接删去。",
+      "[info] 正文中出现2处不足35字的独立短段（「老头已经…晒着。」「沈砚…啃饼。」），虽不密集，但接近章末短段堆砌的边界。",
+      "[info] 沈砚在跟踪灰长衫时，内心判断「守心草…压心口发寒的」，而章节备忘明令本章不揭「残念说谎幕后机制/织网者预判沾煞」，此处虽未直接点破，但通过老头的回答暗示了守心草与心口寒症的关联，属于轻度越界。",
+      "[info] 章节备忘要求沈砚「问出药铺并打探到特定抓药人特征，抓到一根线头」，实际内容中沈砚跟踪灰长衫找到了其住所，超出了原定的「只摸到线头，不摸到织网人」范围——从find进阶到了track，节奏已接近摸到织网人。虽然逻辑合理（跟踪是线头后的自然动作），但与memo要求的「慢节奏调查章」和精神（只给线头不给答案）存在轻微冲突。",
+      "[info] 章末沈砚的内心独白「跑久了，他想回头看一眼，追他的那只猎犬，脖子上是不是也拴着绳子」——虽然贴合影射，但句式偏现代比喻（「猎犬拴绳子」），在古风叙述中略显跳脱。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H009（近期，已逾期）、H008（中程，已逾期），另有 2 条。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4469,
+      "postWriterNormalizeCount": 2905,
+      "postReviseCount": 2905,
+      "finalCount": 2905,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 143237,
+      "completionTokens": 19296,
+      "totalTokens": 162533
+    }
+  },
+  {
+    "number": 22,
+    "title": "出城",
+    "status": "audit-failed",
+    "wordCount": 4178,
+    "createdAt": "2026-06-21T06:43:03.842Z",
+    "updatedAt": "2026-06-21T06:43:03.842Z",
+    "auditIssues": [
+      "[info] H016 (用沈砚脸杀人) 本章通过推理间接推进（确认嫁祸纸来源与灰长衫药品线重合），但章节备忘录要求暂不掀具体手法和动机。当前处理符合要求，仅作为线条延伸，未泄底。",
+      "[info] 文本中出现了一次“扫了一眼”和一次“看了看”，前者非高频疲劳词，后者为单次正常使用。无AI标记词密度超标问题。",
+      "[critical] 检测到政治敏感词：\"翻墙\"×1",
+      "[warning] memo 在 advance/resolve 里声明要处理 H013，但确定性关键词检查没有找到对应落点",
+      "[warning] 最近3章持续高压（压抑决断→炼化时的冰冷战栗→沾煞后的异样冷静（带戾气的寒意）→最后过渡为“接受代价”的深沉平静 -> 寒意从“沾煞后的异样平静”升格为“得知自己脸被杀人的冷硬的、带刺的清醒”——不是恐惧，而是“猎物认出猎人”后那种冷静的狠意；章尾收在决意（“你布你的网，我拆我的线”） -> 沉着、孤注一掷、冷硬的行动感。从踩点木屋的警惕，到翻出线索的证实，再到决定出城时“再也回不去”的决绝，最后抵达新地图的沉静观察。），缺少明显的情绪释放。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H011（中程，已逾期）、H012（中程，已逾期）。",
+      "[warning] 连续出现4个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [
+      "第22章经过一次字数归一化后仍超出硬区间（2182-3818，实际 4178）。"
+    ],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4178,
+      "postWriterNormalizeCount": 4178,
+      "postReviseCount": 0,
+      "finalCount": 4178,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 138607,
+      "completionTokens": 18609,
+      "totalTokens": 157216
+    }
+  },
+  {
+    "number": 23,
+    "title": "汇流",
+    "status": "ready-for-review",
+    "wordCount": 3668,
+    "createdAt": "2026-06-21T06:53:03.058Z",
+    "updatedAt": "2026-06-21T06:53:03.058Z",
+    "auditIssues": [
+      "[warning] memo hook账要求本章将H026“清河镇闹鬼”从stale推进到advanced（通过温蘅进镇时听到摊贩闲话），但正文中温蘅进镇时没有写任何摊贩闲话或“闹鬼”暗示。该伏笔仍停留在stale，未按承诺推进。",
+      "[warning] memo要求妹妹线只亮苗头（长命锁），但本章中长命锁的出场方式足够（温蘅摸锁→看锁→握锁），读者能感受到有一条旧线。问题在于：这条线“妹妹找谁”在本次亮相后没有任何hook兑现或明显递进，属于昙花一现。虽然memo要求“只点苗头”，但作为首次亮相，应该给读者一个更明确的「这是个谜」的信号，否则读者看完这章就忘记这条线。目前视觉上的长命锁已经做了，但缺少一个心理钩子。",
+      "[info] 本章为过渡/喘息章（双线交汇、各自落脚），功能正确，但章尾没有点燃任何新好奇心。读者期待看到“两条线如何碰撞”，但章尾两人各睡各的，只有“总会再碰上”一句，过于平淡。虽然没有违反memo（memo允许这样收尾），但作为一章结尾，好奇心缺口太浅，读者会缺乏翻页动力。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H013，但确定性关键词检查没有找到对应落点",
+      "[warning] 最近4章持续高压（压抑决断→炼化时的冰冷战栗→沾煞后的异样冷静（带戾气的寒意）→最后过渡为“接受代价”的深沉平静 -> 寒意从“沾煞后的异样平静”升格为“得知自己脸被杀人的冷硬的、带刺的清醒”——不是恐惧，而是“猎物认出猎人”后那种冷静的狠意；章尾收在决意（“你布你的网，我拆我的线”） -> 沉着、孤注一掷、冷硬的行动感。从踩点木屋的警惕，到翻出线索的证实，再到决定出城时“再也回不去”的决绝，最后抵达新地图的沉静观察。 -> 平静专注中带压抑（温蘅握锁时指节发白）；沉着警惕（沈砚观察对面窗口）），缺少明显的情绪释放。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H011（中程，已逾期）、H012（中程，已逾期），另有 1 条。",
+      "[warning] 连续出现3个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3668,
+      "postWriterNormalizeCount": 3668,
+      "postReviseCount": 0,
+      "finalCount": 3668,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 72934,
+      "completionTokens": 9903,
+      "totalTokens": 82837
+    }
+  },
+  {
+    "number": 24,
+    "title": "鬼镇",
+    "status": "audit-failed",
+    "wordCount": 5396,
+    "createdAt": "2026-06-21T07:01:47.844Z",
+    "updatedAt": "2026-06-21T07:01:47.844Z",
+    "auditIssues": [
+      "[info] memo 要求章尾关系改变为“沈砚与温蘅在清河镇再次形成若即若离的观望关系——都能看到对方也在镇里，但各查各的，不搭手”。正文中二人有简短对话（“你也碰上了？”“梦里的门？”），虽然未深入交流，但已构成轻微信息交换，略微超出“不搭手”边界，建议仅以眼神或擦肩而过的方式暗示互知，避免任何实质对白。",
+      "[info] memo 要求章尾态度改变：沈砚从“来查木牌地址”转为“这案子背后有东西，值得顺藤摸瓜”。正文通过发现淤青和连接边城木屋的门实现了态度转变，但结尾将“那五个死者梦见的老木门”与“边城木屋地下暗道里见到的”直接等同，属于过度勾连——memo要求本章只埋引线、深查留第25章，此处提前把两处连接挑明，可能削弱后续悬念张力。",
+      "[warning] H026“清河镇闹鬼案”按 memo 要求应从 planted 推进至 advancing（first_contact），正文中沈砚亲眼见到贴符做法事、听到死者共同梦，推进到位。但 audit_drift 中标注第23章 H026 未推进的问题在本章中有修正，但未在伏笔账本中体现状态更新（仍显示 H026 为 22 章新开，未从 advancing 回填）。需一致性维护。",
+      "[info] 正文中出现“缓缓直起身”“慢慢走了一圈”等副词修饰，虽不构成严重疲劳，但“缓缓”“慢慢”属于轻度 AI 标记词，建议替换为纯动作描写。",
+      "[critical] 出现了「不是……而是……」句式",
+      "[warning] 最近4章持续高压（寒意从“沾煞后的异样平静”升格为“得知自己脸被杀人的冷硬的、带刺的清醒”——不是恐惧，而是“猎物认出猎人”后那种冷静的狠意；章尾收在决意（“你布你的网，我拆我的线”） -> 沉着、孤注一掷、冷硬的行动感。从踩点木屋的警惕，到翻出线索的证实，再到决定出城时“再也回不去”的决绝，最后抵达新地图的沉静观察。 -> 平静专注中带压抑（温蘅握锁时指节发白）；沉着警惕（沈砚观察对面窗口） -> 平静到警觉、专注、凝重、震惊（发现淤青）、高度警惕），缺少明显的情绪释放。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H009（中程，已逾期）、H008（中程，已逾期），另有 3 条。",
+      "[warning] 184个段落里有133个不足35字，段落被切得过碎。",
+      "[warning] 连续出现13个不足35字的短段，容易形成短句堆砌。",
+      "[warning] 当前章平均段长从近期章节的60字降到29字，缩短了51%。"
+    ],
+    "lengthWarnings": [
+      "第24章经过一次字数归一化后仍超出硬区间（2182-3818，实际 5396）。"
+    ],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 5396,
+      "postWriterNormalizeCount": 5396,
+      "postReviseCount": 0,
+      "finalCount": 5396,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 130363,
+      "completionTokens": 19669,
+      "totalTokens": 150032
+    }
+  },
+  {
+    "number": 25,
+    "title": "夜访",
+    "status": "ready-for-review",
+    "wordCount": 2766,
+    "createdAt": "2026-06-21T07:10:06.190Z",
+    "updatedAt": "2026-06-21T07:10:06.190Z",
+    "auditIssues": [
+      "[warning] memo要求沈砚选择死得最晚、淤青最明显的尸体进行溯亡，正文中仅写“死得最晚、尸身最完整”，未提及淤青。选尸决策是本章关键抉择，且是沈砚冷静务实人设的直接体现，应明确关联第24章的发现（手腕淤青）。建议补一句选尸理由，同时强化“淤青”这个实证锚点，让读者感受到主角逻辑的连贯。",
+      "[warning] H025（清字木牌地址）作为本章主要推进的伏笔，正文中木牌地址仅以目标提了一下（‘明天要去看木牌地址’），但没有在溯亡或勘验环节中明确将该地址与死者住处/榨油坊或其他地点做实际关联。memo要求将H025从advancing推进至near_payoff（‘木牌地址关联的屋子确认是其中一名死者的住处’），正文未落地。建议在溯亡后，沈砚的内心复盘或行动决策中，将木牌地址与死者（如榨油坊工人）或案发地点做一次显性的物理或信息关联。",
+      "[warning] 温蘅撞上沈砚并提出‘搭伙’的过程太顺滑，缺乏文本中已有的‘互相提防’张力。memo要求‘临时搭伙但信不过’，但两人从对峙到成交几乎只靠两句台词过渡，温蘅没有追问沈砚如何确认药味/验证手法，沈砚也没有表现出足够的心防。建议在温蘅提出合作后，加一段沈砚的内心权衡（至少3句），讲清楚他接受与温蘅合作的利弊考量，同时温蘅为何不问更多（是留后手还是暂时信任）。保持‘话里留扣’的紧张感。",
+      "[info] 第24章审计指出禁止句式‘不是……而是……’，本章未出现该类句式。但检查发现高频词‘不是’出现3次（‘不是掐痕’、‘不是恐惧’、‘不是鬼压床’），虽未构成严重重复，但可换为更直接的白描，提升古风感。",
+      "[info] 检查高疲劳词：‘冷笑’未出现；‘蝼蚁’未出现；‘倒吸凉气’未出现；‘瞳孔骤缩’未出现；‘不可置信’未出现；‘轰然炸裂’未出现；‘满场死寂’未出现；‘难以置信’未出现；‘仿佛’出现0次；‘不禁’出现0次；‘宛如’出现0次；‘竟然’出现0次。AI标记词密度：0次/3000字，未超标。",
+      "[info] 第15-20段出现连续5个不足25字的短段落（行文节奏略断）。虽未达到上一章的严重程度，但连续短段容易形成‘断续感’，削弱沉浸感。建议将其中2-3段合并，或增加景物/动作描写形成自然衔接。",
+      "[info] 温蘅深夜出现在榨油坊并定位沈砚，逻辑上是合理的（她也埋伏同个线索点），但细节上缺乏前文铺垫——她为什么恰好晚沈砚一息到？她没有跟踪沈砚（双方明说是碰巧），但月光下她隔着三丈认出沈砚并叫‘出来吧’，说明她知道他进了榨油坊。建议补一句背景：比如她在蹲另一个目标时远远看见有人摸进榨油坊，过来确认才撞上；或者她直接说明‘我跟你一样在查今夜那具尸体，没想到你更早’。",
+      "[info] 最近4章类型序列：ch22（信息确认/战略转移）→ ch23（过渡/双线汇合）→ ch24（勘查/布局）→ ch25（溯亡/合作建成）。ch25作为蓄压后的小爆发（溯亡信息+石片发现+温蘅搭伙），兑现了memo要求的‘信息改变+关系改变+物理改变’，节奏合理。但追溯前5章（ch20为反转章），ch25没有产生新的‘蓄压’缺口，章尾的悬念（石片+木牌地址）强度足够但缺乏情感涟漪。建议在章尾沈砚入睡前加一句关于‘那张红裳女人的脸’的回忆痕迹——既是给读者的念想，又是对H003残念说谎的微妙呼应。",
+      "[info] memo明确要求：‘章尾必须发生信息改变、关系改变、物理改变。’正文兑现了：信息改变（坐实人为+黑漆木屑+石片）；关系改变（与温蘅正式搭伙）；物理改变（进入榨油坊并完成溯亡）。同时memo要求‘制造搭档里有秘密的缺口’，正文中‘你能确认？—沈砚没接这句’就是很好的留白，但可以更锐利一点——比如温蘅追问一句模棱两可的话。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H003，但确定性关键词检查没有找到对应落点",
+      "[warning] 最近4章持续高压（寒意从“沾煞后的异样平静”升格为“得知自己脸被杀人的冷硬的、带刺的清醒”——不是恐惧，而是“猎物认出猎人”后那种冷静的狠意；章尾收在决意（“你布你的网，我拆我的线”） -> 沉着、孤注一掷、冷硬的行动感。从踩点木屋的警惕，到翻出线索的证实，再到决定出城时“再也回不去”的决绝，最后抵达新地图的沉静观察。 -> 平静专注中带压抑（温蘅握锁时指节发白）；沉着警惕（沈砚观察对面窗口） -> 平静到警觉、专注、凝重、震惊（发现淤青）、高度警惕），缺少明显的情绪释放。",
+      "[warning] 85个段落里有51个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4489,
+      "postWriterNormalizeCount": 2766,
+      "postReviseCount": 0,
+      "finalCount": 2766,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 86997,
+      "completionTokens": 12790,
+      "totalTokens": 99787
+    }
+  },
+  {
+    "number": 26,
+    "title": "走线",
+    "status": "audit-failed",
+    "wordCount": 3286,
+    "createdAt": "2026-06-21T07:23:18.022Z",
+    "updatedAt": "2026-06-21T07:23:18.022Z",
+    "auditIssues": [
+      "[critical] memo 的「本章 hook 账」中要求 open H030「镇保长的儿子去年失踪了」，并在「该兑现的」中明确要求铺出「保长儿子失踪」的信息。正文中沈砚走访保长时，保长只是客气地请他喝茶并暗示离开，完全没有提及儿子失踪或相关信息。H030 作为新开伏笔完全缺失，导致读者对保长捂案动机的疑问没有建立。",
+      "[warning] 「看了一眼」在正文中出现 3 次（窗口看石片、教书先生学堂门缝、木牌地址），密度偏高。",
+      "[warning] 「忽然」在正文中出现 2 次（「忽然变了脸色」「忽然开口」），虽未超过 3000 字 1 次的阈值，但作为 AI 标记词，连续使用可能影响节奏。",
+      "[warning] 沈砚在孙木匠家门口发现的「指甲刻的小记号」和街对面「嵌着刻圆石头的墙根」，作为线索虽然出现，但没有在章尾的沈砚复盘中形成明确的「这条线我在跟进」的认知，读者可能记不住这两个细节的关联。",
+      "[info] 教书先生家的场景过于简略，仅用「院子被翻过、后窗有个手印」一笔带过，没有让教书先生的邻居或家人出场，导致该家访缺乏真实感。",
+      "[warning] 最近4章持续高压（沉着、孤注一掷、冷硬的行动感。从踩点木屋的警惕，到翻出线索的证实，再到决定出城时“再也回不去”的决绝，最后抵达新地图的沉静观察。 -> 平静专注中带压抑（温蘅握锁时指节发白）；沉着警惕（沈砚观察对面窗口） -> 平静到警觉、专注、凝重、震惊（发现淤青）、高度警惕 -> 沉静行动→溯亡战栗→冷意加重→警惕对峙→合作谈判→收尾沉思。沈砚从行动前的沉着，到溯亡时的冷意涌入，到与温蘅对峙时的高度警觉和算计，到章尾的复盘与推断。），缺少明显的情绪释放。",
+      "[warning] 当前有 14 个活跃伏笔，已经高于建议上限 12 个。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H004（终局，陈旧）、H012（中程，已逾期），另有 2 条。",
+      "[warning] 连续出现5个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 5137,
+      "postWriterNormalizeCount": 3286,
+      "postReviseCount": 3286,
+      "finalCount": 3286,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 137249,
+      "completionTokens": 26954,
+      "totalTokens": 164203
+    }
+  },
+  {
+    "number": 27,
+    "title": "北村",
+    "status": "audit-failed",
+    "wordCount": 2830,
+    "createdAt": "2026-06-21T07:29:38.410Z",
+    "updatedAt": "2026-06-21T07:29:38.410Z",
+    "auditIssues": [
+      "[critical] memo中明确要求执行H030「保长儿子失踪」线索的推进，但正文中沈砚在木牌地址的发现(碎布、账本、门框刻痕)完全未涉及保长儿子相关。该伏笔在第26章已缺失，本章作为该伏笔的唯一合理落点，仍未补偿，导致读者无法建立保长捂案动机的怀疑。",
+      "[warning] 本章正文约2100字，作为核心行动章(夜访木牌地址+被拦路+回程)，篇幅偏短。木牌地址的屋内搜索过程可以增加1-2个有效细节(如床板下有新近烧过的纸灰、灶台缝隙嵌着一枚银戒指)，以增强探索纵深感和读者获得感。",
+      "[warning] 最近5章(ch22-26)的情绪类型均为蓄力/调查/勘查/过渡章，连续5章没有爆发/高潮/回报兑现，节奏进入“持续蓄力但无释放”的阶段。第27章作为夜访+被拦路，依然是蓄力而非释放，读者期待压力持续累积。",
+      "[info] 「看了一眼」在正文中出现2次（沈砚看碎布、温蘅看沈砚的脸色），密度接近阈值。另：memo要求避免的「瞳孔骤缩」类词未出现，可维持。",
+      "[info] H009「暗处盯沈砚的势力」已沉默7章。本章拦路人场景memo标注为“暗示性推进但非显式advance”，正文中拦路人只说“再查下去你走不出清河镇”，未附加任何可关联H009的细节(如声音特征、衣着描述、站姿习惯等)，暗示性推进落地不足。",
+      "[critical] 出现了「不是……而是……」句式",
+      "[warning] 85个段落里有53个不足35字，段落被切得过碎。",
+      "[warning] 连续出现4个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 2830,
+      "postWriterNormalizeCount": 2830,
+      "postReviseCount": 3827,
+      "finalCount": 2830,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 133087,
+      "completionTokens": 16507,
+      "totalTokens": 149594
+    }
+  },
+  {
+    "number": 28,
+    "title": "夜袭",
+    "status": "ready-for-review",
+    "wordCount": 3383,
+    "createdAt": "2026-06-21T07:36:21.672Z",
+    "updatedAt": "2026-06-21T07:36:21.672Z",
+    "auditIssues": [
+      "[warning] 最近6章类型序列为：ch23过渡/汇合、ch24勘查、ch25关系转折/信息突破、ch26调查/信息推进、ch27调查/行动、ch28行动波折。连续6章以调查和行动为主，缺少爆发/高潮/回报兑现章。本章虽有冲突和追逃，但高烈度对抗只持续了约80字（巷内中刀、补刀动作），随即转入分析和对话，可算作‘小爆发’但不充分。读者期待压力持续累积，建议在下章（ch29）或ch30安排一次明确的信息反转或场景突破。",
+      "[warning] 支线进度板中的‘木牌地址（灰长衫上线）’在第27章通过碎布/账本/门框刻痕有推进（从active→closed？实际第27章正文并未抵达故址、而是被告知地址已被填平的废屋），但本章（ch28）正文完全未提及木牌地址线索。按照第26章末‘决定趁夜前往’和第27章正文实际抵达并发现线索（碎布、账本、门框刻痕）的记录，该支线在第27章已获实质推进，但第28章作为波折章未连接该线索（只连接了学堂现场）。建议在下一次碰头或下一行动中，将木牌地址获得的线索（账本上的‘该我的一个也跑不了’）与红衣女人已知体貌特征交叉比对。",
+      "[info] 第26章新开的H030（保长儿子失踪线索）在本章（ch28）未被触及。该伏笔状态为open，当前不判critical（非核心、非升级），但已沉寂2章。若下一章（ch29）仍不推进，可能演变为info级债务。",
+      "[info] ‘冷意’一词在本章出现3次（后心涌上冷意、冷意从后心爬到后脑勺、后心的冷意还在往上窜）。虽未超过高频上限，但集中出现在1000字区间内(medley of coldness)，建议替换其中1-2次为‘寒意’/‘凉气’/‘那股压制不住的煞气’等。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H023，但确定性关键词检查没有找到对应落点",
+      "[warning] 105个段落里有64个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4775,
+      "postWriterNormalizeCount": 3383,
+      "postReviseCount": 0,
+      "finalCount": 3383,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 74308,
+      "completionTokens": 13769,
+      "totalTokens": 88077
+    }
+  },
+  {
+    "number": 29,
+    "title": "踏线",
+    "status": "ready-for-review",
+    "wordCount": 3097,
+    "createdAt": "2026-06-21T07:44:36.808Z",
+    "updatedAt": "2026-06-21T07:44:36.808Z",
+    "auditIssues": [
+      "[info] 本章正文中，沈砚白天去茶摊，然后回客栈碰头温蘅，然后两人去老宅，时间线从早晨到傍晚前后连贯。但memo要求‘傍晚·从镇口走到老宅的路’段落中提及‘沾煞冷意是否减轻’，正文中写在去老宅路上‘后心的冷意没加重也没减轻’，符合要求。但‘章尾必须发生的改变’中‘物理改变：两人从镇上走到老宅、从老宅外到准备进入’——正文确实走到了老宅门口、翻墙进入、搜查、最后走到后进门口；‘信息改变’已兑现。然而，memo中‘白天·镇上茶摊或铺子’段落要求侧面提一句‘保长儿子好像去县里还没回来’，正文在茶摊老头口中兑现了。但memo中‘傍晚·从镇口走到老宅的路’要求的路程描写仅有半里路的简单描述，且‘沾煞冷意是否减轻’只写了一句，略薄弱，但不算缺失。整体时间线在卷纲背景下合理（ch29为蓄力章，ch30为旧画章），无断裂。",
+      "[info] 最近6章类型序列：ch23过渡/汇合、ch24勘查、ch25关系转折/信息突破、ch26调查/信息推进、ch27调查/行动、ch28行动波折。ch29是调查/踩点/蓄力章。连续7章以调查和行动为主，缺少爆发/高潮/回报兑现章。但本弧为蓄力段，ch30为旧画一击高潮章，ch29作为蓄力章在节奏上可接受。读者期待持续累积，但未到危险阈值。",
+      "[warning] 支线进度板中‘木牌地址（灰长衫上线）’此前在ch26末‘决定趁夜前往’对应了‘木牌地址（镇北）’；ch27正文实际抵达并发现线索；ch28完全未提及；ch29正文走向老宅（即木牌地址）时也仅以‘镇外老宅’称之，没有明确将‘木牌地址’与老宅关联的心理独白或对话确认。虽然读者能推断老宅就是地址，但memo要求‘木牌地址（灰长衫上线）——老宅就是木牌上的地址，沈砚确认这一点’，正文中没有明确的‘确认’动作。",
+      "[info] 对照memo：goal已兑现（找到并确认老宅、踩点发现有人来过）。‘该兑现的’中H030已侧面带一嘴（茶摊老人说‘去县里了还没回’）；‘该兑现的’中‘木牌地址确认’未完全明确（见支线停滞）。‘暂不掀的’全部遵守。‘不要做’全部遵守（旧画未出现、红衣女人未现身、不溯亡、不审问活人、章尾停在门口）。预借的新hook铁钉已出现。hook账：H027推进（门槛漆皮对比），H028推进（外墙石片更大型），H029推进（茶摊老人确认外乡人租宅），H030解决（partial_resolved）。整体memo执行度高，仅木牌地址确认一项略模糊。",
+      "[info] 本章章尾停在‘他把门推开了一条缝’，制造了强烈的悬念缺口——读者知道答案就在里面。memo要求‘把核心答案（旧画）留在下一章，制造强缺口’，成功执行。但上一章（ch28）的章尾承诺是‘连夜找保长’，ch29先写了‘昨晚从保长家回来’来完成闭环，然后才进入本日行动，开头略拖沓（约200字），但迅速转入核心行动。读起来节奏合理。",
+      "[info] 本文AI标记词密度：'仿佛'0次、'不禁'0次、'宛如'0次、'竟然'0次、'忽然'0次、'猛地'0次。完全符合要求。",
+      "[info] 沈砚的视角维持一致，未超出其认知范围。温蘅的视角有少量动作描写但未泄露其内心活动。",
+      "[warning] memo 在 advance/resolve 里声明要处理 保长儿子失踪线索，但确定性关键词检查没有找到对应落点",
+      "[warning] 93个段落里有58个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 5523,
+      "postWriterNormalizeCount": 3097,
+      "postReviseCount": 0,
+      "finalCount": 3097,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 90416,
+      "completionTokens": 13289,
+      "totalTokens": 103705
+    }
+  },
+  {
+    "number": 30,
+    "title": "旧印",
+    "status": "ready-for-review",
+    "wordCount": 2810,
+    "createdAt": "2026-06-21T08:00:35.217Z",
+    "updatedAt": "2026-06-21T08:00:35.217Z",
+    "auditIssues": [
+      "[info] 检测到3句连续以相同开头的句子，呈现列表式AI生成结构",
+      "[warning] 当前有 15 个活跃伏笔，已经高于建议上限 12 个。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H009（中程，已逾期）、H008（中程，已逾期），另有 5 条。",
+      "[warning] 90个段落里有54个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3200,
+      "softMin": 2764,
+      "softMax": 3636,
+      "hardMin": 2328,
+      "hardMax": 4072,
+      "countingMode": "zh_chars",
+      "writerCount": 4597,
+      "postWriterNormalizeCount": 2810,
+      "postReviseCount": 0,
+      "finalCount": 2810,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 94468,
+      "completionTokens": 11742,
+      "totalTokens": 106210
+    }
+  },
+  {
+    "number": 31,
+    "title": "余震",
+    "status": "ready-for-review",
+    "wordCount": 3418,
+    "createdAt": "2026-06-21T08:13:11.900Z",
+    "updatedAt": "2026-06-21T08:13:11.900Z",
+    "auditIssues": [
+      "[warning] memo要求旧画余震写透（H005，手抖得握不住茶碗、身体反应更明显），但本章仅以概括性心理活动和一次手抖轻轻带过，未达到‘写透’的力度。读者期待看到沈砚独自消化身世冲击的煎熬与孤独，但本章未营造足够的沉浸感。",
+      "[warning] memo要求章尾关系改变：沈砚对温蘅新增一层刻意远离，且温蘅察觉到疏远但暂不追问。本章中沈砚独自行动（未告知温蘅）可视为远离，但温蘅的察觉完全没有表现——没有任何视角暗示她注意到了沈砚的异常或深夜外出。关系变化只有沈砚单方面的行为，缺少温蘅的感知反馈。",
+      "[info] 章末‘街对面某个黑暗的窗子里，有一双眼睛正在看着他’——这超出了沈砚的认知范围，属于上帝视角信息。虽然常用于悬疑作钩，但破坏了本章全程紧贴沈砚视角的一致性。",
+      "[info] 本章在旧画余震和案件推进之间的切换较生硬：刚从老宅回房，尚未充分消化，就立刻转到茶摊问话，然后回房整理物证，又立刻深夜翻墙查耳房。缺少一个让情绪沉淀的‘呼吸瞬间’。",
+      "[warning] 连续出现9个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4349,
+      "postWriterNormalizeCount": 3418,
+      "postReviseCount": 0,
+      "finalCount": 3418,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 135555,
+      "completionTokens": 23889,
+      "totalTokens": 159444
+    }
+  },
+  {
+    "number": 32,
+    "title": "白纸黑字",
+    "status": "ready-for-review",
+    "wordCount": 2505,
+    "createdAt": "2026-06-21T08:28:19.879Z",
+    "updatedAt": "2026-06-21T08:28:19.879Z",
+    "auditIssues": [
+      "[warning] 最近4章类型序列：ch29（调查推进）→ ch30（身世揭示）→ ch31（调查推进/小反转）→ ch32（调查推进/分歧）。连续3章以调查推进为主，ch32的“分歧”虽然承担关系变化，但整体节奏仍以“打听→验证”的线性调查模式展开，缺少一次小规模释放（如小型反转兑现、危险升级的体感、收益结算等）。这属于段三开局的正常蓄力，但建议在ch33-34中安排一次小型兑现或节奏变化，避免读者产生路径疲劳。",
+      "[warning] 【1/3】memo要求‘不提旧画身世’，但本章章尾将旧画从怀里抽出来‘放在桌上’、‘隔着衣料微微发着烫’——虽未展开回忆或对话，但‘把画放在桌上’的动作有暴露物证的风险，且‘发烫’的体感描述在memo中只允许‘胸口压着’，不应变为‘放在桌上并描写触感’。这可能被读者解读为沈砚开始放松对旧画的警觉。",
+      "[info] 每日过渡（晨起→茶摊→刘家→医馆→茶馆→河堤→客栈）在结构上与ch31的过渡结构（回镇→茶摊→客房→医馆→耳房→返回）高度重复，连续两章使用相同空间转场序列。",
+      "[info] 茶馆分歧爆发后，沈砚去河堤‘走了一下午’，这一段落情绪沉浸感偏弱。memo要求分歧后‘挂在读者心头’，但河堤段落以‘他知道温蘅说的有道理’开场，弱化了分歧的张力（类似主角内心暗自认同对方）。",
+      "[warning] ch31章尾的监视者钩子（H031）在本章完全未被提及、消化或推进。作为上一章新抛出的核心悬念（有人在暗处看沈砚），ch32零回应会让读者觉得这个钩子被遗忘，降低悬疑可信度。",
+      "[warning] memo 在 advance/resolve 里声明要处理 defer段有，但确定性关键词检查没有找到对应落点",
+      "[warning] 当前有 16 个活跃伏笔，已经高于建议上限 12 个。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H002（慢烧，已逾期）、H009（中程，已逾期），另有 9 条。",
+      "[warning] 连续出现4个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 5355,
+      "postWriterNormalizeCount": 2505,
+      "postReviseCount": 0,
+      "finalCount": 2505,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 104743,
+      "completionTokens": 16485,
+      "totalTokens": 121228
+    }
+  },
+  {
+    "number": 33,
+    "title": "坐堂",
+    "status": "ready-for-review",
+    "wordCount": 4211,
+    "createdAt": "2026-06-21T13:18:38.657Z",
+    "updatedAt": "2026-06-21T13:18:38.657Z",
+    "auditIssues": [],
+    "lengthWarnings": [
+      "第33章经过一次字数归一化后仍超出硬区间（2182-3818，实际 4211）。"
+    ],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4211,
+      "postWriterNormalizeCount": 4211,
+      "postReviseCount": 0,
+      "finalCount": 4211,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 158713,
+      "completionTokens": 17985,
+      "totalTokens": 176698
+    }
+  },
+  {
+    "number": 34,
+    "title": "机关拆解",
+    "status": "ready-for-review",
+    "wordCount": 3635,
+    "createdAt": "2026-06-21T13:40:49.209Z",
+    "updatedAt": "2026-06-21T13:40:49.209Z",
+    "auditIssues": [
+      "[info] 本章核心任务是拆穿‘闹鬼’诡计，兑现解谜爽点。但拆穿过程主要依靠沈砚与陈济堂的对质（陈直接承认‘外乡人逼的’），而非沈砚用物证和推理一步步‘自己解出来’。虽然前半段有推演，但关键信息（蜡烛头气味来源、竹签刻痕等）是通过‘拿去对质’直接获得陈的口供，削弱了读者‘跟着主角一起想通’的参与感。爽点类型‘打脸’和‘智斗碾压’兑现得不够扎实。",
+      "[info] 章节备忘明确要求本章‘沈砚推理时隐约觉得这套“致幻药养傀儡”的手法不止用在刘采菱身上’作为新钩子建立。但本章正文仅在章末以‘心里有个念头一闪而过…有点熟’，轻触了一下，没有形成可感知的‘隐约’。这导致新钩子的建立非常脆弱，读者可能一带而过。伏笔预算虽满，但预期明确为‘just a flash’，当前写法过于含糊，有被读者忽略的风险。",
+      "[info] 陈济堂在承认时，对‘外乡人’的恐惧和‘外孙女被绑’的具体细节交代得过于流畅详细（‘拿我外孙女的命换的，那年才三岁’）。在沈砚仅出示了竹签、蜡烛头和药方的情况下，一个经验丰富的反派/中间人不应如此轻易和主动地全盘托出。这有‘为了推进剧情而让配角智力下降’的嫌疑。",
+      "[warning] 本章类型是典型的‘揭露信息/解谜’章，与上一章和上上章类型高度相似（ch32、33均为调查/信息推进章）。最近连续3章（32-34）都是通过‘沈砚+温蘅对话推进+去某地套话/对质’的模式来获取新信息，缺乏动作场景、情绪爆发或节奏变化（如追击、冲突、意外翻转）。读者可能会感到节奏被压平。",
+      "[info] 文中出现高疲劳词：‘冷笑’和‘瞳孔骤缩’各出现一次。虽然次数不多，但作为高频警示词仍需注意，以避免文风疲劳。",
+      "[info] 审稿边界中提到，要检查AI标记词（仿佛/不禁/宛如/竟然/忽然/猛地）密度。本章3000+字中‘猛地’出现1次（第20段‘猛地偏头’），‘竟然’出现1次，‘仿佛’出现0次。整体密度符合要求（每3000字<1次warning），但‘猛地’建议替换为‘下意识地’或‘刷地’以降低AI感。",
+      "[warning] 章节标题\"拆穿机关\"已自动调整为\"机关拆解\"。",
+      "[warning] 当前有 16 个活跃伏笔，已经高于建议上限 12 个。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H002（慢烧，已逾期）、H008（中程，已逾期），另有 6 条。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4328,
+      "postWriterNormalizeCount": 3635,
+      "postReviseCount": 3635,
+      "finalCount": 3635,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 149973,
+      "completionTokens": 21128,
+      "totalTokens": 171101
+    }
+  },
+  {
+    "number": 35,
+    "title": "野渡",
+    "status": "ready-for-review",
+    "wordCount": 3115,
+    "createdAt": "2026-06-21T13:55:10.831Z",
+    "updatedAt": "2026-06-21T14:00:55.966Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 4434,
+      "postWriterNormalizeCount": 3115,
+      "postReviseCount": 3115,
+      "finalCount": 3115,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 132952,
+      "completionTokens": 20905,
+      "totalTokens": 153857
+    }
+  },
+  {
+    "number": 36,
+    "title": "夏蝉",
+    "status": "ready-for-review",
+    "wordCount": 3261,
+    "createdAt": "2026-06-21T14:27:00.968Z",
+    "updatedAt": "2026-06-21T14:27:00.968Z",
+    "auditIssues": [
+      "[warning] 109个段落里有71个不足35字，段落被切得过碎。",
+      "[warning] 连续出现10个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 3000,
+      "softMin": 2591,
+      "softMax": 3409,
+      "hardMin": 2182,
+      "hardMax": 3818,
+      "countingMode": "zh_chars",
+      "writerCount": 3261,
+      "postWriterNormalizeCount": 3261,
+      "postReviseCount": 0,
+      "finalCount": 3261,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 81951,
+      "completionTokens": 9182,
+      "totalTokens": 91133
+    }
+  },
+  {
+    "number": 37,
+    "title": "三刻",
+    "status": "ready-for-review",
+    "wordCount": 2936,
+    "createdAt": "2026-06-21T14:52:12.606Z",
+    "updatedAt": "2026-06-21T14:52:12.606Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2936,
+      "postWriterNormalizeCount": 2936,
+      "postReviseCount": 0,
+      "finalCount": 2936,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 95700,
+      "completionTokens": 16027,
+      "totalTokens": 111727
+    }
+  },
+  {
+    "number": 38,
+    "title": "空屉",
+    "status": "ready-for-review",
+    "wordCount": 2608,
+    "createdAt": "2026-06-21T15:04:31.922Z",
+    "updatedAt": "2026-06-21T15:04:31.922Z",
+    "auditIssues": [
+      "[warning] memo 在 advance/resolve 里声明要处理 H028，但确定性关键词检查没有找到对应落点",
+      "[warning] 连续出现3个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3720,
+      "postWriterNormalizeCount": 2608,
+      "postReviseCount": 2608,
+      "finalCount": 2608,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 106732,
+      "completionTokens": 20185,
+      "totalTokens": 126917
+    }
+  },
+  {
+    "number": 39,
+    "title": "临界",
+    "status": "ready-for-review",
+    "wordCount": 3114,
+    "createdAt": "2026-06-22T02:49:18.741Z",
+    "updatedAt": "2026-06-22T02:49:18.741Z",
+    "auditIssues": [
+      "[info] 第38章末尾沈砚状态为“冷静、警觉”，本章开头直接进入沾煞发作状态，中间缺少过渡说明——沈砚在砸墙搜暗格时是否主动动用了溯亡？当前正文未明确写出“沈砚为读物证强行动用了溯亡”，导致沾煞发起的因果链不够清晰。读者可能困惑：沾煞为何突然从“隐患”跳至“临界发作”？",
+      "[warning] memo明确要求章尾改变包括【关系改变】温蘅看出他有问题但不拆穿，且【心理状态改变】沈砚开始怕“自己变不像人”。正文中温蘅的沉默观察（茶摊没追问、客栈没追问）和沈砚“怕自己变不像人”的念头均已写出，但memo额外要求【物理状态改变】“下手比救人所需要更狠（差点伤人）”。正文中沈砚在通顺客栈确实逼近掌柜，但“差点伤人”的程度不够——他并未真的动手（手被温蘅拉住），且对方是证人而非无辜者。这与memo“下手过狠差点伤人”的预期有偏差：memo暗示的“伤人”接近误伤温蘅或无辜第三方。",
+      "[info] memo要求H028在本章通过“下手差点伤到温蘅”来兑现渊藏术风险（advance → near_payoff），但正文中沈砚对通顺客栈掌柜逼近时，温蘅只是“握住他手腕”，并未有“差点伤到温蘅”的描写。H028的风险兑现仅通过沈砚“感觉有什么在替自己使劲”的内心活动体现，缺少外部可见的行为后果。",
+      "[info] 本章类型为“沾煞危机章”，属于段三（ch32-42）中计划内的情绪下沉节点。前5章类型序列为：ch34（解谜兑现章）、ch35（危险升级章）、ch36（妹妹线深入章）、ch37（青冥宗关联章）、ch38（反转/确认章）。ch39是连续第6章以调查/线索推进为主的非爆发章，类型分布中缺乏“回收/释放”型章节。虽符合段三“只下沉不破案”的要求，但读者可能对连续非高潮章产生疲劳。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H028，但确定性关键词检查没有找到对应落点",
+      "[warning] 103个段落里有68个不足35字，段落被切得过碎。",
+      "[warning] 连续出现7个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3671,
+      "postWriterNormalizeCount": 3114,
+      "postReviseCount": 3114,
+      "finalCount": 3114,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 128095,
+      "completionTokens": 18683,
+      "totalTokens": 146778
+    }
+  },
+  {
+    "number": 40,
+    "title": "拼图",
+    "status": "ready-for-review",
+    "wordCount": 3714,
+    "createdAt": "2026-06-22T03:04:21.848Z",
+    "updatedAt": "2026-06-22T03:04:21.848Z",
+    "auditIssues": [],
+    "lengthWarnings": [
+      "第40章经过一次字数归一化后仍超出硬区间（1891-3309，实际 3714）。"
+    ],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3714,
+      "postWriterNormalizeCount": 3714,
+      "postReviseCount": 0,
+      "finalCount": 3714,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 92193,
+      "completionTokens": 16138,
+      "totalTokens": 108331
+    }
+  },
+  {
+    "number": 41,
+    "title": "夜逼",
+    "status": "ready-for-review",
+    "wordCount": 2970,
+    "createdAt": "2026-06-22T03:18:47.636Z",
+    "updatedAt": "2026-06-22T03:18:47.636Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2970,
+      "postWriterNormalizeCount": 2970,
+      "postReviseCount": 0,
+      "finalCount": 2970,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 58499,
+      "completionTokens": 9343,
+      "totalTokens": 67842
+    }
+  },
+  {
+    "number": 42,
+    "title": "图穷",
+    "status": "ready-for-review",
+    "wordCount": 3190,
+    "createdAt": "2026-06-22T05:34:45.030Z",
+    "updatedAt": "2026-06-22T05:34:45.030Z",
+    "auditIssues": [
+      "[info] 开篇一句‘货箱被掀翻的那一下’没有交代场景切换的过渡。上一章结尾是深夜起更、两双眼睛对撞，本章直接进入‘货箱掀翻’，跳跃感略强。后续叙述没问题，但此处缺一句环境提示，比如‘夜更深了’或‘仓库内’之类的过渡。",
+      "[warning] 本章是段三收口章（ch42），但章节类型管理栏显示“不适用——本章是段三收尾的高压章节，没日常过渡”。然而实际成稿在截货、审讯赵六后，有一段超过100字的沈砚内心独白（‘三年前，一个外乡人租了清河镇老宅……’），这段独白虽然是必要的“拼图推理”，但打断了温蘅翻账册的即时动作流，使得本章在“高压收口”和“推理复盘”之间切换了一次节奏模式，略感生硬。",
+      "[info] 出现了 2 次‘宛如’（‘像一具闭着嘴的尸’，‘像在梦里吠’），但仅出现了一次（‘像’不算AI标记词）。疲劳词‘瞳孔一缩’出现一次，属合理使用，但‘压不住’（2次）、‘往下沉’（1次）属于低敏感度重复。未发现高密度AI标记词集群。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3218,
+      "postWriterNormalizeCount": 3190,
+      "postReviseCount": 3190,
+      "finalCount": 3190,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 117722,
+      "completionTokens": 14738,
+      "totalTokens": 132460
+    }
+  },
+  {
+    "number": 43,
+    "title": "破笼",
+    "status": "ready-for-review",
+    "wordCount": 28,
+    "createdAt": "2026-06-22T09:01:58.081Z",
+    "updatedAt": "2026-06-22T09:01:58.081Z",
+    "auditIssues": [],
+    "lengthWarnings": [
+      "第43章经过一次字数归一化后仍超出硬区间（1891-3309，实际 28）。"
+    ],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 5348,
+      "postWriterNormalizeCount": 28,
+      "postReviseCount": 28,
+      "finalCount": 28,
+      "normalizeApplied": true,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 104941,
+      "completionTokens": 20559,
+      "totalTokens": 125500
+    }
+  },
+  {
+    "number": 44,
+    "title": "血墙",
+    "status": "ready-for-review",
+    "wordCount": 2700,
+    "createdAt": "2026-06-22T09:08:04.479Z",
+    "updatedAt": "2026-06-22T09:08:04.479Z",
+    "auditIssues": [
+      "[info] 本章“沾煞”一词出现5次（沈砚思考、温蘅沉默、掌心血痂等处），密度偏高。虽在合理描写范畴内，但同一关键词在短篇幅内重复过多会削弱冲击力。",
+      "[info] 本章完成度很高，灰衣人逼退+账册到手已形成爽点闭环。但 Chapter Memo 明确要求“部分兑现沈砚沾煞出手被温蘅看见”，本章兑现了（温蘅看见，且选择不追问），但“不对劲”的冲击感被分散在温蘅“看了沈砚一眼”“目光移到他掌心”等细节中，缺乏一个收束性的内心定格或动作细节来让读者清晰感知“她记住了”。",
+      "[warning] 本章爽点“灰衣人现身与沈砚交手后脱身”已兑现，但爽点类型偏于“硬仗打退对手”与“信息推进”，缺少一个中后期的“底牌亮出”或“智力碾压”的瞬间来调剂。Chapter Memo明确本章是“硬仗”，但读者在连读硬仗时容易产生钝感。",
+      "[warning] 本章新开了 5 个伏笔，但没有回收任何旧债。",
+      "[warning] 101个段落里有69个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2745,
+      "postWriterNormalizeCount": 2700,
+      "postReviseCount": 2700,
+      "finalCount": 2700,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 85646,
+      "completionTokens": 10867,
+      "totalTokens": 96513
+    }
+  },
+  {
+    "number": 45,
+    "title": "落网",
+    "status": "ready-for-review",
+    "wordCount": 2256,
+    "createdAt": "2026-06-22T09:15:21.088Z",
+    "updatedAt": "2026-06-22T09:15:21.088Z",
+    "auditIssues": [
+      "[warning] Chapter Memo 明确要求本章关键抉择为「沈砚面对余茂财拿女人孩子当人质时是否放行」的具体场景，但成稿中余茂财独自出铺、被直接堵截，未出现人质桥段，导致该抉择段落未落地。虽抓捕本身逻辑自洽，但偏离了备忘录设定的冲突设计。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H026，但确定性关键词检查没有找到对应落点",
+      "[warning] 67个段落里有47个不足35字，段落被切得过碎。",
+      "[warning] 连续出现9个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 4171,
+      "postWriterNormalizeCount": 2256,
+      "postReviseCount": 0,
+      "finalCount": 2256,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 74780,
+      "completionTokens": 12513,
+      "totalTokens": 87293
+    }
+  },
+  {
+    "number": 46,
+    "title": "摊在案上",
+    "status": "ready-for-review",
+    "wordCount": 3598,
+    "createdAt": "2026-06-22T11:05:27.491Z",
+    "updatedAt": "2026-06-22T11:05:27.491Z",
+    "auditIssues": [
+      "[info] 本章为全程审讯室摊案，同类型段落占比过高。虽然这是memo明确要求的“一镜到底”设计，且与前五章的追捕/战斗/后效形成了类型节奏，但近3章均以审讯/摊案为核心，无其他类型（如布局、爆发、后效）穿插。当前节奏波形：ch44战斗高潮→ch45追捕+初审→ch46核心审讯。连续两章审讯型场景，缺乏中间休息或高烈度段落，可能导致读者对纯摊案段落的吸收疲劳。",
+      "[info] Chapter Memo在open中要求新开两个hook：1) 余茂财认罪时反复扫向窗外的眼神；2) 孙寡妇主动来问罪司打听案情进展。成稿中未发现这两个细节的场景或对话。虽然memo的open要求是推荐的而非强制，且当前伏笔池已满（17条活跃伏笔），但考虑到hook账的完整性，建议在后续章节（如ch47后效章）中补入至少一个钩子（孙寡妇打听进展作为当地引子），不强制在本章修订。",
+      "[info] 成稿中余茂财描述养人链运作时涉及“淮安府、云州、平江”三个地名作为货物送达地，并提及“换成不同笔迹的纸条”。这些细节虽未提供具体人物身份，但提供了上层网络的地理分布和操作手法，为后续追查提供了方向性线索。考虑到余茂财的角色定位是本层的中间人而非顶层，这些信息的详细度和方向性略高于memo要求的“只到有人、规矩森严、不敢说”的层面，但未触及“具体名字”的禁忌。信息量仍在可接受范围内。",
+      "[warning] 检测到色情敏感词：\"口交\"×1",
+      "[warning] 119个段落里有76个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [
+      "第46章经过一次字数归一化后仍超出硬区间（1891-3309，实际 3598）。"
+    ],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 4145,
+      "postWriterNormalizeCount": 3598,
+      "postReviseCount": 0,
+      "finalCount": 3598,
+      "normalizeApplied": true,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 129785,
+      "completionTokens": 18819,
+      "totalTokens": 148604
+    }
+  },
+  {
+    "number": 47,
+    "title": "干涸的井",
+    "status": "ready-for-review",
+    "wordCount": 3071,
+    "createdAt": "2026-06-22T11:14:35.976Z",
+    "updatedAt": "2026-06-22T11:14:35.976Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 4144,
+      "postWriterNormalizeCount": 3071,
+      "postReviseCount": 3071,
+      "finalCount": 3071,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 122205,
+      "completionTokens": 19947,
+      "totalTokens": 142152
+    }
+  },
+  {
+    "number": 48,
+    "title": "收网",
+    "status": "ready-for-review",
+    "wordCount": 2990,
+    "createdAt": "2026-06-22T11:20:58.343Z",
+    "updatedAt": "2026-06-22T11:20:58.343Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2990,
+      "postWriterNormalizeCount": 2990,
+      "postReviseCount": 0,
+      "finalCount": 2990,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 121436,
+      "completionTokens": 15610,
+      "totalTokens": 137046
+    }
+  },
+  {
+    "number": 49,
+    "title": "代价",
+    "status": "ready-for-review",
+    "wordCount": 2738,
+    "createdAt": "2026-06-22T11:34:32.658Z",
+    "updatedAt": "2026-06-22T11:34:32.658Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2771,
+      "postWriterNormalizeCount": 2738,
+      "postReviseCount": 2738,
+      "finalCount": 2738,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 113922,
+      "completionTokens": 14366,
+      "totalTokens": 128288
+    }
+  },
+  {
+    "number": 50,
+    "title": "开口",
+    "status": "ready-for-review",
+    "wordCount": 2904,
+    "createdAt": "2026-06-22T11:42:41.176Z",
+    "updatedAt": "2026-06-22T11:42:41.176Z",
+    "auditIssues": [
+      "[info] 第50章正文约1500字，未出现高疲劳词如‘冷笑’‘蝼蚁’等，AI标记词（仿佛/不禁/宛如/竟然/忽然/猛地）密度为0，符合要求。",
+      "[info] H020（沾煞代价）在本章resolve，温蘅知情；H001（断指真凶）和H011（瘦高外乡人）按计划defer，未推进；H008（温蘅找妹妹）和H009（暗处势力）未推进，但本章聚焦坦白，符合上下文章节节奏。所有伏笔状态与备忘一致。",
+      "[info] 第50章为坦白/信任质变章，是‘蓄压→爆发’周期的爆发节点。前5章类型序列：46回收（摊案）→47情绪（重击）→48爆发（立威）→49慢冲突（沾煞回账）→50信任质变。节奏波形完整，无连续5章无爆发，高潮后影响（信任改变）在本章及时展示，日常段落（泡手、吃粥）承担了推进信任质变和建立反差的职能，无流水账。",
+      "[info] 目标：沈砚坦白溯亡能力与沾煞代价。正文落地：沈砚主动说出‘我能看见死人临死时的事’并展示暗紫色血痂，解释代价，温蘅通过逻辑验证→接受，信任质变。该兑现的（溯亡能力+代价）全数兑现；暂不掀的（身世/青冥宗/旧画/沈崇岳/养鼎）零泄漏；关键抉择三连问符合人设（沈砚权衡后主动交出底牌，温蘅因逻辑通关而信）；章尾改变：信息改变（温蘅知情）、关系改变（信任落定）、物理改变（症状未消）；hook账：H020 resolve，新hook open（‘她没问的还多着’）。无偏离。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H008（中程，已逾期）、H011（中程，已逾期）。",
+      "[warning] 120个段落里有91个不足35字，段落被切得过碎。",
+      "[warning] 连续出现15个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2904,
+      "postWriterNormalizeCount": 2904,
+      "postReviseCount": 0,
+      "finalCount": 2904,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 68797,
+      "completionTokens": 7644,
+      "totalTokens": 76441
+    }
+  },
+  {
+    "number": 51,
+    "title": "合流",
+    "status": "ready-for-review",
+    "wordCount": 3093,
+    "createdAt": "2026-06-22T11:47:53.410Z",
+    "updatedAt": "2026-06-22T11:47:53.410Z",
+    "auditIssues": [
+      "[info] 第51章中，「摊开」出现3次（「摊到桌上」「摊开说」「把各自掌握的目标和线索摆出来」），「接话」出现2次（「没接话」×2），「知道了」出现2次。虽未达warning阈值，但属于轻度词汇重复，建议由Polisher微调。",
+      "[warning] 最近3章持续高压（克制下的压迫——开篇沈砚独处时症状细致展开（冷/疼/戾气/味），氛围压抑；温蘅进门后对话平静但每句话都逼近一步，张力缓慢升高，收在沈砚“已经藏不住了”的心理溃口上 -> 紧张→缓和→温暖（晨光大亮，第二碗粥与咸菜） -> 晨光安宁下的默契交心——对话平静克制、底下压着信任与决意，收于温蘅说'往后不用一个人扛了'的温暖释然），缺少明显的情绪释放。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H001（中程，已逾期）、H011（中程，已逾期）。",
+      "[warning] 116个段落里有83个不足35字，段落被切得过碎。",
+      "[warning] 连续出现10个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3093,
+      "postWriterNormalizeCount": 3093,
+      "postReviseCount": 0,
+      "finalCount": 3093,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 69964,
+      "completionTokens": 7701,
+      "totalTokens": 77665
+    }
+  },
+  {
+    "number": 52,
+    "title": "掐断的线",
+    "status": "ready-for-review",
+    "wordCount": 2958,
+    "createdAt": "2026-06-22T11:57:10.417Z",
+    "updatedAt": "2026-06-22T11:57:10.417Z",
+    "auditIssues": [
+      "[warning] H027 未充分兑现。memo要求chapter intent中H027‘账册记号与同心圆指向谁’要兑现到‘抠出一个具体方向/接头方式，但对方缩手灭口’。本章兑现了方向（宁河渡口、接货人‘刘’）和灭口（刘麻子死亡），但未给出具体的接头方式（如‘三更芦苇荡一盏白灯笼’等暗号）或接头人名字（只给出‘刘’字，且已死）。H027的‘指向谁’部分未解决，读者仍不知道‘谁’是那个具体接头人。advance也是结构性的，需要增加具体接头人或方式。",
+      "[warning] H009 推进不充分。memo要求advance H009‘接头人借死人壳走（焦三手法）’从planted到pressured。本章沈砚只说‘跟焦三那件案子一个路子’，但没有用具体证据让H009的状态变化体感更强。",
+      "[warning] 章节备忘要求‘开篇正在翻账册’段落中有‘同时展示两人的合作默契，交代缴获物各长什么样子’。章中只交代了账册、信、木牌，但没有具体描述这些缴获物的物理特征（如账册的封面、信纸的折痕、木牌的材质）。这导致信息输出不足，memo要求的信息产出未完全落地。",
+      "[info] 本章H023 '验尸坊渗透疑'的advance虽在沈砚心中闪过了怀疑，但没有落地为明确的怀疑线索，如‘沈砚想到，消息从县衙传到验尸坊不过半日，而验尸坊最近恰好有个新来的学徒’。",
+      "[info] 本章末尾没有显式开新钩。memo要求open一个新钩‘渡口那条线有人比他们快一步，还活着但已经躲了’，用于制造‘渡口未死绝’的缺口。本章末尾只表达了‘每一步都得踩得更稳’，但未留下具体的悬念。",
+      "[warning] 96个段落里有61个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2958,
+      "postWriterNormalizeCount": 2958,
+      "postReviseCount": 0,
+      "finalCount": 2958,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 90713,
+      "completionTokens": 12553,
+      "totalTokens": 103266
+    }
+  },
+  {
+    "number": 53,
+    "title": "同一只手",
+    "status": "ready-for-review",
+    "wordCount": 2862,
+    "createdAt": "2026-06-22T12:02:27.783Z",
+    "updatedAt": "2026-06-22T12:02:27.783Z",
+    "auditIssues": [
+      "[warning] 待审章节中「一模一样」出现了3次（温蘅说『一模一样』、沈砚说『一模一样』、温蘅看三遍后说『一样』），属于高疲劳词，容易造成读者审美疲劳。",
+      "[info] 章节中使用『涟漪』一次（‘心里跟明镜似的了’之后的配词，‘涟漪’在玄幻文中也倾向高频，但仅出现一次，不计为违规。",
+      "[info] 温蘅的台词『知道不压垮你。你不敢认也得认』，前半句‘知道不压垮你’句式略拗口，略显生硬，与温蘅冷静务实、善于察言观色的人设略有偏差。",
+      "[info] 检查待审章节中AI标记词（仿佛/不禁/宛如/竟然/忽然/猛地）密度：『猛地』出现1次（‘他猛地意识到一件事’）。全文约1800字，密度达标（<1次/3000字）。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H009，但确定性关键词检查没有找到对应落点",
+      "[warning] 116个段落里有62个不足35字，段落被切得过碎。",
+      "[warning] 连续出现15个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2862,
+      "postWriterNormalizeCount": 2862,
+      "postReviseCount": 0,
+      "finalCount": 2862,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 64239,
+      "completionTokens": 7682,
+      "totalTokens": 71921
+    }
+  },
+  {
+    "number": 54,
+    "title": "归处",
+    "status": "ready-for-review",
+    "wordCount": 4026,
+    "createdAt": "2026-06-22T12:12:38.174Z",
+    "updatedAt": "2026-06-22T12:12:38.174Z",
+    "auditIssues": [],
+    "lengthWarnings": [
+      "第54章经过一次字数归一化后仍超出硬区间（1891-3309，实际 4026）。"
+    ],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3763,
+      "postWriterNormalizeCount": 4026,
+      "postReviseCount": 4026,
+      "finalCount": 4026,
+      "normalizeApplied": false,
+      "lengthWarning": true
+    },
+    "tokenUsage": {
+      "promptTokens": 113016,
+      "completionTokens": 19375,
+      "totalTokens": 132391
+    }
+  },
+  {
+    "number": 55,
+    "title": "出吴山",
+    "status": "ready-for-review",
+    "wordCount": 2646,
+    "createdAt": "2026-06-22T12:22:09.353Z",
+    "updatedAt": "2026-06-22T12:22:09.353Z",
+    "auditIssues": [
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H003（中程，已逾期）、H004（慢烧，已逾期）、H002（中程，可回收）。",
+      "[warning] 86个段落里有59个不足35字，段落被切得过碎。",
+      "[warning] 连续出现6个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3520,
+      "postWriterNormalizeCount": 2646,
+      "postReviseCount": 0,
+      "finalCount": 2646,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 72271,
+      "completionTokens": 13035,
+      "totalTokens": 85306
+    }
+  },
+  {
+    "number": 56,
+    "title": "李河镇",
+    "status": "ready-for-review",
+    "wordCount": 3262,
+    "createdAt": "2026-06-22T12:28:08.810Z",
+    "updatedAt": "2026-06-22T12:28:08.810Z",
+    "auditIssues": [
+      "[info] 段落形状偏碎：本页86个段落中有部分不足35字，虽较第55章有所改善，但仍有短段堆砌感。",
+      "[info] 溯亡段落末尾出现悬空的序号符号“，”和“，”，疑似排版错误或占位符残留。",
+      "[info] H027（同心圆印记）在溯亡片段中由扳指触发，但仅靠“青玉扳指”一种物证，未与已立起的同心圆记号形成明确联系，推进痕迹偏弱。",
+      "[warning] memo 在 advance/resolve 里声明要处理 H027，但确定性关键词检查没有找到对应落点",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H008（中程，已逾期）、H003（中程，已逾期）、H004（慢烧，已逾期），另有 1 条。",
+      "[warning] 96个段落里有60个不足35字，段落被切得过碎。",
+      "[warning] 连续出现4个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3262,
+      "postWriterNormalizeCount": 3262,
+      "postReviseCount": 0,
+      "finalCount": 3262,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 69263,
+      "completionTokens": 8850,
+      "totalTokens": 78113
+    }
+  },
+  {
+    "number": 57,
+    "title": "暗桩",
+    "status": "ready-for-review",
+    "wordCount": 2818,
+    "createdAt": "2026-06-22T13:40:36.005Z",
+    "updatedAt": "2026-06-22T13:40:36.005Z",
+    "auditIssues": [
+      "[info] 第8段出现‘不禁’一词：‘沈砚不禁心头一凛’。属于AI标记词，按规则每3000字不应超过1次。本章约2600字，此单词尚未超标，但建议替换以保持风格干净。",
+      "[info] 第15段出现‘难以置信’：‘温蘅难以置信地看着他’。与上条同理，虽未超标，但与‘不禁’连续出现，建议简化。",
+      "[info] 第4-6段均为不到30字的短句段落，连续出现‘他不需要右手。’‘他左手往上一翻……’‘那人闷哼了一声……’，形成短句堆砌感，与前文审计发现的‘paragraph-shape’问题一致。",
+      "[warning] 最近3章持续高压（平稳、克制、略带惆怅——压着未完的事赶路，信任与决心在沉默里固化了 -> 警惕中带着查案者特有的冷静沉入——从镇口打探的试探性，经义庄溯亡的信息紧张，到章末客栈中复盘的新方向锁定感 -> 紧张、警惕、夜色中的暗涌），缺少明显的情绪释放。",
+      "[warning] 这些伏笔已经进入回收/推进压力，但本章没有真正处理：H008（中程，已逾期）、H004（慢烧，已逾期）、H001（中程，可回收）。",
+      "[warning] 104个段落里有71个不足35字，段落被切得过碎。",
+      "[warning] 连续出现7个不足35字的短段，容易形成短句堆砌。"
+    ],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2818,
+      "postWriterNormalizeCount": 2818,
+      "postReviseCount": 0,
+      "finalCount": 2818,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 70000,
+      "completionTokens": 8572,
+      "totalTokens": 78572
+    }
+  },
+  {
+    "number": 58,
+    "title": "货仓",
+    "status": "ready-for-review",
+    "wordCount": 2064,
+    "createdAt": "2026-06-22T13:54:59.578Z",
+    "updatedAt": "2026-06-22T13:54:59.578Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3449,
+      "postWriterNormalizeCount": 2064,
+      "postReviseCount": 2064,
+      "finalCount": 2064,
+      "normalizeApplied": true,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 118524,
+      "completionTokens": 23122,
+      "totalTokens": 141646
+    }
+  },
+  {
+    "number": 59,
+    "title": "门外",
+    "status": "ready-for-review",
+    "wordCount": 3169,
+    "createdAt": "2026-06-22T14:07:09.221Z",
+    "updatedAt": "2026-06-22T14:07:09.221Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 3169,
+      "postWriterNormalizeCount": 3169,
+      "postReviseCount": 0,
+      "finalCount": 3169,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 110465,
+      "completionTokens": 16490,
+      "totalTokens": 126955
+    }
+  },
+  {
+    "number": 60,
+    "title": "深水",
+    "status": "ready-for-review",
+    "wordCount": 2344,
+    "createdAt": "2026-06-22T14:16:05.167Z",
+    "updatedAt": "2026-06-22T14:16:05.167Z",
+    "auditIssues": [],
+    "lengthWarnings": [],
+    "lengthTelemetry": {
+      "target": 2600,
+      "softMin": 2246,
+      "softMax": 2954,
+      "hardMin": 1891,
+      "hardMax": 3309,
+      "countingMode": "zh_chars",
+      "writerCount": 2819,
+      "postWriterNormalizeCount": 2344,
+      "postReviseCount": 2344,
+      "finalCount": 2344,
+      "normalizeApplied": false,
+      "lengthWarning": false
+    },
+    "tokenUsage": {
+      "promptTokens": 99813,
+      "completionTokens": 18197,
+      "totalTokens": 118010
+    }
+  }
+]

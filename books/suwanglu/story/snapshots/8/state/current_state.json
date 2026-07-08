@@ -1,0 +1,53 @@
+{
+  "chapter": 8,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外部：暗访行动被官方执律拦截，可能影响堵人计划；内部：从‘必须亲自查’升级为‘必须在温蘅之前完成’的紧迫感",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "无活跃同盟（温蘅为初次见面之对手，互相试探/警惕）",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "必须在温蘅之前找到断指纤夫（抢在执律前抓到凶手）",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "边城·巷口（前往渡口途中）",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "失忆（记忆始于九岁）、隐姓埋名（沈七）、境界低微（凝魂初境、无功法）、溯亡每用必折心血、已被码头帮派记住脸、现又被问罪司执律温蘅盯上",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "凝魂初境，魂力约九缕（未使用）；情绪从冷静盘算转为不踏实、警惕——被温蘅盯上，计划受制；身体状态正常",
+      "validFromChapter": 8,
+      "validUntilChapter": null,
+      "sourceChapter": 8
+    }
+  ]
+}

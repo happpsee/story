@@ -1,0 +1,53 @@
+{
+  "chapter": 48,
+  "facts": [
+    {
+      "subject": "protagonist",
+      "predicate": "当前冲突",
+      "object": "外在：余茂财案官面了结但保护伞切线成功，追查只能转入地下；温蘅妹妹方向与养人链汇合，私人动机与官差界限彻底模糊。内在：沈砚想知道真相但不得不藏锋；温蘅压住找妹妹的感情，转为冷静追查",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前敌我",
+      "object": "温蘅（信任升级为决定共同追查，共享妹妹线索）；郑主事（中立，配合切线但不阻挠私下调查）",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前目标",
+      "object": "明日去宁河渡口查探‘往南’货的接手环节；追查被切掉的线，找到‘上头的人’",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前位置",
+      "object": "清河镇·问罪司屋内→门口（离开）",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "当前限制",
+      "object": "沾煞隐患未消；对方在官面上有人且已知道他们在查；郑主事暗示可私下查但别留官方痕迹",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    },
+    {
+      "subject": "protagonist",
+      "predicate": "主角状态",
+      "object": "沾煞未消——右手掌心血痂仍在（暗紫色），攥拳时发僵；情绪转为“不痛快但也不全是窝火”——案子官面了结但根还在水下，已看到切线所在；决定继续查下去",
+      "validFromChapter": 48,
+      "validUntilChapter": null,
+      "sourceChapter": 48
+    }
+  ]
+}
